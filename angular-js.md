@@ -125,7 +125,8 @@ MVC is popular because it isolates the application logic from the user interface
 
 ### Steps to run AngularJS Application
 
-`<html>
+`
+<html>
    
    <head>
       <title>AngularJS First Application</title>
