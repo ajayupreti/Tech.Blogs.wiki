@@ -12,7 +12,7 @@ Front-end web developers rely most heavily on JavaScript (JS) to create the inte
 
 * Reference for Angular js Tutorial: W3Schools,Tutorialspoint and C# Corner Member DJ for Angular Js.
 
-## ANGULAR BASICS
+## AngularJS Basics
 
 AngularJS is a full featured JavaScript framework, with the core goal of simplification. It excels at building dynamic, single page web apps and supports the Model View Controller (MVC) programming structure. It powers sites include Google, Virgin America, and HBO’s mobile site for iPad. Other highlights:
 
@@ -29,5 +29,15 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 * Expressions, which bind data to HTML
 * $Scope, a novel way of handling variable dependency and global variables
 * Directives, which extend HTML attributes. “Extending” is the key to how AngularJS works
+
+## EVERYTHING CHANGES WITH ANGULAR 2.0
+
+After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
+
+* **Angular 2 is based entirely on components**—say goodbye to $scope and controllers, and hello to @components, Angular’s latest take on the dependency injection model. A component is basically a directive with a template.
+* Streamlined directives—Creating your own directives has gotten even easier with the new @Directive annotation, simply set your selector, properties, and host listeners.
+* **ECMAScript 6 (ES6)**—Angular 2.0 supports the latest JavaScript standard.
+* **Support for TypeScript**—great news for .NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
+* **Server-Side Rendering**—One way AngularJS was starting to show its age was its lack of server-side rendering. In addition to link previews in message posts, progressive enhancement (static server rendered view for cases where JavaScript is disabled in the browser), and the advantages of server rendered content for SEO, it was simply a faster form of rendering a view upon initial loading of a webpage. Since Angular 2 was rewritten from the ground up, this feature was naturally included in the update.
 
 
