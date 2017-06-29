@@ -1,3 +1,5 @@
+
+***
 AngularJS (commonly referred to as "Angular.js" or "AngularJS 1.X") is a JavaScript-based open-source front-end web application framework mainly maintained by Google and by a community of individuals and corporations to address many of the challenges encountered in developing single-page applications.
 
 # What You Should Already Know
@@ -84,10 +86,11 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 
 The AngularJS framework can be divided into following three major parts −
 
-* ng-app − This directive defines and links an AngularJS application to HTML.
+* ng-app *** − This directive defines and links an AngularJS application to HTML.
 
 * ng-model − This directive binds the values of AngularJS application data to HTML input controls.
 
 * ng-bind − This directive binds the AngularJS Application data to HTML tags.
 
 ## 
+
