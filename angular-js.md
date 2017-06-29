@@ -103,9 +103,12 @@ MVC is popular because it isolates the application logic from the user interface
 
 ![mvc](https://www.tutorialspoint.com/angularjs/images/angularjs_mvc.jpg)
 
-1. The Model
-2. The View
-3. The Controller
+## AngularJS - First Application
+
+### Steps to create AngularJS Application
+**Step 1 − Load framework**
+`<script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
+</script>`
 
 
 
