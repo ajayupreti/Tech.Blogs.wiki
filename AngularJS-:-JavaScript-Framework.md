@@ -40,17 +40,17 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 ##  I will describe the components of AngularJS with suitable examples-
 
-* **STEP 1 -The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application**
+* **STEP 1**-The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application
 
 
 ![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image1.png)
 
-* **STEP 2- The ng-model directive binds the value of the input field to the application variable name.**
+* **STEP 2**- The ng-model directive binds the value of the input field to the application variable name.
 
 
 ![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image2.png)
 
-* **STEP 3-The ng-bind directive binds the innerHTML of the <p> element to the application variable name.**
+* **STEP 3**-The ng-bind directive binds the innerHTML of the <p> element to the application variable name.
 
 
 ![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image3.png)
