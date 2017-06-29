@@ -22,6 +22,12 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 * Encourages the developer to use modular building blocks of JavaScript code that can be categorized and are easy to test
 * Can be added to any HTML page with a <script> tag
 
+## Tech differentiators of AngularJS include:
 
+* Two-way data bindings
+* Controllers
+* Expressions, which bind data to HTML
+* $Scope, a novel way of handling variable dependency and global variables
+* Directives, which extend HTML attributes. “Extending” is the key to how AngularJS works
 
 
