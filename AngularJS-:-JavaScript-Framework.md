@@ -2,15 +2,15 @@ I have planned to start writing about AngularJS. I have begun to learn AngularJS
 
 Front-end web developers rely most heavily on JavaScript (JS) to create the interactive aspects of a website that users see in their browsers—and, where there’s JS, there are frameworks and libraries being employed to streamline and simplify its complex code. AngularJS a comprehensive JavaScript framework—and it gives AngularJS developers everything they need to set up the front-end of a web application, with a modular approach to web design and a large support community.
 
-Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache license version 2.0.
+* Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache license version 2.0.
 
-AngularJS version 1.0 was released in 2012.
+* AngularJS version 1.0 was released in 2012.
 
-Miško Hevery, a Google employee, begun to work with AngularJS in 2009.
+* Miško Hevery, a Google employee, begun to work with AngularJS in 2009.
 
-The idea turned out very well and the project is now officially supported by Google.
+* The idea turned out very well and the project is now officially supported by Google.
 
-Reference for Angular js Tutorial: W3Schools,Tutorialspoint and C# Corner Member DJ for Angular Js.
+* Reference for Angular js Tutorial: W3Schools,Tutorialspoint and C# Corner Member DJ for Angular Js.
 
 ## ANGULAR BASICS
 
