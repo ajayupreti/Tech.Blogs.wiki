@@ -33,6 +33,11 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 ## Why to use AngularJS
 
 AngularJS gives you everything you need to build the client-side of an application. It will also make it easier to keep your web project organized and modular to avoid repeating code. Advanced features like two-way data binding and dependency injection allow you to quickly create visually stunning and engaging applications that would otherwise take months of development time if you used vanilla JavaScript and jQuery.
+
+* **AngularJS is opinionated.** As a comprehensive client-side solution, AngularJS is naturally opinionated on how a CRUD application should be developed. That means there is definitely an “Angular” way of building a web project, and you’ll need to check with the development team as to whether AngularJS is a right fit for your project’s development workflow.
+* **Not all projects require a framework as robust as AngularJS.** For simpler websites, there are lighter weight frameworks like Backbone.js that are better suited to the task.
+* **Not suited for data intensive or tricky DOM manipulation.** AngularJS uses “dirty checking” when managing changes to the DOM—the AngularJS digest checks all variables watched by all $scopes for changes. Any value change among any of the variables forces an update of the DOM. While this isn’t a problem for your average website, applications that require heavy DOM manipulation like GUI (Graphic User Interface) editors and video games will start to lag. Another noteworthy use-case where AngularJS would run into trouble is large photo galleries that see huge volumes of traffic, like Instagram—while there are workarounds, you are better off using a more powerful rendering engine for your view, like React.
+
 ## EVERYTHING CHANGES WITH ANGULAR 2.0
 
 After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
