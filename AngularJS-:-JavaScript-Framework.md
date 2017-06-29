@@ -30,6 +30,9 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 * $Scope, a novel way of handling variable dependency and global variables
 * Directives, which extend HTML attributes. “Extending” is the key to how AngularJS works
 
+## Why to use AngularJS
+
+AngularJS gives you everything you need to build the client-side of an application. It will also make it easier to keep your web project organized and modular to avoid repeating code. Advanced features like two-way data binding and dependency injection allow you to quickly create visually stunning and engaging applications that would otherwise take months of development time if you used vanilla JavaScript and jQuery.
 ## EVERYTHING CHANGES WITH ANGULAR 2.0
 
 After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
