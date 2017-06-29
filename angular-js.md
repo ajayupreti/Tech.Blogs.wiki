@@ -99,5 +99,13 @@ Model View Controller or MVC as it is popularly called, is a software design pat
 
 * **Controller** − It is a software Code that controls the interactions between the Model and View.
 
-MVC is popular because it isolates the application logic from the user interface layer and supports separation of concerns. The controller receives all requests for the application and then works with the model to prepare any data needed by the view. The view then uses the data prepared by the controller to generate a final presentable response. The MVC abstraction can be graphically represented as follows.
+MVC is popular because it isolates the application logic from the user interface layer and supports separation of concerns. The controller receives all requests for the application and then works with the model to prepare any data needed by the view. The view then uses the data prepared by the controller to generate a final presentable response. The MVC abstraction can be graphically represented as follows-
+
+![mvc](https://www.tutorialspoint.com/angularjs/images/angularjs_mvc.jpg)
+
+1. The Model
+2. The View
+3. The Controller
+
+
 
