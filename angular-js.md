@@ -53,3 +53,7 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 * Deep Linking − Deep linking allows you to encode the state of application in the URL so that it can be bookmarked. The application can then be restored from the URL to the same state.
 
 * Dependency Injection − AngularJS has a built-in dependency injection subsystem that helps the developer by making the application easier to develop, understand, and test.
+
+## Concepts
+
+![angular concepts](http://www.codescratcher.com/wp-content/uploads/2015/03/AngularJS-Overview-Concepts.png)
