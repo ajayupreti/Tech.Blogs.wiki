@@ -110,7 +110,8 @@ MVC is popular because it isolates the application logic from the user interface
 * **Step 1 − Load framework**
 
 ```
-<script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+<script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
+</script>
 ```
 
 * **Step 2 − Define AngularJS Application using ng-app directive**
@@ -148,10 +149,41 @@ MVC is popular because it isolates the application logic from the user interface
          <p>Hello <span ng-bind = "name"></span>!</p>
       </div>
       
-      <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+      <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
+      </script>
       
    </body>
 </html>
 ```
 
+## How AngularJS integrates with HTML
+
+* ng-app directive indicates the start of AngularJS application.
+
+* ng-model directive then creates a model variable named "name" which can be used with the html page and within the div having ng-app directive.
+
+* ng-bind then uses the name model to be displayed in the html span tag whenever user input something in the text box.
+
+* Closing</div> tag indicates the end of AngularJS application.
+
+## AngularJS - Directives
+
+* ng-app directive
+ng-app directive starts an AngularJS Application. It defines the root element. It automatically initializes or bootstraps the application when web page containing AngularJS Application is loaded. It is also used to load various AngularJS modules in AngularJS Application. In following example, we've defined a default AngularJS application using ng-app attribute of a div element.
+
+``` 
+<div ng-app = "">
+   ...
+</div>
+```
+
+* ng-init directive
+
+ng-init directive initializes an AngularJS Application data. It is used to put values to the variables to be used in the application. In following example, we'll initialize an array of countries. We're using JSON syntax to define array of countries.
+
+```
+<div ng-app = "" ng-init = "countries = [{locale:'en-US',name:'United States'}, {locale:'en-GB',name:'United Kingdom'}, {locale:'en-FR',name:'France'}]">
+   ...
+</div>
+```
 
