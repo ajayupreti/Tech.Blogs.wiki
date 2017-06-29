@@ -106,6 +106,7 @@ MVC is popular because it isolates the application logic from the user interface
 ## AngularJS - First Application
 
 ### Steps to create AngularJS Application
+
 * **Step 1 − Load framework**
 
 `<script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>`
@@ -117,5 +118,31 @@ MVC is popular because it isolates the application logic from the user interface
 * **Step 3 − Define a model name using ng-model directive88
 
 `<p>Enter your Name: <input type = "text" ng-model = "name"></p>`
+
+* **Step 4 − Bind the value of above model defined using ng-bind directive.**
+
+`<p>Hello <span ng-bind = "name"></span>!</p>`
+
+### Steps to run AngularJS Application
+
+`<html>
+   
+   <head>
+      <title>AngularJS First Application</title>
+   </head>
+   
+   <body>
+      <h1>Sample Application</h1>
+      
+      <div ng-app = "">
+         <p>Enter your Name: <input type = "text" ng-model = "name"></p>
+         <p>Hello <span ng-bind = "name"></span>!</p>
+      </div>
+      
+      <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+      
+   </body>
+</html>
+`
 
 
