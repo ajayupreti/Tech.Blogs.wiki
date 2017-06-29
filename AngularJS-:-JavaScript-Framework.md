@@ -42,7 +42,19 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 * **STEP 1 -The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application**
 
+
 ![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image1.png)
+
+* **STEP 2- The ng-model directive binds the value of the input field to the application variable name.**
+
+
+![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image2.png)
+
+* **STEP 3-The ng-bind directive binds the innerHTML of the <p> element to the application variable name.**
+
+
+![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image3.png)
+
 ## EVERYTHING CHANGES WITH ANGULAR 2.0
 
 After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
