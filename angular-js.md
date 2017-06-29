@@ -57,3 +57,37 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 ## Concepts
 
 ![angular concepts](http://www.codescratcher.com/wp-content/uploads/2015/03/AngularJS-Overview-Concepts.png)
+
+## Advantages of AngularJS
+
+* AngularJS provides capability to create Single Page Application in a very clean and maintainable way.
+
+* AngularJS provides data binding capability to HTML thus giving user a rich and responsive experience
+
+* AngularJS code is unit testable.
+
+* AngularJS uses dependency injection and make use of separation of concerns.
+
+* AngularJS provides reusable components.
+
+* With AngularJS, developer write less code and get more functionality.
+
+* In AngularJS, views are pure html pages, and controllers written in JavaScript do the business processing.
+
+## Disadvantages of AngularJS
+
+* Not Secure − Being JavaScript only framework, application written in AngularJS are not safe. Server side authentication and authorization is must to keep an application secure.
+
+* Not degradable − If your application user disables JavaScript then user will just see the basic page and nothing more.
+
+## AngularJS Components
+
+The AngularJS framework can be divided into following three major parts −
+
+* ng-app − This directive defines and links an AngularJS application to HTML.
+
+* ng-model − This directive binds the values of AngularJS application data to HTML input controls.
+
+* ng-bind − This directive binds the AngularJS Application data to HTML tags.
+
+## 
