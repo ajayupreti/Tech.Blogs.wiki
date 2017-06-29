@@ -1,13 +1,11 @@
-
-***
 AngularJS (commonly referred to as "Angular.js" or "AngularJS 1.X") is a JavaScript-based open-source front-end web application framework mainly maintained by Google and by a community of individuals and corporations to address many of the challenges encountered in developing single-page applications.
 
 # What You Should Already Know
 Before you study AngularJS, you should have a basic understanding of:
 
-* HTML
-* CSS
-* JavaScript
+* **HTML**
+* **CSS**
+* **JavaScript**
 
 # AngularJS History
 * AngularJS version 1.0 was released in 2012.
@@ -34,27 +32,27 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 
 ## Core Features
 
-* Data-binding − It is the automatic synchronization of data between model and view components.
+* **Data-binding** − It is the automatic synchronization of data between model and view components.
 
-* Scope − These are objects that refer to the model. They act as a glue between controller and view.
+* **Scope** − These are objects that refer to the model. They act as a glue between controller and view.
 
-* Controller − These are JavaScript functions that are bound to a particular scope.
+* **Controller** − These are JavaScript functions that are bound to a particular scope.
 
-* Services − AngularJS come with several built-in services for example $https: to make a XMLHttpRequests. These are singleton objects which are instantiated only once in app.
+* **Services** − AngularJS come with several built-in services for example $https: to make a XMLHttpRequests. These are singleton objects which are instantiated only once in app.
 
-* Filters − These select a subset of items from an array and returns a new array.
+* **Filters** − These select a subset of items from an array and returns a new array.
 
-* Directives − Directives are markers on DOM elements (such as elements, attributes, css, and more). These can be used to create custom HTML tags that serve as new, custom widgets. AngularJS has built-in directives (ngBind, ngModel...)
+* **Directives** − Directives are markers on DOM elements (such as elements, attributes, css, and more). These can be used to create custom HTML tags that serve as new, custom widgets. AngularJS has built-in directives (ngBind, ngModel...)
 
-* Templates − These are the rendered view with information from the controller and model. These can be a single file (like index.html) or multiple views in one page using "partials".
+* **Templates** − These are the rendered view with information from the controller and model. These can be a single file (like index.html) or multiple views in one page using "partials".
 
-* Routing − It is concept of switching views.
+* **Routing** − It is concept of switching views.
 
-* Model View Whatever − MVC is a design pattern for dividing an application into different parts (called Model, View and Controller), each with distinct responsibilities. AngularJS does not implement MVC in the traditional sense, but rather something closer to MVVM (Model-View-ViewModel). The Angular JS team refers it humorously as Model View Whatever.
+* **Model View Whatever** − MVC is a design pattern for dividing an application into different parts (called Model, View and Controller), each with distinct responsibilities. AngularJS does not implement MVC in the traditional sense, but rather something closer to MVVM (Model-View-ViewModel). The Angular JS team refers it humorously as Model View Whatever.
 
-* Deep Linking − Deep linking allows you to encode the state of application in the URL so that it can be bookmarked. The application can then be restored from the URL to the same state.
+* **Deep Linking** − Deep linking allows you to encode the state of application in the URL so that it can be bookmarked. The application can then be restored from the URL to the same state.
 
-* Dependency Injection − AngularJS has a built-in dependency injection subsystem that helps the developer by making the application easier to develop, understand, and test.
+* **Dependency Injection** − AngularJS has a built-in dependency injection subsystem that helps the developer by making the application easier to develop, understand, and test.
 
 ## Concepts
 
@@ -78,19 +76,19 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 
 ## Disadvantages of AngularJS
 
-* Not Secure − Being JavaScript only framework, application written in AngularJS are not safe. Server side authentication and authorization is must to keep an application secure.
+* **Not Secure** − Being JavaScript only framework, application written in AngularJS are not safe. Server side authentication and authorization is must to keep an application secure.
 
-* Not degradable − If your application user disables JavaScript then user will just see the basic page and nothing more.
+* **Not degradable** − If your application user disables JavaScript then user will just see the basic page and nothing more.
 
 ## AngularJS Components
 
 The AngularJS framework can be divided into following three major parts −
 
-* ng-app − This directive defines and links an AngularJS application to HTML.
+* **ng-app** − This directive defines and links an AngularJS application to HTML.
 
-* ng-model − This directive binds the values of AngularJS application data to HTML input controls.
+* **ng-model** − This directive binds the values of AngularJS application data to HTML input controls.
 
-* ng-bind − This directive binds the AngularJS Application data to HTML tags.
+* **ng-bind** − This directive binds the AngularJS Application data to HTML tags.
 
 ## AngularJS - MVC Architecture
 
