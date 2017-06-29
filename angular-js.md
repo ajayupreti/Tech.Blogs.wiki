@@ -86,11 +86,21 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 
 The AngularJS framework can be divided into following three major parts −
 
-* ng-app *** − This directive defines and links an AngularJS application to HTML.
+* ng-app − This directive defines and links an AngularJS application to HTML.
 
 * ng-model − This directive binds the values of AngularJS application data to HTML input controls.
 
 * ng-bind − This directive binds the AngularJS Application data to HTML tags.
 
-## 
+## AngularJS - MVC Architecture
+
+Model View Controller or MVC as it is popularly called, is a software design pattern for developing web applications. A Model View Controller pattern is made up of the following three parts −
+
+* **Model** − It is the lowest level of the pattern responsible for maintaining data.
+
+* **View** − It is responsible for displaying all or a portion of the data to the user.
+
+* **Controller** − It is a software Code that controls the interactions between the Model and View.
+
+MVC is popular because it isolates the application logic from the user interface layer and supports separation of concerns. The controller receives all requests for the application and then works with the model to prepare any data needed by the view. The view then uses the data prepared by the controller to generate a final presentable response. The MVC abstraction can be graphically represented as follows.
 
