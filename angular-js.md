@@ -113,7 +113,6 @@ MVC is popular because it isolates the application logic from the user interface
 * **Step 2 − Define AngularJS Application using ng-app directive**
 
 `<div ng-app = "">
-   ...
 </div>`
 
 
