@@ -1,0 +1,3 @@
+Semantic is a development framework that helps to create stunning designs and responsive layouts using very friendly HTML. Now turns towards Bootstrap, it is the most popular framework for developing responsive and mobile based projects on the web. The journey of Bootstrap started 4 years ago and just now Bootstrap 3.3.4 was released. Whereas Semantic UI was released 2 years ago and right now its version 2.0 will be launching soon.
+** So which is the best one to use in Semantic UI vs Bootstrap?**
+** Which is better to build UI, Semantic UI or Bootstrap?**
