@@ -90,7 +90,7 @@ AngularJS extends HTML with **ng-directives**.
          <p>Hello <span ng-bind = "name"></span>!</p>
       </div>
       
-      <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+      <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
       
    </body>
 </html>
