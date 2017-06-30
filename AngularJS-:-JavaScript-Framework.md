@@ -30,9 +30,9 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 * **AngularJS is opinionated.** As a comprehensive client-side solution, AngularJS is naturally opinionated on how a CRUD application should be developed. That means there is definitely an “Angular” way of building a web project, and you’ll need to check with the development team as to whether AngularJS is a right fit for your project’s development workflow.
 * **Not all projects require a framework as robust as AngularJS.** For simpler websites, there are lighter weight frameworks like Backbone.js that are better suited to the task.
-* **Not suited for data intensive or tricky DOM manipulation.** AngularJS uses “dirty checking” when managing changes to the DOM—the AngularJS digest checks all variables watched by all $scopes for changes. Any value change among any of the variables forces an update of the DOM. While this isn’t a problem for your average website, applications that require heavy DOM manipulation like GUI (Graphic User Interface) editors and video games will start to lag. Another noteworthy use-case where AngularJS would run into trouble is large photo galleries that see huge volumes of traffic, like Instagram—while there are workarounds, you are better off using a more powerful rendering engine for your view, like React.
+* **Not suited for data intensive or tricky DOM manipulation.** AngularJS uses “dirty checking” when managing changes to the DOM—the AngularJS digest checks all variables watched by all $scopes for changes. Any value change among any of the variables forces an update of the DOM.
 
-### Best AngularJS world known applications created :
+### Best AngularJS world known applications created:
 
 * PayPal
 * Netflix
@@ -83,14 +83,14 @@ AngularJS extends HTML with **ng-directives**.
    </head>
    
    <body>
-      <h1>Sample Application</h1>
+     <h1>Sample Application</h1>
       
-      <div ng-app = "">
+     <div ng-app = "">
          <p>Enter your Name: <input type = "text" ng-model = "name"></p>
          <p>Hello <span ng-bind = "name"></span>!</p>
-      </div>
+     </div>
       
-      <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
+     <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
       
    </body>
 </html>
@@ -105,7 +105,7 @@ AngularJS extends HTML with **ng-directives**.
 * **Angular 2 is based entirely on components**—say goodbye to $scope and controllers, and hello to @components, Angular’s latest take on the dependency injection model. A component is basically a directive with a template.
 * Streamlined directives—Creating your own directives has gotten even easier with the new @Directive annotation, simply set your selector, properties, and host listeners.
 * **ECMAScript 6 (ES6)**—Angular 2.0 supports the latest JavaScript standard.
-* **Support for TypeScript**— great news for .NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
+* **Support for TypeScript**— great news for.NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
 * **Server-Side Rendering**— One-way AngularJS was starting to show its age was its lack of server-side rendering. In addition to link previews in message posts, progressive enhancement (static server rendered view for cases where JavaScript is disabled in the browser), and the advantages of server rendered content for SEO, it was simply a faster form of rendering a view upon initial loading of a web page. Since Angular 2 was rewritten from the ground up, this feature was naturally included in the update.
 
 
