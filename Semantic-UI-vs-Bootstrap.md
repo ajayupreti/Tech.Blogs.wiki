@@ -2,16 +2,14 @@ Semantic is a development framework that helps to create stunning designs and re
 
 I have used Bootstrap much more often than Semantic UI. That said, they both have UI Components that are unique to its framework and should be used based on what is needed by the designer.
 
-
-
 I, along with the vast majority of people I know who use a CSS framework, prefer Bootstrap as it's more flexible in more areas, more commonly used so that questions can easily be asked and answered when there are occasional bugs in a new version.
 
-I might start using more of Semantic UI to spice it up a little bit. Depending on how the Bootstrap 4 release is.
+
+## Comparison between Semantic UI and Bootstrap
+
 
 ###### **So which is the best one to use in Semantic UI vs Bootstrap?**
 ###### **Which is better to build UI, Semantic UI or Bootstrap?**
-
-## Comparison between Semantic UI and Bootstrap
 
 **Bootstrap** is come up as one of the most popular front-end framework and open source projects in the world. In last release 3.3.4 versions Bootstrap has been focused on bug fixes and documentation improvements.
 * Bootstrap offers both Less and Sass.
