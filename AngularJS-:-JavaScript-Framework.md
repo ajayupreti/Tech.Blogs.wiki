@@ -59,8 +59,10 @@ AngularJS extends HTML with **ng-directives**.
 
 **Step 2 − Define AngularJS Application using ng-app directive**
 
-``
-<div ng-app = ""> </div>
+```
+<div ng-app = ""> 
+  ...
+</div>
 ```
 
 **Step 3 − Define a model name using ng-model directive**
