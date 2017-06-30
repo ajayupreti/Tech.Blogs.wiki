@@ -2,15 +2,11 @@ I have planned to start writing about AngularJS. I have begun to learn AngularJS
 
 AngularJS a comprehensive JavaScript framework—and it gives AngularJS developers everything they need to set up the front-end of a web application, with a modular approach to web design and a large support community.
 
-* Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache license version 2.0.
+* Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache License version 2.0.
 
 * AngularJS version 1.0 was released in 2012.
 
-* Miško Hevery, a Google employee, begun to work with AngularJS in 2009.
-
-* The idea turned out very well and the project is now officially supported by Google.
-
-* Reference for Angular js Tutorial: W3Schools,Tutorialspoint and C# Corner Member DJ for Angular Js.
+* Reference for Angular js Tutorial: W3Schools, Tutorialspoint and C# Corner Member DJ for Angular Js.
 
 ## AngularJS Basics
 
@@ -64,7 +60,7 @@ After Angular 2 initially left Beta on May 2, 2016, and a “final” official r
 * **Angular 2 is based entirely on components**—say goodbye to $scope and controllers, and hello to @components, Angular’s latest take on the dependency injection model. A component is basically a directive with a template.
 * Streamlined directives—Creating your own directives has gotten even easier with the new @Directive annotation, simply set your selector, properties, and host listeners.
 * **ECMAScript 6 (ES6)**—Angular 2.0 supports the latest JavaScript standard.
-* **Support for TypeScript**—great news for .NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
-* **Server-Side Rendering**—One way AngularJS was starting to show its age was its lack of server-side rendering. In addition to link previews in message posts, progressive enhancement (static server rendered view for cases where JavaScript is disabled in the browser), and the advantages of server rendered content for SEO, it was simply a faster form of rendering a view upon initial loading of a webpage. Since Angular 2 was rewritten from the ground up, this feature was naturally included in the update.
+* **Support for TypeScript**— great news for .NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
+* **Server-Side Rendering**— One-way AngularJS was starting to show its age was its lack of server-side rendering. In addition to link previews in message posts, progressive enhancement (static server rendered view for cases where JavaScript is disabled in the browser), and the advantages of server rendered content for SEO, it was simply a faster form of rendering a view upon initial loading of a web page. Since Angular 2 was rewritten from the ground up, this feature was naturally included in the update.
 
 
