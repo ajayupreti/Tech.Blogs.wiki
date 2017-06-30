@@ -1,4 +1,4 @@
-I have planned to start writing about AngularJS. I have begun to learn AngularJS a few months back, it's a great feature for website UI developers. It is also easy to learn with interesting features available.
+I have planned to start writing about AngularJS. I have begun to learn AngularJS a few months back, it's a great feature for website UI developers.
 
 * AngularJS version 1.0 was released in 2012.
 
