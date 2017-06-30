@@ -2,7 +2,7 @@ I have planned to start writing about AngularJS. I have begun to learn AngularJS
 
 * AngularJS version 1.0 was released in 2012.
 
-* Reference for Angular js Tutorial: W3Schools, Tutorialspoint and C# Corner Member DJ for Angular Js.
+* Reference for Angular js Tutorial: W3Schools, Tutorialspoint and C# Corner.
 
 ### AngularJS Basics
 
