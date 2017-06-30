@@ -71,7 +71,7 @@ AngularJS extends HTML with **ng-directives**.
 
 ```<p>Hello <span ng-bind = "name"></span>!</p>```
 
-### First Example
+### First AngularJS  Application
 
 ```
 <html>
