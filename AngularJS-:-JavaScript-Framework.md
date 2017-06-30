@@ -1,14 +1,10 @@
 I have planned to start writing about AngularJS. I have begun to learn AngularJS a few months back, it's a great feature for website UI developers. It is also easy to learn with interesting features available.
 
-AngularJS a comprehensive JavaScript framework—and it gives AngularJS developers everything they need to set up the front-end of a web application, with a modular approach to web design and a large support community.
-
-* Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache License version 2.0.
-
 * AngularJS version 1.0 was released in 2012.
 
 * Reference for Angular js Tutorial: W3Schools, Tutorialspoint and C# Corner Member DJ for Angular Js.
 
-## AngularJS Basics
+### AngularJS Basics
 
 AngularJS is a full featured JavaScript framework, with the core goal of simplification. It excels at building dynamic, single page web apps and supports the Model View Controller (MVC) programming structure. It powers sites include Google, Virgin America, and HBO’s mobile site for iPad. Other highlights:
 
@@ -18,7 +14,7 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 * Encourages the developer to use modular building blocks of JavaScript code that can be categorized and are easy to test
 * Can be added to any HTML page with a <script> tag
 
-## Tech differentiators of AngularJS include:
+### Tech differentiators of AngularJS include:
 
 * Two-way data bindings
 * Controllers
@@ -37,7 +33,7 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 ![](https://qph.ec.quoracdn.net/main-qimg-e4fd26b9a1713b64a0f2915bc32527e6.webp)
 
-##  I will describe the components of AngularJS with suitable examples-
+### I will describe the components of AngularJS with suitable examples-
 
 * **STEP 1**-The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application
 
@@ -53,7 +49,7 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 ![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image3.png)
 
-## EVERYTHING CHANGES WITH ANGULAR 2.0
+### EVERYTHING CHANGES WITH ANGULAR 2.0
 
 After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
 
