@@ -107,6 +107,6 @@ AngularJS extends HTML with **ng-directives**.
 * **Streamlined directives**—Creating your own directives has gotten even easier with the new @Directive annotation, simply set your selector, properties, and host listeners.
 * **ECMAScript 6 (ES6)**—Angular 2.0 supports the latest JavaScript standard.
 * **Support for TypeScript**— great news for.NET developers, Microsoft’s open-source extension to ES6 will be supported by Angular 2. That means you get access to all the advantages, libraries, and technologies associated with TypeScript.
-* **Server-Side Rendering**— One-way AngularJS was starting to show its age was its lack of server-side rendering. In addition to link previews in message posts, progressive enhancement (static server rendered view for cases where JavaScript is disabled in the browser), and the advantages of server rendered content for SEO, it was simply a faster form of rendering a view upon initial loading of a web page. Since Angular 2 was rewritten from the ground up, this feature was naturally included in the update.
+
 
 
