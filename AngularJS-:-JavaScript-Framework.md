@@ -45,25 +45,51 @@ AngularJS gives you everything you need to build the client-side of an applicati
 
 AngularJS extends HTML with **ng-directives**.
 
-The **ng-app** directive defines an AngularJS application.
+* **ng-app** − This directive defines and links an AngularJS application to HTML.
 
-The **ng-model** directive binds the value of HTML controls (input, select, textarea) to application data.
+* **ng-model** − This directive binds the values of AngularJS application data to HTML input controls.
 
-The **ng-bind** directive binds application data to the HTML view.
+* **ng-bind** − This directive binds the AngularJS Application data to HTML tags.
 
-* **STEP 1**-The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application
+**Step 1 − Load framework**
 
-![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image1.png)
+```<script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
+</script>```
 
-* **STEP 2**- The ng-model directive binds the value of the input field to the application variable name.
+**Step 2 − Define AngularJS Application using ng-app directive**
 
+``<div ng-app = "">
+   ...
+</div>```
 
-![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image2.png)
+**Step 3 − Define a model name using ng-model directive**
 
-* **STEP 3**-The ng-bind directive binds the innerHTML of the <p> element to the application variable name.
+```<p>Enter your Name: <input type = "text" ng-model = "name"></p>```
 
+**Step 4 − Bind the value of above model defined using ng-bind directive.**
 
-![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/91b369/basics-of-angular-js-part-1/Images/image3.png)
+```<p>Hello <span ng-bind = "name"></span>!</p>```
+
+### First Example
+
+```<html>
+   
+   <head>
+      <title>AngularJS First Application</title>
+   </head>
+   
+   <body>
+      <h1>Sample Application</h1>
+      
+      <div ng-app = "">
+         <p>Enter your Name: <input type = "text" ng-model = "name"></p>
+         <p>Hello <span ng-bind = "name"></span>!</p>
+      </div>
+      
+      <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+      
+   </body>
+</html>```
 
 ### EVERYTHING CHANGES WITH ANGULAR 2.0
 
