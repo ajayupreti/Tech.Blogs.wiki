@@ -1,12 +1,23 @@
 Semantic is a development framework that helps to create stunning designs and responsive layouts using very friendly HTML. Now turns towards Bootstrap, it is the most popular framework for developing responsive and mobile based projects on the web. The journey of Bootstrap started 4 years ago and just now Bootstrap 3.3.4 was released. Whereas Semantic UI was released 2 years ago and right now its version 2.0 will be launching soon.
+
+I have used Bootstrap much more often than Semantic UI. That said, they both have UI Components that are unique to its framework and should be used based on what is needed by the designer.
+
+
+
+I, along with the vast majority of people I know who use a CSS framework, prefer Bootstrap as it's more flexible in more areas, more commonly used so that questions can easily be asked and answered when there are occasional bugs in a new version.
+
+I might start using more of Semantic UI to spice it up a little bit. Depending on how the Bootstrap 4 release is.
+
 ###### **So which is the best one to use in Semantic UI vs Bootstrap?**
 ###### **Which is better to build UI, Semantic UI or Bootstrap?**
 
 ## Comparison between Semantic UI and Bootstrap
 
 **Bootstrap** is come up as one of the most popular front-end framework and open source projects in the world. In last release 3.3.4 versions Bootstrap has been focused on bug fixes and documentation improvements.
+* Bootstrap offers both Less and Sass.
+**Semantic UI** enters as a rocket with 3000 theming variables, 50 UI components. In Semantic UI can design websites quicker.
+* while Semantic only offers Less.
 
-**Semantic UI** enters as a rocket with 3000 theming variables, 50 UI components, 3,800 Commits. In Semantic UI vs Bootstrap make it clear that in Semantic UI one can design websites quicker.
 
 Projects with Semantic UI framework are pretty awesome. Their basic idea of building a page in a strict semantic way is obviously good also designs are stunning there are a lot of components and settings to use or choose from the readymade set. The whole package is very well organized, each component has its own style sheet and a script file that’s the reason you can load only if you want or load everything in a single page.
 
