@@ -24,7 +24,7 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 
 ![](https://qph.ec.quoracdn.net/main-qimg-e4fd26b9a1713b64a0f2915bc32527e6.webp)
 
-## Why to use AngularJS
+### Why to use AngularJS
 
 AngularJS gives you everything you need to build the client-side of an application. It will also make it easier to keep your web project organized and modular to avoid repeating code. Advanced features like two-way data binding and dependency injection allow you to quickly create visually stunning and engaging applications that would otherwise take months of development time if you used vanilla JavaScript and jQuery.
 
@@ -32,10 +32,24 @@ AngularJS gives you everything you need to build the client-side of an applicati
 * **Not all projects require a framework as robust as AngularJS.** For simpler websites, there are lighter weight frameworks like Backbone.js that are better suited to the task.
 * **Not suited for data intensive or tricky DOM manipulation.** AngularJS uses “dirty checking” when managing changes to the DOM—the AngularJS digest checks all variables watched by all $scopes for changes. Any value change among any of the variables forces an update of the DOM. While this isn’t a problem for your average website, applications that require heavy DOM manipulation like GUI (Graphic User Interface) editors and video games will start to lag. Another noteworthy use-case where AngularJS would run into trouble is large photo galleries that see huge volumes of traffic, like Instagram—while there are workarounds, you are better off using a more powerful rendering engine for your view, like React.
 
+### Best AngularJS world known applications created :
 
+* PayPal
+* Netflix
+* Weather
+* The Guardian
+* Lego
 
 
 ### I will describe the components of AngularJS with suitable examples-
+
+AngularJS extends HTML with **ng-directives**.
+
+The **ng-app** directive defines an AngularJS application.
+
+The **ng-model** directive binds the value of HTML controls (input, select, textarea) to application data.
+
+The **ng-bind** directive binds application data to the HTML view.
 
 * **STEP 1**-The ng-app directive tells AngularJS that the <div> element is the "owner" of an AngularJS application
 
