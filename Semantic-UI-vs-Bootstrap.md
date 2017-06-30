@@ -13,6 +13,8 @@ I, along with the vast majority of people I know who use a CSS framework, prefer
 
 **Bootstrap** is come up as one of the most popular front-end framework and open source projects in the world. In last release 3.3.4 versions Bootstrap has been focused on bug fixes and documentation improvements.
 * Bootstrap offers both Less and Sass.
+
+
 **Semantic UI** enters as a rocket with 3000 theming variables, 50 UI components. In Semantic UI can design websites quicker.
 * while Semantic only offers Less.
 
