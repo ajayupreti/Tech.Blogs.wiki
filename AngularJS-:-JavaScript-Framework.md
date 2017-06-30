@@ -95,6 +95,10 @@ AngularJS extends HTML with **ng-directives**.
    </body>
 </html>
 ```
+### OUTPUT
+
+![](http://dotnetpattern.com/Images/AngularJS_Sample_Application_UI.png)
+
 
 ### EVERYTHING CHANGES WITH ANGULAR 2.0
 
