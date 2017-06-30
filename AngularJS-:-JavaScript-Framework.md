@@ -1,6 +1,6 @@
 I have planned to start writing about AngularJS. I have begun to learn AngularJS a few months back, it's a great feature for website UI developers. It is also easy to learn with interesting features available.
 
-Front-end web developers rely most heavily on JavaScript (JS) to create the interactive aspects of a website that users see in their browsers—and, where there’s JS, there are frameworks and libraries being employed to streamline and simplify its complex code. AngularJS a comprehensive JavaScript framework—and it gives AngularJS developers everything they need to set up the front-end of a web application, with a modular approach to web design and a large support community.
+AngularJS a comprehensive JavaScript framework—and it gives AngularJS developers everything they need to set up the front-end of a web application, with a modular approach to web design and a large support community.
 
 * Angular is open source, completely free and used by thousands of developers around the world. It is licensed under the Apache license version 2.0.
 
@@ -37,6 +37,9 @@ AngularJS gives you everything you need to build the client-side of an applicati
 * **AngularJS is opinionated.** As a comprehensive client-side solution, AngularJS is naturally opinionated on how a CRUD application should be developed. That means there is definitely an “Angular” way of building a web project, and you’ll need to check with the development team as to whether AngularJS is a right fit for your project’s development workflow.
 * **Not all projects require a framework as robust as AngularJS.** For simpler websites, there are lighter weight frameworks like Backbone.js that are better suited to the task.
 * **Not suited for data intensive or tricky DOM manipulation.** AngularJS uses “dirty checking” when managing changes to the DOM—the AngularJS digest checks all variables watched by all $scopes for changes. Any value change among any of the variables forces an update of the DOM. While this isn’t a problem for your average website, applications that require heavy DOM manipulation like GUI (Graphic User Interface) editors and video games will start to lag. Another noteworthy use-case where AngularJS would run into trouble is large photo galleries that see huge volumes of traffic, like Instagram—while there are workarounds, you are better off using a more powerful rendering engine for your view, like React.
+
+
+![](https://qph.ec.quoracdn.net/main-qimg-e4fd26b9a1713b64a0f2915bc32527e6.webp)
 
 ##  I will describe the components of AngularJS with suitable examples-
 
