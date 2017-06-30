@@ -79,7 +79,7 @@ AngularJS extends HTML with **ng-directives**.
 <html>
    
    <head>
-      <title>AngularJS First Application</title>
+      <title>First AngularJS  App</title>
    </head>
    
    <body>
@@ -87,7 +87,7 @@ AngularJS extends HTML with **ng-directives**.
       
      <div ng-app = "">
          <p>Enter your Name: <input type = "text" ng-model = "name"></p>
-         <p>Hello <span ng-bind = "name"></span>!</p>
+         <p>Hello <span ng-bind = "name"></span></p>
      </div>
       
      <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
