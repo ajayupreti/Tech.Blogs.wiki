@@ -15,6 +15,9 @@ AngularJS is a full featured JavaScript framework, with the core goal of simplif
 ### Tech differentiators of AngularJS include:
 
 * Two-way data bindings
+
+![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
+
 * Controllers
 * Expressions, which bind data to HTML
 * $Scope, a novel way of handling variable dependency and global variables
