@@ -75,7 +75,8 @@ AngularJS extends HTML with **ng-directives**.
 
 ### First Example
 
-```<html>
+```
+<html>
    
    <head>
       <title>AngularJS First Application</title>
@@ -92,11 +93,10 @@ AngularJS extends HTML with **ng-directives**.
       <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
       
    </body>
-</html>```
+</html>
+```
 
 ### EVERYTHING CHANGES WITH ANGULAR 2.0
-
-After Angular 2 initially left Beta on May 2, 2016, and a “final” official release of Angular 2.0.0 on September 14, 2016, the Angular team has finally ditched the tentative “-rc.x” versioning system for something more traditional and production worthy. More than an update, Angular 2 is a major rewrite of the AngularJS framework. Here’s a brief list of what’s new with Angular 2:
 
 * **Angular 2 is based entirely on components**—say goodbye to $scope and controllers, and hello to @components, Angular’s latest take on the dependency injection model. A component is basically a directive with a template.
 * Streamlined directives—Creating your own directives has gotten even easier with the new @Directive annotation, simply set your selector, properties, and host listeners.
