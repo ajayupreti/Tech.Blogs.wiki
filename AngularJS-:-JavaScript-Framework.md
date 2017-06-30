@@ -9,8 +9,6 @@ I have planned to start writing about AngularJS. I have begun to learn AngularJS
 AngularJS is a full featured JavaScript framework, with the core goal of simplification. It excels at building dynamic, single page web apps and supports the Model View Controller (MVC) programming structure. It powers sites include Google, Virgin America, and HBO’s mobile site for iPad. Other highlights:
 
 * Open-source, front-end JavaScript framework developed by Google
-* A library of JavaScript code based on standard JS and HTML, with minimal modifications (meaning, it’s less likely to break)
-* Handles the heavy lifting of DOM manipulation and AJAX glue that once had to be coded from scratch
 * Encourages the developer to use modular building blocks of JavaScript code that can be categorized and are easy to test
 * Can be added to any HTML page with a <script> tag
 
