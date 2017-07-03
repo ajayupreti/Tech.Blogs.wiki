@@ -20,7 +20,7 @@ I, along with the vast majority of people I know who use a CSS framework, prefer
 
 Projects with Semantic UI framework are pretty awesome. Their basic idea of building a page in a strict semantic way is obviously good also designs are stunning there are a lot of components and settings to use or choose from the ready-made set. The whole package is very well organized, each component has its own style sheet and a script file that’s the reason you can load only if you want or load everything in a single page.
 
-Now questions may be there regarding drawbacks of Semantic UI vs Bootstrap. Which is a good choice for business/ commercial projects?
+**Now questions may be there regarding drawbacks of Semantic UI vs Bootstrap. Which is a good choice for business/ commercial projects?**
 
 The component design of Semantic UI is really amazing. But Semantic UI lacks behind Bootstrap in browser compatibility. Bootstrap is compatible with IE 7+ but Semantic UI compatible with IE 9+.
 
