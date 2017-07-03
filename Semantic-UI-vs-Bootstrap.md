@@ -18,7 +18,7 @@ I, along with the vast majority of people I know who use a CSS framework, prefer
 * while Semantic only offers Less.
 
 
-Projects with Semantic UI framework are pretty awesome. Their basic idea of building a page in a strict semantic way is obviously good also designs are stunning there are a lot of components and settings to use or choose from the readymade set. The whole package is very well organized, each component has its own style sheet and a script file that’s the reason you can load only if you want or load everything in a single page.
+Projects with Semantic UI framework are pretty awesome. Their basic idea of building a page in a strict semantic way is obviously good also designs are stunning there are a lot of components and settings to use or choose from the ready-made set. The whole package is very well organized, each component has its own style sheet and a script file that’s the reason you can load only if you want or load everything in a single page.
 
 Now questions may be there regarding drawbacks of Semantic UI vs Bootstrap. Which is a good choice for business/ commercial projects?
 
@@ -26,5 +26,5 @@ The component design of Semantic UI is really amazing. But Semantic UI lacks beh
 
 According to my opinion I know each framework must have a fair amount of browser compatibility, but on the another side IE7 is 8 years old, it is behind 4 major versions. Even Google doesn’t officially support as it supports latest 3 versions. So Semantic UI is not supporting IE7+ is not a big issue at this moment.
 
-Semantic UI vs Bootstrap, I think I can’t see the major difference between Bootstrap and Semantic UI. Semantic UI design is better than Bootstrap, more clean, easy to use, strict coding, and useful components, lightweight. I can imagine the future of frameworks in Semantic UI as it is growing very fast. Right now Bootstrap or Foundation is very good option for design layout so one can use Semantic UI as a parallel utility for designing layouts.
+Semantic UI vs Bootstrap, I think I can’t see the major difference between Bootstrap and Semantic UI. Semantic UI design is better than Bootstrap, more clean, easy to use, strict coding, and useful components, lightweight. I can imagine the future of frameworks in Semantic UI as it is growing very fast. Right now Semantic UI is very good option for design layout so one can use Semantic UI as a parallel utility for designing layouts.
 
