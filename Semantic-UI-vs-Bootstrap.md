@@ -14,7 +14,9 @@ I, along with the vast majority of people I know who use a CSS framework, prefer
 * Bootstrap offers both Less and Sass.
 
 
-**Semantic UI** enters as a rocket with 3000 theming variables, 50 UI components. In Semantic UI can design websites quicker.
+**Semantic UI** with 3000 theming variables, 50 UI components. 
+
+* In Semantic UI can design websites quicker.
 * while Semantic only offers Less.
 
 
