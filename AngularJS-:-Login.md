@@ -37,12 +37,6 @@ config(['$routeProvider', function($routeProvider) {
 * In the login.php, the validation is done (currently againt static values)
 
 
-```
-<div ng-view></div>
-```
-
-ngView is a directive which helps to render the view attached to a particular route into the main layout, index.html. So each time the route changes, the content of the above-shown div changes.
-
 **Step 1: Create your HTML (login.html)**
 
 * We will be adding ng-app=”myapp” after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
