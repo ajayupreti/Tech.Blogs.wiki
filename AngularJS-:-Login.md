@@ -1,3 +1,5 @@
+In today’s I will explain a very useful tutorial which will help all AngularJS beginner and just started with angularJS, then you should keep close attention in this post. This is a very basic tutorial which helps you to create a simple login page using angular js, PHP, and MySQL.
+
 ### The conditions
 
 There are only three points in the application where the login modal should appear:
