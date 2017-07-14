@@ -30,6 +30,12 @@ config(['$routeProvider', function($routeProvider) {
 }]);
 ```
 
+#### There are 3 files namely login.html, logger.js, login.php
+
+* In the index.html, there is login form
+* In the logger.js, Angular module & controller is defined
+* In the login.php, the validation is done (currently againt static values)
+
 
 ```
 <div ng-view></div>
