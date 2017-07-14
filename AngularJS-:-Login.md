@@ -124,7 +124,7 @@ echo 'wrong';
 ?>
 ```
 
-**step 4. Create welcome.php**
+**Step 4. Create welcome.php**
 
 The user will be redirected to welcome.php after authenticated from API. Add success message on this page.
 
