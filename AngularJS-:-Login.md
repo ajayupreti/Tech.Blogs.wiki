@@ -1,4 +1,4 @@
-In today’s I will explain a very useful tutorial which will help all AngularJS beginner and just started with angularJS, then you should keep close attention in this post. This is a very basic tutorial which helps you to create a simple login page using angular js, PHP, and MySQL.
+Today i decided to create a simple login form that will POST data to PHP & in the PHP file we can check the posted data against the values in our MySQL database.
 
 ### Login conditions
 
