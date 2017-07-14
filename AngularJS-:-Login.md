@@ -105,12 +105,11 @@ echo 'wrong';
 
 **Step 3: Let us create our external javascript file…(logger.js)**
 
-```
-'use strict';
-/*
 We want to write a function which will communicate with our php file
 for user authentication.
-*/
+
+```
+'use strict';
 var app = angular.module('myapp', [])
 app.controller('empcontroller', function($scope, $http){
 $scope.insertdata=function(){
