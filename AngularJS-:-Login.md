@@ -47,6 +47,12 @@ Now let's create a new view for the user to Login. Inside the app, directory cre
 
 **Step 1: Create your HTML (login.html)**
 
+We will be adding 'ng-app=”myapp”' after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
+After that, we need to add the controller to form tag like ng-controller=”empcontroller”
+– we are going to define formCtrl in formjs.js to tell what are the action need to do with that form
+Lastly we will add ng-click=”insertdata()”
+On clicking the button, it will go to insertdata function .
+
 ```
 <html ng-app="myapp">
 <head>
