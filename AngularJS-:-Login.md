@@ -75,10 +75,7 @@ Now let's create a new view for the user to Login. Inside the app, directory cre
 /*
 in this tutorial, we want a web app which will authenticate users
 before a user can have access to the content of our web app
- 
-just like i made mention of ...in the previous tutorial,
-the $con is to create a new mysqli function, which will help to connect to our database.
-if you want to know more about this, try to go to https://easyboy2.wordpress.com/2016/06/20/using-angujarjs-with-php-mysqli-with-the-aid-of-xamp/*/
+
 $con = new mysqli("localhost", "root", "1234", "tutorial1");
  
 $data = json_decode(file_get_contents("php://input"));
