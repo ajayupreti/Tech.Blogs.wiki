@@ -79,9 +79,9 @@ ngView is a directive which helps to render the view attached to a particular ro
 
 **Step 2: Let us create our external javascript file (logger.js)**
 
-First, we are going to define the module as “myapp”.(We have already included in HTML as mentioned above).
-Next to that we will define our controller with two dependency, ‘$scope’ and ‘$http’. $scope is for current scope and $http for ajax submission.
-Later we will define insertdata function and we will pass the validation status as a parameter.
+* First, we are going to define the module as “myapp”.(We have already included in HTML as mentioned above).
+* Next to that we will define our controller with two dependency, ‘$scope’ and ‘$http’. $scope is for current scope and $http for ajax submission.
+* Later we will define insertdata function and we will pass the validation status as a parameter.
 
 ```
 var app = angua=r.module('myapp', [])
