@@ -77,40 +77,7 @@ ngView is a directive which helps to render the view attached to a particular ro
 </html>
 ```
 
-**Step 3: let’s create our PHP (login.php) file that will help in connecting us to our local database (using WAMP or XAMP ).**
-
-Now we are going to look on PHP part of angular js with PHP.
-For that we can use the below code:
-
-
-```
-<?php
-/*
-in this tutorial, we want a web app which will authenticate users
-before a user can have access to the content of our web app
-
-$con = new mysqli("localhost", "root", "12", "tutorial1");
- 
-$data = json_decode(file_get_contents("php://input"));
-$username = mysqli_real_escape_string($con, $data->theusername);
-$password = mysqli_real_escape_string($con,$data->thepassword);
- 
-/*Note: we now have a new table in our database with the name
-authentication*/
- 
-$query =("SELECT id FROM authentication WHERE username= '$username' and password= '$password'");
-$que = mysqli_query($con, $query);
-$count = mysqli_num_rows($que);
- 
-if($count==1){
-echo 'correct';}
-else{
-echo 'wrong';
-}
-?>
-```
-
-**Step 3: Let us create our external javascript file (logger.js)**
+**Step 2: Let us create our external javascript file (logger.js)**
 
 First, we are going to define the module as “myapp”.(We have already included in HTML as mentioned above).
 Next to that we will define our controller with two dependency, ‘$scope’ and ‘$http’. $scope is for current scope and $http for ajax submission.
@@ -140,7 +107,28 @@ $scope.errorMsg = 'Unable to LOGIN';
 }});
 ```
 
+**Step 3: let’s create our PHP (login.php) file that will help in connecting us to our local database (using WAMP or XAMP ).**
 
+Now we are going to look on PHP part of angular js with PHP.
+For that we can use the below code:
+
+
+```
+<?php
+$con = new mysqli("localhost", "root", "", "login");
+$data = json_decode(file_get_contents("php://input"));
+$username = mysqli_real_escape_string($con, $data->theusername);
+$password = mysqli_real_escape_string($con,$data->thepassword);
+$query =("SELECT id FROM authentication WHERE username= '$username' and password= '$password'");
+$que = mysqli_query($con, $query);
+$count = mysqli_num_rows($que);
+if($count==1){
+echo 'correct';}
+else{
+echo 'wrong';
+}
+?>
+```
 
 
 
