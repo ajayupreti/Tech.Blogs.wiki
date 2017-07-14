@@ -45,7 +45,7 @@ Clearly, for routes that do not require a login, we set requireLogin to false. W
 The following is an example of how I might write such a wrapper for the $modal service.
 
 ```
-/ loginModal.js
+// loginModal.js
 
 app.service('loginModal', function ($modal, $rootScope) {
 
