@@ -45,10 +45,10 @@ ngView is a directive which helps to render the view attached to a particular ro
 
 **Step 1: Create your HTML (login.html)**
 
-* We will be adding 'ng-app=”myapp”' after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
+* We will be adding ng-app=”myapp” after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
 * After that, we need to add the controller to form tag like ng-controller=”empcontroller”
 * Lastly we will add ng-click=”insertdata()”
-* On clicking the button, it will go to insertdata function .
+
 
 ```
 <html ng-app="myapp">
@@ -77,7 +77,11 @@ ngView is a directive which helps to render the view attached to a particular ro
 </html>
 ```
 
-**Step 2: let’s create our PHP (login.php) file that will help in connecting us to our local database (using WAMP or XAMP ).**
+**Step 3: let’s create our PHP (login.php) file that will help in connecting us to our local database (using WAMP or XAMP ).**
+
+Now we are going to look on PHP part of angular js with PHP.
+For that we can use the below code:
+
 
 ```
 <?php
@@ -85,7 +89,7 @@ ngView is a directive which helps to render the view attached to a particular ro
 in this tutorial, we want a web app which will authenticate users
 before a user can have access to the content of our web app
 
-$con = new mysqli("localhost", "root", "1234", "tutorial1");
+$con = new mysqli("localhost", "root", "12", "tutorial1");
  
 $data = json_decode(file_get_contents("php://input"));
 $username = mysqli_real_escape_string($con, $data->theusername);
@@ -106,14 +110,14 @@ echo 'wrong';
 ?>
 ```
 
-**Step 3: Let us create our external javascript file…(logger.js)**
+**Step 3: Let us create our external javascript file (logger.js)**
 
-We want to write a function which will communicate with our php file
-for user authentication.
+First, we are going to define the module as “myapp”.(We have already included in HTML as mentioned above).
+Next to that we will define our controller with two dependency, ‘$scope’ and ‘$http’. $scope is for current scope and $http for ajax submission.
+Later we will define insertdata function and we will pass the validation status as a parameter.
 
 ```
-'use strict';
-var app = angular.module('myapp', [])
+var app = angua=r.module('myapp', [])
 app.controller('empcontroller', function($scope, $http){
 $scope.insertdata=function(){
 console.log("triggered");
