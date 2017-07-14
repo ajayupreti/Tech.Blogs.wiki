@@ -10,11 +10,11 @@ There are only three points in the application where the login modal should appe
 
 we'll be defining our application routes, for example, how to handle a request like /home. In order to define routes, we'll need an AngularJS module called ngRoute. To use ngRoute we first need to inject it or add it into our application. We'll use angular.module to add the ngRoute module to our app as shown below: 
 
-'''
+```
 angular.module('myApp', [
   'ngRoute'
 ])
-'''
+```
 
 The ngRoute module has a component called $routeProvider which is useful for configuring routes. We'll inject $routeProvider into the config method of angular.module and define our routes in its callback function as shown below:
 
