@@ -43,15 +43,12 @@ config(['$routeProvider', function($routeProvider) {
 
 ngView is a directive which helps to render the view attached to a particular route into the main layout, index.html. So each time the route changes, the content of the above-shown div changes.
 
-Now let's create a new view for the user to Login. Inside the app, directory creates a new folder called home. Inside the home, create two files called home.html and home.js. Open up home.html and include the following HTML code:
-
 **Step 1: Create your HTML (login.html)**
 
-We will be adding 'ng-app=”myapp”' after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
-After that, we need to add the controller to form tag like ng-controller=”empcontroller”
-– we are going to define formCtrl in formjs.js to tell what are the action need to do with that form
-Lastly we will add ng-click=”insertdata()”
-On clicking the button, it will go to insertdata function .
+* We will be adding 'ng-app=”myapp”' after the HTML tag -ng-app tells the angular, this block needs to be watched by the angular module.
+* After that, we need to add the controller to form tag like ng-controller=”empcontroller”
+* Lastly we will add ng-click=”insertdata()”
+* On clicking the button, it will go to insertdata function .
 
 ```
 <html ng-app="myapp">
