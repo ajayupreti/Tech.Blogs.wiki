@@ -1,4 +1,4 @@
-## The conditions
+### The conditions
 
 There are only three points in the application where the login modal should appear:
 
@@ -6,7 +6,7 @@ There are only three points in the application where the login modal should appe
 * When I am not logged in and I attempt to visit a page that requires a login, e.g. my profile page.
 * When I attempt to make a request that requires a login, e.g. my session has expired whilst I’m attempting to post something.
 
-## Determining which pages require a logged in user
+### Determining which pages require a logged in user
 
 There are many advantages to using ui-router over ngRoute and in this case, we will be taking advantage of how we can attach additional properties to a route and how those properties will cascade down to the children of that route. In the following code, we make sure to set a requireLogin property for each state.
 
@@ -37,3 +37,33 @@ app.config(function ($stateProvider) {
 
 });
 ```
+
+Clearly, for routes that do not require a login, we set requireLogin to false. We could leave this undefined, but I prefer to show my intent.
+
+### Building the loginModal service
+
+The following is an example of how I might write such a wrapper for the $modal service.
+
+```
+/ loginModal.js
+
+app.service('loginModal', function ($modal, $rootScope) {
+
+  function assignCurrentUser (user) {
+    $rootScope.currentUser = user;
+    return user;
+  }
+
+  return function() {
+    var instance = $modal.open({
+      templateUrl: 'views/loginModalTemplate.html',
+      controller: 'LoginModalCtrl',
+      controllerAs: 'LoginModalCtrl'
+    })
+
+    return instance.result.then(assignCurrentUser);
+  };
+
+});
+```
+
