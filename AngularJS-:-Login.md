@@ -1,12 +1,14 @@
 In today’s I will explain a very useful tutorial which will help all AngularJS beginner and just started with angularJS, then you should keep close attention in this post. This is a very basic tutorial which helps you to create a simple login page using angular js, PHP, and MySQL.
 
-### The conditions
+### Login conditions
 
 **There are only three points in the application where the login modal should appear:**
 
 * When I’m on a welcome page and I click “Login”.
 * When I am not logged in and I attempt to visit a page that requires a login, e.g. my profile page.
 * When I attempt to make a request that requires a login, e.g. my session has expired whilst I’m attempting to post something.
+
+### Routing of pages
 
 **we'll be defining our application routes, for example, how to handle a request like /home. In order to define routes, we'll need an AngularJS module called ngRoute. To use ngRoute we first need to inject it or add it into our application. We'll use angular.module to add the ngRoute module to our app as shown below:** 
 
