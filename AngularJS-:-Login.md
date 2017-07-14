@@ -8,64 +8,70 @@ There are only three points in the application where the login modal should appe
 * When I am not logged in and I attempt to visit a page that requires a login, e.g. my profile page.
 * When I attempt to make a request that requires a login, e.g. my session has expired whilst I’m attempting to post something.
 
-### Determining which pages require a logged in user
+we'll be defining our application routes, for example, how to handle a request like /home. In order to define routes, we'll need an AngularJS module called ngRoute. To use ngRoute we first need to inject it or add it into our application. We'll use angular.module to add the ngRoute module to our app as shown below: 
 
-There are many advantages to using ui-router over ngRoute and in this case, we will be taking advantage of how we can attach additional properties to a route and how those properties will cascade down to the children of that route. In the following code, we make sure to set a requireLogin property for each state.
+'''
+angular.module('myApp', [
+  'ngRoute'
+])
+'''
 
-```
-// routes.js
-
-app.config(function ($stateProvider) {
-
-  $stateProvider
-    .state('welcome', {
-      url: '/welcome',
-      // ...
-      data: {
-        requireLogin: false
-      }
-    })
-    .state('app', {
-      abstract: true,
-      // ...
-      data: {
-        requireLogin: true // this property will apply to all children of 'app'
-      }
-    })
-    .state('app.dashboard', {
-      // child state of `app`
-      // requireLogin === true
-    })
-
-});
-```
-
-Clearly, for routes that do not require a login, we set requireLogin to false. We could leave this undefined, but I prefer to show my intent.
-
-### Building the loginModal service
-
-The following is an example of how I might write such a wrapper for the $modal service.
+The ngRoute module has a component called $routeProvider which is useful for configuring routes. We'll inject $routeProvider into the config method of angular.module and define our routes in its callback function as shown below:
 
 ```
-// loginModal.js
-
-app.service('loginModal', function ($modal, $rootScope) {
-
-  function assignCurrentUser (user) {
-    $rootScope.currentUser = user;
-    return user;
-  }
-
-  return function() {
-    var instance = $modal.open({
-      templateUrl: 'views/loginModalTemplate.html',
-      controller: 'LoginModalCtrl',
-      controllerAs: 'LoginModalCtrl'
-    })
-
-    return instance.result.then(assignCurrentUser);
-  };
-
-});
+ 
+angular.module('myApp', [
+  'ngRoute'
+]).
+config(['$routeProvider', function($routeProvider) {
+     // Routes will be here
+}]);
 ```
+
+Next, open up index.html and remove the script references to view1 and view2. Remove everything from the body of index.html except the script references and the div shown below with the ngView directive.
+
+```
+<div ng-view></div>
+```
+
+ngView is a directive which helps to render the view attached with a particular route into the main layout, index.html. So each time the route changes, the content of the above shown div changes.
+
+Now let's create a new view for the user to sign in. Inside the app directory create a new folder called home. Inside home, create two files called home.html and home.js. Open up home.html and include the following HTML code:
+
+```
+<!DOCTYPE html>
+<html lang="en" ng-app="myApp">
+ 
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="icon" href="http://getbootstrap.com/favicon.ico">
+ 
+    <title>AngularJS & Firebase Web App</title>
+ 
+    <link href="http://getbootstrap.com/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="http://getbootstrap.com/examples/signin/signin.css" rel="stylesheet">
+ 
+    <link href="justified-nav.css" rel="stylesheet">
+ 
+</head>
+ 
+<body>
+ 
+    <div class="container">
+        <div class="jumbotron" style="padding-bottom:0px;">
+            <h2>AngularJS & Firebase App!</h2>
+        </div>
+        <form class="form-signin" role="form">
+            <input type="email" class="form-control" placeholder="Email address" required="" autofocus="">
+            <input type="password" class="form-control" placeholder="Password" required="">
+            <label class="checkbox">
+                <a href="#"> Sign Up</>
+        </label>
+        <button class="btn btn-lg btn-primary btn-block" type="submit">Sign in</button>
+      </form>
+    </div>
+</body>
+</html>
+```
+
 
