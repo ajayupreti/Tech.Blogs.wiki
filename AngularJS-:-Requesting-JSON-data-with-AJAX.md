@@ -8,19 +8,34 @@ There are plenty of ways to implement data into your Angular services — so
 ```
 [
     {
-        “name”: “Andrew Owen”,
+        “name”: “Ankit”,
         “age” : “26”,
         “eyeColor” : “blue”
     },
     {
-        “name”: “Susan Que”,
+        “name”: “Sushant”,
         “age” : “45”,
         “eyeColor”: “hazel”
     },
     {
-        “name”: “John Doe”,
-        “age” : “45”,
+        “name”: “John”,
+        “age” : “35”,
         “eyeColor”: “brown”
     }
 ]
+```
+
+# Custom Angular Services and $HTTP
+To get our data into our app, we need to hook it up to an Angular Service. Angular Services help our app by keeping the server side logic separate from our business logic. In our case, we’ll use it to handle API requests to retrieve our mock data. This will ensure that we can reuse those requests while also keeping that code out of our controller. Our service, which is a normal javascript file, looks like this:
+
+```
+(function() {
+    
+    var app = angular.module(‘modusDemo’);
+    app.service(‘userService’, function($http) {
+        this.getUsers =function() {
+            return $http.get(‘userData.json’);
+        }
+    })
+})();
 ```
