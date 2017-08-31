@@ -1,4 +1,4 @@
-## 1.Improving the Page Load Time
+# 1. Improving the Page Load Time
 The users can easily add AngularJS to a web page with the <script> tag. But often the framework and related scripts impact the loading of HTML code. The developers can easily improve the page load time by placing the entire <script> tag at the bottom of the page. When AngularJS and related scripts are placed at the bottom of the page, the HTML code can be loaded without any interruption and delay.
 ## 2.Manipulating DOM with Custom Directives
 Unlike other JavaScript development tools, AngularJS is not designed with built-in features to modify and manipulate the document object model (DOM). But it still allows users to modify and manipulate DOM with a variety of directives. The developers can easily make changes to the DOM by using the pre-built directives provided by the framework. Also, they have option to create custom directives to manipulate DOM. However, they must get the custom directives tested thoroughly along with other JavaScript code.
