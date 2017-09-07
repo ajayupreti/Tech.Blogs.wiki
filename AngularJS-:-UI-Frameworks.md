@@ -9,6 +9,9 @@ As its name indicates, UI Bootstrap is a collection of Bootstrap components writ
 Videogular is an HTML5 video application framework for AngularJS web applications and websites. It offers a bindable application programming interface (API). It works for both desktop and mobile devices.
 
 ## Angular Foundation
+Angular Foundation is built on a modern, responsive front-end framework named Foundation. The framework offers several directives based on Foundation’s markup and CSS components. Some of them include, accordion, alert, dropdown, interchange, trigger, pagination, popover and progress bar.
+
+
 ## Protractor
 The protractor is a Node.js testing framework for AngularJS applications. In Protractor, a browser is controlled using the JSON Webdriver Wire Protocol, which performs actions like finding and interacting with DOM elements in an asynchronous manner. Hence, it allows running tests against an application running in a real browser just like a user would natively do.
 
