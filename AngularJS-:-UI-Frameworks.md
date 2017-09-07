@@ -29,3 +29,5 @@ The development framework enables developers to create responsive and beautiful 
 
 ## LumX:
 LumX is a fully-responsive front-end framework based on Google material design guidelines and optimized for AngularJS. Lumx is built with SAAS, Neat and Bourbon providing customizable application design for smooth functionality and cool features.
+
+AngularJS is a relatively new technology improving every day. A lot of AngularJS frameworks will be developed and made available in the near future. Till then, you can choose any framework from this list depending upon your project requirements.
