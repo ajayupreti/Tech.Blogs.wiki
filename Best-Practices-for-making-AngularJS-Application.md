@@ -1,6 +1,6 @@
 This article lists some of the best practices that would be useful for developers while they are coding with AngularJS. 
 
-Here are some good practices for AngularJS applications separated in five categories:
+Here are some good practices for AngularJS applications separated into five categories:
 
 ## 1. Improving the Page Load Time
 The users can easily add AngularJS to a web page with the <script> tag. But often the framework and related scripts impact the loading of HTML code. The developers can easily improve the page load time by placing the entire <script> tag at the bottom of the page. When AngularJS and related scripts are placed at the bottom of the page, the HTML code can be loaded without any interruption and delay.
@@ -26,9 +26,9 @@ AngularJS allows developers to organize and control the application through indi
 While developing an AngularJS application, programmers find it daunting to structure its files and resources efficiently. But they can always structure of files efficiently by following the techniques recommended by the AngularJS development team. The programmers can always consider using the angular-seed project, which is designed as a basic skeleton of common AngularJS projects. They can simply clone the repository to organize the resources effectively. Likewise, the developers can also use tools like Yeoman to structure the files and add other popular JavaScript development tools to AngularJS.
 
 ## 7. Performing Unit Tests
-* As mentioned above, one should try and avoid using controller methods for DOM manipulation. That would bring views code inside the methods and make it difficult to test.
+
 * One may want to use Jasmine/Karma combination for doing controller methods testing.
-* Protractor framework can be used for E2E testing, as recommended. Read more on Angular page for E2E testing.
+* Protractor framework can be used for E2E testing, as recommended. Read more on the Angular page for E2E testing.
 
 ## References
 https://docs.angularjs.org/guide
