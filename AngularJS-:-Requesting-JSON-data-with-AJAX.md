@@ -30,7 +30,14 @@ There are plenty of ways to implement data into your Angular services — so
 ```
 
 ## Custom Angular Services and $HTTP
-To get our data into our app, we need to hook it up to an Angular Service. Angular Services help our app by keeping the server side logic separate from our business logic. In our case, we’ll use it to handle API requests to retrieve our mock data. This will ensure that we can reuse those requests while also keeping that code out of our controller. Our service, which is a normal javascript file, looks like this:
+
+The $http service has several functions you can use to send AJAX requests. These are:
+
+* $http.get(url, config)
+* $http.post(url, data, config)
+* $http.put(url, data, config)
+* $http.delete(url, config)
+* $http.head(url, config)
 
 ```
 (function() {
@@ -44,7 +51,7 @@ To get our data into our app, we need to hook it up to an Angular Service. Angul
 })();
 ```
 
-As you can see, `app.service` takes two parameters: a name so we can reference it in our controller, and a function that contains the code our service executes. From here, you can declare any number of functions you want your service to have access to. You can even have your service include other services so you can use services inside your service (because yo dog, I heard you like services). One of those services is one we use in the code above: `$http`.
+As you can see, `app.service` takes two parameters: a name so we can reference it in our controller, and a function that contains the code our service executes.
 
 `$http` is a core angular service, meaning it comes with Angular right out of the box; there’s no need to define what it does beforehand. According to AngularJS’ own docs, `$http` facilitates communication with remote HTTP servers via the XMLHttpRequest object. In short, if you pass `$http` a URL or local file with the proper response method (in our case `GET`) it will return data from that location.
 
