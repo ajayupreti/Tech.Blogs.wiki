@@ -1,6 +1,4 @@
-AngularJS is one of those tools that contribute immensely towards making JavaScript the most widely used client-side programming language. The structural web application framework makes it easier for developers to create dynamic web pages by using HTML as a template language. The users can take advantage of the features of AngularJS to express various components of the web application clearly by extending HTML with new attributes.
-
-As the open source web application framework supports model-view-controller (MVC) design pattern, the developers can keep the user interface (UI) and business logic of the web application separate.
+As we are aware, a framework is an important part of application development. AngularJS is one such framework which is gaining popularity for its potential to simplify application development. AngularJS is a MVW JavaScript framework maintained by Google and a community of enthusiastic developers.
 
 Overview of Commonly Used UI Frameworks for AngularJS-
 
