@@ -1,3 +1,5 @@
+This article lists some of the best practices that would be useful for developers while they are coding with AngularJS. These are out of my own experiences while working on AngularJS
+
 ## 1. Improving the Page Load Time
 The users can easily add AngularJS to a web page with the <script> tag. But often the framework and related scripts impact the loading of HTML code. The developers can easily improve the page load time by placing the entire <script> tag at the bottom of the page. When AngularJS and related scripts are placed at the bottom of the page, the HTML code can be loaded without any interruption and delay.
 
