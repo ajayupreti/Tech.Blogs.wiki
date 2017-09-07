@@ -9,21 +9,9 @@ There are plenty of ways to implement data into your Angular services — so
 
 ```
 [
-    {
-        “name”: “Ankit”,
-        “age” : “26”,
-        “color” : “blue”
-    },
-    {
-        “name”: “Sushant”,
-        “age” : “45”,
-        “color”: “black”
-    },
-    {
-        “name”: “John”,
-        “age” : “35”,
-        “color”: “brown”
-    }
+    { “name”: “Ankit”, “age” : “26”, “color” : “blue” },
+    { “name”: “Sushant”, “age” : “45”, “color”: “black” },
+    { “name”: “John”, “age” : “35”, “color”: “brown” }
 ]
 ```
 
