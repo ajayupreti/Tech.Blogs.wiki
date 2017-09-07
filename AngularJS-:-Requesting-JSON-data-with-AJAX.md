@@ -14,17 +14,17 @@ There are plenty of ways to implement data into your Angular services — so
     {
         “name”: “Ankit”,
         “age” : “26”,
-        “eyeColor” : “blue”
+        “color” : “blue”
     },
     {
         “name”: “Sushant”,
         “age” : “45”,
-        “eyeColor”: “hazel”
+        “color”: “black”
     },
     {
         “name”: “John”,
         “age” : “35”,
-        “eyeColor”: “brown”
+        “color”: “brown”
     }
 ]
 ```
