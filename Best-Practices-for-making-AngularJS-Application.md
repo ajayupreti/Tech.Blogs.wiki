@@ -1,4 +1,6 @@
-This article lists some of the best practices that would be useful for developers while they are coding with AngularJS. These are out of my own experiences while working on AngularJS
+This article lists some of the best practices that would be useful for developers while they are coding with AngularJS. 
+
+Here are some good practices for AngularJS applications separated in five categories:
 
 ## 1. Improving the Page Load Time
 The users can easily add AngularJS to a web page with the <script> tag. But often the framework and related scripts impact the loading of HTML code. The developers can easily improve the page load time by placing the entire <script> tag at the bottom of the page. When AngularJS and related scripts are placed at the bottom of the page, the HTML code can be loaded without any interruption and delay.
@@ -14,9 +16,7 @@ While using AngularJS, the developers can inject dependencies in a number of way
 Regarding the object scope that we have in AngularJS, we have three simple rules:
 
 * The scope must be write-only in the controllers, meaning that the controller is in charge of using another component, like a service, to get the data that the template will show and write this data in an object of the scope.
-
 * The scope must be read-only in the templates, meaning that even if AngularJS allows us to write code that modifies the scope in the templates, it’s something that we must be very cautious about and probably shouldn’t do.
-
 * Do not create properties in the scope but object! It’s a common mistake to think that the scope is the model component that AngularJS talks about. In fact, the scope is just a way to bind our model with the template, so the model must be a javascript object, to use a simple property can and will give issues later on with the scope hierarchy.
 
 ## 5. Organizing the Application through Modules
