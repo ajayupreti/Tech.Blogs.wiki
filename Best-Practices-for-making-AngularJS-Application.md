@@ -26,6 +26,9 @@ AngularJS allows developers to organize and control the application through indi
 While developing an AngularJS application, programmers find it daunting to structure its files and resources efficiently. But they can always structure of files efficiently by following the techniques recommended by the AngularJS development team. The programmers can always consider using the angular-seed project, which is designed as a basic skeleton of common AngularJS projects. They can simply clone the repository to organize the resources effectively. Likewise, the developers can also use tools like Yeoman to structure the files and add other popular JavaScript development tools to AngularJS.
 
 ## 7. Performing Unit Tests
-The users also need to keep in mind a number of points while unit testing AngularJS applications. When they use manipulate DOM using controller methods, the view code is included in the controller methods. The code inclusion makes it difficult for developers to perform unit testing. Hence, they must avoid using controller methods for DOM manipulation. Likewise, they can test the controller methods more efficiently by combining tools like Karma and Jasmine. Also, they can consider performing E2E testing with robust tools like Protractor frameworks. They must follow some simple rules during coding to unit test the AngularJS applications without any hassle.
+* As mentioned above, one should try and avoid using controller methods for DOM manipulation. That would bring views code inside the methods and make it difficult to test.
+* One may want to use Jasmine/Karma combination for doing controller methods testing.
+* Protractor framework can be used for E2E testing, as recommended. Read more on Angular page for E2E testing.
 
-At present, AngularJS is maintained by Google. The Google engineers have recommended an elaborate style guide for web developers. So the users must refer to the style guide recommended by the engineers at Google. At the same time, they must use the most recent version of the JavaScript framework to avail a number of advanced features and functionality.
+## References
+https://docs.angularjs.org/guide
