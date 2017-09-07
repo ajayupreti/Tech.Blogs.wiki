@@ -3,8 +3,6 @@ In AngularJS you can send AJAX requests in several different ways. These are:
 * AJAX calls via the $http service.
 * JSONP calls via the $http service.
 * REST type calls.
-Note: So far only the $http service is covered (both normal AJAX and JSONP), but that is enough to get you started using AJAX in AngularJS.
-
 
 ## JSON Data
 There are plenty of ways to implement data into your Angular services — some open source and others not so much. For the sake of simplicity, this tutorial will use static JSON files. Here is an example of some mock user data you might want to include in your app:
