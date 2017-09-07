@@ -1,8 +1,8 @@
 AngularJS is one of those tools that contribute immensely towards making JavaScript the most widely used client-side programming language. The structural web application framework makes it easier for developers to create dynamic web pages by using HTML as a template language. The users can take advantage of the features of AngularJS to express various components of the web application clearly by extending HTML with new attributes.
 
-As the open source web application framework supports model-view-controller (MVC) design pattern, the developers can keep the user interface (UI) and business logic of the web application separate. Also, they can use a number of UI frameworks in AngularJS to build the user interface of the application without putting extra time and effort. The ready-to-use UI components provided by these AngularJS based frameworks helps developers to build custom web applications rapidly without writing custom CSS style for individual components.
+As the open source web application framework supports model-view-controller (MVC) design pattern, the developers can keep the user interface (UI) and business logic of the web application separate.
 
-Overview of Commonly Used UI Frameworks for AngularJS
+Overview of Commonly Used UI Frameworks for AngularJS-
 
 ## Suave: 
 The framework is designed specifically to facilitate web application development with AngularJS. The users can take advantage of the CSS definitions, directives and services provided by Suave to build a variety of web-based user interfaces rapidly. The UI components provided by Suave are already included in bundle-files. So the users are not required to include the components separately. They can simply use a command to include Suave UI in their project through Bower.
