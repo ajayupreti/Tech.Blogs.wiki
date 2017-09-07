@@ -25,7 +25,7 @@ There are plenty of ways to implement data into your Angular services — so
 ]
 ```
 
-# Custom Angular Services and $HTTP
+## Custom Angular Services and $HTTP
 To get our data into our app, we need to hook it up to an Angular Service. Angular Services help our app by keeping the server side logic separate from our business logic. In our case, we’ll use it to handle API requests to retrieve our mock data. This will ensure that we can reuse those requests while also keeping that code out of our controller. Our service, which is a normal javascript file, looks like this:
 
 ```
@@ -44,7 +44,7 @@ As you can see, `app.service` takes two parameters: a name so we can reference i
 
 `$http` is a core angular service, meaning it comes with Angular right out of the box; there’s no need to define what it does beforehand. According to AngularJS’ own docs, `$http` facilitates communication with remote HTTP servers via the XMLHttpRequest object. In short, if you pass `$http` a URL or local file with the proper response method (in our case `GET`) it will return data from that location.
 
-# Linking to Your Controller and HTML
+## Linking to Your Controller and HTML
 Now that we have our service, we need to use it. As previously mentioned, our service is now usable throughout our project and we can include it in our controller file. In the same way, we included `$http` in our service, we can include our service in our controller by passing it as an argument. Take a look at the controller setup below:
 ```
 (function() {
