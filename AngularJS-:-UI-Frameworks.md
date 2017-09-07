@@ -5,8 +5,11 @@ Overview of Commonly Used UI Frameworks for AngularJS-
 ## UI Bootstrap:
 As its name indicates, UI Bootstrap is a collection of Bootstrap components written in AngularJS. The web developers can use the repository of components with dependencies like AngularJS, Bootstrap CSS, Angular-animate, and Angular-touch. As the directives included in the repository have external markup, the developers have the option to use the markup as templates. They can further make changes to the external markup to create custom templates according to their specific requirements. Also, they are required to use the code of required directives, as each directive has its own AngularJS module.
 
+## Videogular
+Videogular is an HTML5 video application framework for AngularJS web applications and websites. It offers a bindable application programming interface (API). It works for both desktop and mobile devices.
+
 ## Protractor
-Protractor is a Node.js testing framework for AngularJS applications. In Protractor, a browser is controlled using the JSON Webdriver Wire Protocol, which performs actions like finding and interacting with DOM elements in an asynchronous manner. Hence, it allows running tests against an application running in a real browser just like a user would natively do.
+The protractor is a Node.js testing framework for AngularJS applications. In Protractor, a browser is controlled using the JSON Webdriver Wire Protocol, which performs actions like finding and interacting with DOM elements in an asynchronous manner. Hence, it allows running tests against an application running in a real browser just like a user would natively do.
 
 ## Suave: 
 The framework is designed specifically to facilitate web application development with AngularJS. The users can take advantage of the CSS definitions, directives and services provided by Suave to build a variety of web-based user interfaces rapidly. The UI components provided by Suave are already included in bundle-files. So the users are not required to include the components separately. They can simply use a command to include Suave UI in their project through Bower.
