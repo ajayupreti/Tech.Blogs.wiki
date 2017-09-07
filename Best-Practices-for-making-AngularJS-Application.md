@@ -3,7 +3,11 @@ This article lists some of the best practices that would be useful for developer
 Here are some good practices for AngularJS applications separated into five categories:
 
 ## 1. Structure
-While developing an AngularJS application, programmers find it daunting to structure its files and resources efficiently. But they can always structure of files efficiently by following the techniques recommended by the AngularJS development team. The programmers can always consider using the angular-seed project, which is designed as a basic skeleton of common AngularJS projects. They can simply clone the repository to organize the resources effectively. Likewise, the developers can also use tools like Yeoman to structure the files and add other popular JavaScript development tools to AngularJS.
+When we start to build an AngularJS application sometimes we don’t know exactly how to organise our files or even know what files we need. For this, the AngularJS team recommends two solutions:
+* Use the angular-seed (https://github.com/angular/angular-seed) project, which is basically a skeleton of a typical AngularJS application. You just need to clone the repository.
+* The other recommendation is to use yeoman (http://yeoman.io/) which is a tool that will basically create the skeleton and add other tools such as bower and grunt, which are widely used in the development of javascript applications according to the user preferences.
+
+You need to be very careful with these tools that seem to be very useful in the beginning because you need to think first about what your project needs are. For example, angular-seed will create a folder named ‘app’ where all the static deployable files are and inside we will have a folder named ‘js’ with all our javascript files like ‘controllers.js’, ‘services.js’, etc
 
 ## 2. Improving the Page Load Time
 The users can easily add AngularJS to a web page with the <script> tag. But often the framework and related scripts impact the loading of HTML code. The developers can easily improve the page load time by placing the entire <script> tag at the bottom of the page. When AngularJS and related scripts are placed at the bottom of the page, the HTML code can be loaded without any interruption and delay.
@@ -23,7 +27,7 @@ Regarding the object scope that we have in AngularJS, we have three simple rules
 AngularJS allows developers to organize and control the application through individual modules. Each module contains certain components of the website. But the developers have the option to create modules without any restriction. Hence, many developers prefer creating individual modules for components like services, directives, and controllers. There are always chances that a specific functionality of the web application will require components and dependencies from different modules. So the developers must make it a practice to include related services, directives, controllers and dependencies in the same module to structure the application more flexible.
 
 
-## 7. Performing Unit Tests
+## 6. Performing Unit Tests
 
 * One may want to use Jasmine/Karma combination for doing controller methods testing.
 * Protractor framework can be used for E2E testing, as recommended. Read more on the Angular page for E2E testing.
