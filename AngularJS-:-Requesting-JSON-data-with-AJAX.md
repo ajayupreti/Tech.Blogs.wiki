@@ -1,5 +1,9 @@
-If someone who is only just getting their feet wet with AngularJS development, you’ll eventually reach a point where you can’t learn much more without data to manipulate. 
-Let’s take a simple example: your app has users and you want to display their name and maybe some additional info about them. You don’t have a database or API, but you still want to flesh out the business logic. With Angular Services and JSON data, we can totally make this possible. Let’s start with the JSON data.
+In AngularJS you can send AJAX requests in several different ways. These are:
+
+* AJAX calls via the $http service.
+* JSONP calls via the $http service.
+* REST type calls.
+Note: So far only the $http service is covered (both normal AJAX and JSONP), but that is enough to get you started using AJAX in AngularJS.
 
 
 ## JSON Data
