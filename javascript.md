@@ -59,15 +59,7 @@ Variables are first looked up in the current scope (i.e. the enclosing function)
 
 JavaScript has this weird but fascinating concept called hoisting. All variable declarations are hoisted – every variable gets declared immediately even though their values might not be set immediately.
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
+```
 function hoisting() {
     console.log(hoistedVar);
     var hoistedVar = "hoisted!";
@@ -77,6 +69,7 @@ function hoisting() {
 hoisting();
 //logs undefined
 //hoisted!
+```
 Explanation
 
 Confused? Well, what happens is that all declarations are hoisted to the top before any code execution begins. The above code is totally similar to the one below:
