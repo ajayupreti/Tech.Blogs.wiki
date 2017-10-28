@@ -1,4 +1,4 @@
-Statements and Expressions
+## Statements and Expressions
 
 The MDN documentation defines JavaScript expressions as any valid unit of code that resolves to a value.
 
@@ -20,7 +20,7 @@ Dr. Axel has an excellent post which differentiates both: “you can use express
 
 To simplify; you cannot use the statement above as a condition for an if branch (which expects an expression or value).
 
-Variable Scope
+## Variable Scope
 
 Scope determines the lifetime of variables and where they can be used. Most programming languages have block scope, i.e. variables only exist within enclosing blocks (usually delimited by braces). However, JavaScript has other ideas… Check the code snippet below.
 
@@ -74,7 +74,7 @@ The functionScope variable defined inside the scopeCheck function only exists in
 
 Variables are first looked up in the current scope (i.e. the enclosing function), if not found, then the interpreter continues walking up enclosing scopes until it gets to the global scope. If the variable is not defined still; then the well-known “ReferenceError: variable is not defined” error occurs.
 
-Hoisting
+## Hoisting
 
 JavaScript has this weird but fascinating concept called hoisting. All variable declarations are hoisted – every variable gets declared immediately even though their values might not be set immediately.
 
@@ -170,6 +170,6 @@ function funcHoisting() {
 funcHoisting();
 Declaring variables at the top of functions helps to avoid hoisting surprises.
 
-Conclusion
+## Conclusion
 
 I was going to write about function expressions vs declarations, however I believe these three JavaScript concepts would significantly make it easier to understand that topic. Insha Allaah I’ll publish the function expression vs declaration post next.
