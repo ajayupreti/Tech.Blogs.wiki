@@ -35,9 +35,70 @@ var Saad = new Person("Saad", "Mousliki");
 typeof: a JavaScript unary operator used to return a string that represents the primitive type of a variable,  don’t forget that typeof null will return “object”, and for the majority of object types (Array, Date, and others) will return also “object”.
 Constructor: is a property of the internal prototype property, which could be overridden by code.
 instanceof : is another JavaScript operator that check in all the prototypes chain the constructor it returns true if it’s found and false if not.
-``
+```
 var arr = ["a", "b", "c"];
 typeof arr;   // return "object" 
 arr  instanceof Array // true
 arr.constructor();  //[]
 ```
+
+## 7. Create a Self-calling Function
+
+This is often called a Self-Invoked Anonymous Function or Immediately Invoked Function Expression (IIFE). It is a function that executes automatically when you create it, and has the following form:
+```
+(function(){
+    // some private code that will be executed automatically
+})();  
+(function(a,b){
+    var result = a+b;
+    return result;
+})(10,20)
+```
+
+## 8. Get a random item from an array
+```
+var items = [12, 548 , 'a' , 2 , 5478 , 'foo' , 8852, , 'Doe' , 2145 , 119];
+var  randomItem = items[Math.floor(Math.random() * items.length)];
+```
+
+## 9. Get a random number in a specific range
+
+This code snippet can be useful when trying to generate fake data for testing purposes, such as a salary between min and max.
+
+```
+var x = Math.floor(Math.random() * (max - min + 1)) + min;
+```
+
+## 10. Generate an array of numbers with numbers from 0 to max
+```
+var numbersArray = [] , max = 100;
+
+for( var i=1; numbersArray.push(i++) < max;);  // numbers = [1,2,3 ... 100] 
+```
+
+## 11. Generate a random set of alphanumeric characters
+```
+function generateRandomAlphaNum(len) {
+    var rdmString = "";
+    for( ; rdmString.length < len; rdmString  += Math.random().toString(36).substr(2));
+    return  rdmString.substr(0, len);
+
+}
+```
+
+## 12. Shuffle an array of numbers
+```
+var numbers = [5, 458 , 120 , -215 , 228 , 400 , 122205, -85411];
+numbers = numbers.sort(function(){ return Math.random() - 0.5});
+/* the array numbers will be equal for example to [120, 5, 228, -215, 400, 458, -85411, 122205]  */
+```
+A better option could be to implement a random sort order by code (e.g. : Fisher-Yates shuffle), than using the native sort JavaScript function. For more details take a look to this discussion.
+
+## 13. A string trim function
+
+The classic trim function of Java, C#, PHP and many other languages that remove whitespace from a string doesn’t exist in JavaScript, so we could add it to the String object.
+
+```
+String.prototype.trim = function(){return this.replace(/^s+|s+$/g, "");};  
+```
+
