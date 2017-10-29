@@ -175,3 +175,45 @@ var str = "Lemons are " + store.lemon + ", tomatos are" + store.cherry;
 var str = ["Lemons are ", store.lemon, ", tomatos are", store.cherry].join("");
 </script>
 ```
+
+
+## 19. Use a switch/case statement instead of a series of if/else
+
+Using switch/case is faster when there are more than 2 cases, and it is more elegant (better-organized code). Avoid using it when you have more than 10 cases.
+
+## 20. Use switch/case statement with numeric ranges
+
+Using a switch/case statement with numeric ranges is possible with this trick.
+```
+function getCategory(age) {  
+    var category = "";  
+    switch (true) {  
+        case isNaN(age):  
+            category = "not an age";  
+            break;  
+        case (age >= 50):  
+            category = "Old";  
+            break;  
+        case (age <= 20):  
+            category = "Baby";  
+            break;  
+        default:  
+            category = "Young";  
+            break;  
+    };  
+    return category;  
+}  
+getCategory(5);  // will return "Baby"
+```
+
+## 21. Pass functions, not strings, to setTimeout() and setInterval()
+If you pass a string into setTimeout() or setInterval(), the string will be evaluated the same way as with eval, which is slow.
+```
+//AVOID
+setInterval('doSomethingPeriodically()', 1000);  
+setTimeout('doSomethingAfterFiveSeconds()', 5000);
+
+//BETTER
+setInterval(doSomethingPeriodically, 1000);  
+setTimeout(doSomethingAfterFiveSeconds, 5000);
+````
