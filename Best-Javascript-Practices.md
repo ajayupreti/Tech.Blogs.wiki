@@ -102,3 +102,76 @@ The classic trim function of Java, C#, PHP and many other languages that remove 
 String.prototype.trim = function(){return this.replace(/^s+|s+$/g, "");};  
 ```
 
+## 14. AVOID INCREMENT(++) AND DECREMENT(--) OPERATORS
+
+Due possible security vulnerabilities you should avoid increment and decrement operators.
+```
+<script type="text/javascript">
+//AVOID
+for (var i = 0; i < 10; i++)
+//BETTER
+for (var i = 0; i < 10; i += 1)
+</script>
+```
+
+## 15. THE PROPER WAY FOR ITERATE OVER OBJECTS
+
+Before using an object property you should check if it exists. So you need to use the hasOwnProperty method.
+```
+<script type="text/javascript">
+var store = {'lemon': 8, 'banana': 12, 'orange': 3};
+//WRONG
+for (var x in store) {
+    console.log(x, store[x]);
+}
+//BETTER
+for (var x in store) {
+    if (store.hasOwnProperty(x)) {
+        console.log(x, store[x]);
+    }
+}
+</script>
+```
+
+## 16. OPTIMIZE LOOPS
+Instead of reading the length of an array at every iteration, you should get it only once.
+```
+<script type="text/javascript">
+var haystack = [1,10,13,7,29,0,4,21];
+//AVOID
+for (var i = 0; i < haystack.length; i += 1) {
+    console.log(haystack[i]);
+}
+//BETTER
+for (var i = 0, iCnt = haystack.length; i < iCnt; i += 1) {
+    console.log(haystack[i]);
+}
+</script>
+```
+## 17. STOP TOUCHING THE DOM
+Accessing the DOM is memory expensive and may slow down your javascript program. So it's always better to cache the references to DOM elements.
+```
+<script type="text/javascript">
+//AVOID
+document.getElementById("test").style.display = 'block';
+document.getElementById("test").className = 'my-class';
+document.getElementById("test").innerHTML = 'Hello World';
+//BETTER
+var el = document.getElementById("test");
+el.style.display = 'block';
+el.className = 'my-class';
+el.innerHTML = 'Hello World';
+</script>
+```
+
+## 18. STRING CONCATENATION
+You can concatenate strings in many ways, but most efficient is Array.join()
+```
+<script type="text/javascript">
+var store = {'lemon': 'yellow', 'cherry': 'red'};
+//AVOID
+var str = "Lemons are " + store.lemon + ", tomatos are" + store.cherry;
+//BETTER
+var str = ["Lemons are ", store.lemon, ", tomatos are", store.cherry].join("");
+</script>
+```
