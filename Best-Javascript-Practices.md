@@ -114,7 +114,7 @@ for (var i = 0; i < 10; i += 1)
 </script>
 ```
 
-## 15. THE PROPER WAY FOR ITERATE OVER OBJECTS
+## 15. The Proper way For iterate over objects
 
 Before using an object property you should check if it exists. So you need to use the hasOwnProperty method.
 ```
@@ -133,7 +133,7 @@ for (var x in store) {
 </script>
 ```
 
-## 16. OPTIMIZE LOOPS
+## 16. Optimize Loops
 Instead of reading the length of an array at every iteration, you should get it only once.
 ```
 <script type="text/javascript">
@@ -148,7 +148,7 @@ for (var i = 0, iCnt = haystack.length; i < iCnt; i += 1) {
 }
 </script>
 ```
-## 17. STOP TOUCHING THE DOM
+## 17. Stop Touching the DOM
 Accessing the DOM is memory expensive and may slow down your javascript program. So it's always better to cache the references to DOM elements.
 ```
 <script type="text/javascript">
@@ -164,7 +164,7 @@ el.innerHTML = 'Hello World';
 </script>
 ```
 
-## 18. STRING CONCATENATION
+## 18. String Concatination
 You can concatenate strings in many ways, but most efficient is Array.join()
 ```
 <script type="text/javascript">
