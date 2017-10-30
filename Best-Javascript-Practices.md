@@ -50,14 +50,7 @@ This is often called a Self-Invoked Anonymous Function or Immediately Invoked Fu
 })(10,20)
 ```
 
-## 6. Generate an array of numbers with numbers from 0 to max
-```
-var numbersArray = [] , max = 100;
-
-for( var i=1; numbersArray.push(i++) < max;);  // numbers = [1,2,3 ... 100] 
-```
-
-## 7. Avoid Increment(++) and Decrement(--) Operators
+## 6. Avoid Increment(++) and Decrement(--) Operators
 
 Due possible security vulnerabilities you should avoid increment and decrement operators.
 ```
@@ -69,7 +62,7 @@ for (var i = 0; i < 10; i += 1)
 </script>
 ```
 
-## 8. Stop Touching the DOM
+## 7. Stop Touching the DOM
 Accessing the DOM is memory expensive and may slow down your javascript program. So it's always better to cache the references to DOM elements.
 ```
 <script type="text/javascript">
@@ -85,7 +78,7 @@ el.innerHTML = 'Hello World';
 </script>
 ```
 
-## 9. String Concatination
+## 8. String Concatination
 You can concatenate strings in many ways, but most efficient is Array.join()
 ```
 <script type="text/javascript">
@@ -98,11 +91,11 @@ var str = ["Lemons are ", store.lemon, ", tomatos are", store.cherry].join("");
 ```
 
 
-## 10. Use a switch/case statement instead of a series of if/else
+## 9. Use a switch/case statement instead of a series of if/else
 
 Using switch/case is faster when there are more than 2 cases, and it is more elegant (better-organized code). Avoid using it when you have more than 10 cases.
 
-## 11. Use switch/case statement with numeric ranges
+## 10. Use switch/case statement with numeric ranges
 
 Using a switch/case statement with numeric ranges is possible with this trick.
 ```
@@ -127,7 +120,7 @@ function getCategory(age) {
 getCategory(5);  // will return "Baby"
 ```
 
-## 12. Pass functions, not strings, to setTimeout() and setInterval()
+## 11. Pass functions, not strings, to setTimeout() and setInterval()
 If you pass a string into setTimeout() or setInterval(), the string will be evaluated the same way as with eval, which is slow.
 ```
 //AVOID
@@ -142,11 +135,11 @@ setTimeout(doSomethingAfterFiveSeconds, 5000);
 ````
 
 
-## 14. Avoid Multiple "var" Statements
+## 12. Avoid Multiple "var" Statements
 Declare var only once. You can place your var statements everywhere in your program, but it's more readable if you put them at the top of your functions or block scope. Don't forget to declare your variables and functions before using them.
 
 
-## 15. The Proper way For iterate over objects
+## 13. The Proper way For iterate over objects
 
 Before using an object property you should check if it exists. So you need to use the hasOwnProperty method.
 ```
@@ -165,7 +158,7 @@ for (var x in store) {
 </script>
 ```
 
-## 16. Optimize Loops
+## 14. Optimize Loops
 Instead of reading the length of an array at every iteration, you should get it only once.
 ```
 <script type="text/javascript">
