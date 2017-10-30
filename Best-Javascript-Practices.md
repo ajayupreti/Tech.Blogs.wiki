@@ -1,4 +1,4 @@
-In this article, I’ll share a set of JavaScript tips, tricks and best practices that should be known by all JavaScript developers regardless of their browser/engine or the SSJS (Server Side JavaScript) interpreter.
+In this blog, I’ll share a set of Javascript best practices.
 
 ## 1. Use var keyword when assigning a variable’s value for the first time.
 Assignment to an undeclared variable automatically results in a global variable being created. Avoid global variables.
