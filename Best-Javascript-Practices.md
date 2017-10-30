@@ -13,6 +13,26 @@ false == '0' //true
 false === '0' //false
 </script>
 ```
+## 3. Avoid Global variables
+Global variables are visible in every scope. They can be changed by any part of your program at any time. Avoiding global variables in early stage will save you a lot of problems when your code base grows up.
+```
+<script type="text/javascript">
+//AVOID
+var x = 5; //it's global
+window.y = 2; //it's global
+//it's global
+function multiply(x, y) {
+    return x * y;
+}
+//BETTER
+(function () {
+    var x = 5, y = 2;
+    function multiply(x, y) {
+        return x * y;
+    }
+})();
+</script>
+```
 
 ## 4. Use Semicolons for line termination
 The use of semi-colons for line termination is a good practice. You won’t be warned if you forget it because in most cases it will be inserted by the JavaScript parser.
