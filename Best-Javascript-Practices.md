@@ -162,4 +162,4 @@ for (var i = 0, iCnt = haystack.length; i < iCnt; i += 1) {
 ```
 
 ## CONCLUSION
-There are great free tools that can help you to validate, analyze and improve your javascript code. Check out one of the best JSLint and JSHint. 
+There are great free tools that can help you to validate, analyze and improve your javascript code. Check out one of the best [JSLint](http://www.jslint.com/) and [JSHint](http://jshint.com/). 
