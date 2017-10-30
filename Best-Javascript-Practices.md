@@ -4,17 +4,14 @@ In this article, I’ll share a set of JavaScript tips, tricks and best practice
 Assignment to an undeclared variable automatically results in a global variable being created. Avoid global variables.
 
 ## 2. use === instead of ==
-
-The == (or !=) operator performs an automatic type conversion if needed. The === (or !==) operator will not perform any conversion. It compares the value and the type, which could be considered faster than ==.
+Always use === and !== operators because they are reliable. Using their similars == and != may lead to unpredictable results.
 ```
-[10] === 10    // is false
-[10]  == 10    // is true
-'10' == 10     // is true
-'10' === 10    // is false
- []   == 0     // is true
- [] ===  0     // is false
- '' == false   // is true but true == "a" is false
- '' ===   false // is false 
+<script type="text/javascript">
+//AVOID
+false == '0' //true
+//BETTER
+false === '0' //false
+</script>
 ```
 
 ## 4. Use Semicolons for line termination
@@ -114,7 +111,9 @@ getCategory(5);  // will return "Baby"
 If you pass a string into setTimeout() or setInterval(), the string will be evaluated the same way as with eval, which is slow.
 ```
 //AVOID
-setInterval('doSomethingPeriodically()', 1000);  
+setInterval('doSomethingPeriodically()', 1000);   
+Edit Message
+
 setTimeout('doSomethingAfterFiveSeconds()', 5000);
 
 //BETTER
@@ -168,3 +167,6 @@ for (var i = 0, iCnt = haystack.length; i < iCnt; i += 1) {
 }
 </script>
 ```
+
+## CONCLUSION
+There are great free tools that can help you to validate, analyze and improve your javascript code. Check out one of the best JSLint and JSHint. 
