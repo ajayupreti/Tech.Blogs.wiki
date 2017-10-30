@@ -1,3 +1,14 @@
+---
+title:  "Javascript: Best Practices"
+date: 2017-10-30
+author: Ajay Upreti
+categories:
+- blog
+tags:
+- frontend
+---
+
+
 In this blog, I’ll share a set of Javascript best practices.
 
 ## 1. Use var keyword when assigning a variable’s value for the first time.
