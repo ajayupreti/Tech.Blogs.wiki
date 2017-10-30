@@ -130,13 +130,8 @@ numbers = numbers.sort(function(){ return Math.random() - 0.5});
 ```
 A better option could be to implement a random sort order by code (e.g. : Fisher-Yates shuffle), than using the native sort JavaScript function. For more details take a look to this discussion.
 
-## 14. A string trim function
-
-The classic trim function of Java, C#, PHP and many other languages that remove whitespace from a string doesn’t exist in JavaScript, so we could add it to the String object.
-
-```
-String.prototype.trim = function(){return this.replace(/^s+|s+$/g, "");};  
-```
+## 14. Avoid Multiple "var" Statements
+Declare var only once. You can place your var statements everywhere in your program, but it's more readable if you put them at the top of your functions or block scope. Don't forget to declare your variables and functions before using them.
 
 
 ## 15. The Proper way For iterate over objects
