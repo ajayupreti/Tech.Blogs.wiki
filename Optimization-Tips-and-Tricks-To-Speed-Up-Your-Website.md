@@ -1,3 +1,4 @@
+In this blog, I'm going to highlight ways in which you can improve the performance of your own sites.
 # 1. Reduce round trip time (RTTs)
  
 Your browser currently has to ask the server for each element, one at a time. Your logo, then each of the images, then your CSS stylesheet.
@@ -15,7 +16,7 @@ Reduce the amount of elements your server has to send down the tunnel. Fewer ima
  
 Unfortunately, it’s not just the number of boxes. It’s how heavy they are. If all of your elements are big and heavy, it’s going to take up a lot of space in your tunnel. They’ll also move slower. It’s like lorries building up. Each full of heavy boxes.
  
-Luckily, you can compress your website, and everything on it. Using a tool like Gzip. (It’s recognised by 90% of browsers. – That’s pretty much everyone except a few stragglers still using Internet Explorer 4.)
+Luckily, you can compress your website and everything on it. Using a tool like Gzip. (It’s recognized by 90% of browsers. – That’s pretty much everyone except a few stragglers still using Internet Explorer 4.)
  
 The chunkiest parts of your site are the images, HTML, CSS, and Javascript. By compressing them, you can reduce the average ‘weight’ of your site while it transfers.
  
