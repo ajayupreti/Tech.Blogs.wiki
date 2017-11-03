@@ -1,50 +1,16 @@
 In this blog, I'm going to highlight ways in which you can improve the performance of your own sites.
-# 1. Reduce round trip time (RTTs)
- 
-Your browser currently has to ask the server for each element, one at a time. Your logo, then each of the images, then your CSS stylesheet.
- 
-The time it takes to receive it is one round trip.
- 
-The more round trips you have to make, the longer it takes the entire website to load. It’s like packing up your car with boxes, and moving them to a new house.
- 
-The more boxes you’ve got, the more round trips you’ve got to make. The solution? Cut down the amount of boxes you’re taking.
- 
-Reduce the amount of elements your server has to send down the tunnel. Fewer images, less code, fewer plugins.
- 
- 
-# 2. Enable compression on your website
- 
-Unfortunately, it’s not just the number of boxes. It’s how heavy they are. If all of your elements are big and heavy, it’s going to take up a lot of space in your tunnel. They’ll also move slower. It’s like lorries building up. Each full of heavy boxes.
- 
-Luckily, you can compress your website and everything on it. Using a tool like Gzip. (It’s recognized by 90% of browsers. – That’s pretty much everyone except a few stragglers still using Internet Explorer 4.)
- 
-The chunkiest parts of your site are the images, HTML, CSS, and Javascript. By compressing them, you can reduce the average ‘weight’ of your site while it transfers.
- 
-Fun fact: The average weight of a website is 2MB, but it’s growing larger every year.
- 
- 
-# 3. Optimize your images
- 
-Images are usually the weightiest part of any website. They’re the biggest, fattest, slowest loading element.
- 
-Start by cropping them down to the exact size you need them. Don’t upload enormous images, and scale them down in the HTML. Just upload them at the right size.
- 
-Also, compress your images before uploading. If you are using WordPress, plugins like WP Smush could cut down the image size by a great 80%!
- 
- 
-# 4. … Or make sprites
- 
-A sprite is one single image that contains lots of little images. It’s great for sharing buttons or other image elements.
- 
-Now, your website just needs to make one request, rather than ten separate ones. You can then use CSS to choose which parts of the image are displayed where.
- 
- 
-# 5. Trim your code
- 
-HTML is dense and heavy. It’s also incredibly repetitive. CSS is a little more streamlined, but lots of it is redundant.
- 
-It’s time to go through your code with a fine tooth comb and get rid of all the unnecessary bits.
- 
-If you’re using a template from WordPress, Tumblr etc, then there is probably loads of code you’re not using. These templates are set up to give you lots of options for functionality. But most of us don’t need it all.
- 
-Be ruthless!
+
+
+# *Page Speed
+* Keep page weight under 2MB. Use tools.pingdom.com to check the page weight for your primary landing pages. Anything more than 2MB is too heavy.
+* Keep page requests under 50. Every file and image on any given page is a HTTP request. The fewer the number of requests, the faster it’ll load. The average webpage has 70 requests. Use GTmetrix to see your requests.
+* Design page elements with CSS instead of background images. Never use an image to show a button, form, or other common component on your site. CSS loads faster and is more flexible in responsive layouts.
+* Optimize images before uploading them to your site. Tools like TinyPNG can reduce your image file sizes by 80–95% without losing resolution or image quality.
+* Set up a Content Delivery Network to host your images and other larger files in several locations around the world. CDNs store and deliver your files from strategically located servers to maximize loading speed depending on your visitor’s physical location.
+* Minify JavaScript, HTML, and CSS by using compiling and compression tools prior to uploading files to your website. For JavaScript, use Closure Compiler. For HTML, use HTML Minifier. For CSS, use YUI Compressor.
+* Move render-blocking JavaScript to the footer. The only scripts that should be placed in the header are the scripts that immediately affect the design of the page (e.g. custom fonts).
+* Avoid landing page redirects. Redirects trigger an additional HTTP request which delays page rendering.
+* Leverage browser caching by setting expiry dates for pages and page types that aren’t updated often. Browser caching instructs the browser to load previously downloaded pages from the local disk rather than through the network.
+* Enable gzip compression in your server configuration. Compression can reduce the transferred response time by 90% which improves the time to first render for your pages.
+* Enable Keep-Alive on your server settings to allow the same TCP connection to send and receive multiple HTTP requests, thus reducing the latency for subsequent requests.
+* Upgrade to a dedicated server or premium hosting service to improve server response time. When you use a shared hosting environment, your site is typically one of the hundreds on the same server. If anyone of those hundred sites is experiencing a lot of traffic, it’ll slow down your page speed.
