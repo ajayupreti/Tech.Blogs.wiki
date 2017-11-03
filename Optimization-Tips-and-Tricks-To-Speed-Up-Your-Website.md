@@ -1,7 +1,7 @@
 In this blog, I'm going to highlight ways in which you can improve the performance of your own sites.
 
 
-# * Page Speed
+# Page Speed
 * **Keep page weight under 2MB**. Use tools.pingdom.com to check the page weight for your primary landing pages. Anything more than 2MB is too heavy.
 * **Keep page requests under 50**. Every file and image on any given page is a HTTP request. The fewer the number of requests, the faster it’ll load. The average webpage has 70 requests. Use GTmetrix to see your requests.
 * **Design page elements with CSS instead of background images.** Never use an image to show a button, form, or other common component on your site. CSS loads faster and is more flexible in responsive layouts.
