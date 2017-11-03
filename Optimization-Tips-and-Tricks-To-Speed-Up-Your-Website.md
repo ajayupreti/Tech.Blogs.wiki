@@ -8,7 +8,7 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **Optimize images** before uploading them to your site. Tools like TinyPNG can reduce your image file sizes by 80–95% without losing resolution or image quality.
 * Set up a **Content Delivery Network** to host your images and other larger files in several locations around the world. CDNs store and deliver your files from strategically located servers to maximize loading speed depending on your visitor’s physical location.
 * **Minify JavaScript, HTML, and CSS** by using compiling and compression tools prior to uploading files to your website. For JavaScript, use Closure Compiler. For HTML, use HTML Minifier. For CSS, use YUI Compressor.
-* **Move render-blocking JavaScript to the footer.** The only scripts that should be placed in the header are the scripts that immediately affect the design of the page (e.g. custom fonts).
+* **Move render-blocking JavaScript to the footer.** The only scripts that should be placed in the header are the scripts that immediately affect the design of the page .
 * **Avoid landing page redirects.** Redirects trigger an additional HTTP request which delays page rendering.
 * **Leverage browser caching** by setting expiry dates for pages and page types that aren’t updated often. Browser caching instructs the browser to load previously downloaded pages from the local disk rather than through the network.
 * **Enable gzip compression** in your server configuration. Compression can reduce the transferred response time by 90% which improves the time to first render for your pages.
