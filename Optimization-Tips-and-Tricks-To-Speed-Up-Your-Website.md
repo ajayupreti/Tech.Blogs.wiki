@@ -1,4 +1,4 @@
-In this blog, I'm going to highlight ways in which you can improve the performance of your own sites.
+In this blog, I'm going to highlight ways in which you can improve the performance of your Websites.
 
 
 # Page Speed
