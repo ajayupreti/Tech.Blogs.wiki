@@ -29,6 +29,8 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **CSS order:** All CSS files are loaded before any JavaScript files in the HEAD.
 
 # HTML
+* **Webfont format:** WOFF, WOFF2 and TTF are supported by all modern browsers.
+* **Webfont size:** Webfont sizes don't exceed 2 MB (all variants included).
 * **HTML5 Semantic Elements:** HTML5 Semantic Elements are used appropriately (header, section, footer, main...).
 * **Error pages:** Error 404 page and 5xx exist
 * **Noopener:** In case you are using external links with target="_blank", your link should have a rel="noopener" attribute to prevent tab nabbing. If you need to support older versions of Firefox, use rel="noopener noreferrer"
@@ -53,7 +55,3 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 # Accessibility
 * **H1:** High All pages have an H1 which is not the title of the website.
 * **Headings:** High Headings should be used properly and in the right order (H1 to H6).
-
-# Server
-* **Correct language** set by the server
-* **Correct content** types set by the server
