@@ -25,31 +25,29 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **Windows Tiles:** Windows tiles are present and linked.
 * **Canonical:** Use rel="canonical" to avoid duplicate content.
 * **Language attribute:** The <code>lang</code> attribute of your website is specified and related to the language of the current page.
-* **Direction attribute:** The direction of lecture is specified on the html tag (It can be used on another HTML tag).
-* **Alternate language:** The language tag of your website is specified and related to the language of the current page.
-* **Conditional comments:** Conditional comments are present for IE if needed.
-* **RSS feed:** If your project is a blog or has articles, an RSS link was provided.
-* **Inline critical CSS:** The inline critical CSS is correctly injected in the HEAD.
+* **Inline critical CSS:** The inline critical CSS is correctly injected into the HEAD.
 * **CSS order:** All CSS files are loaded before any JavaScript files in the HEAD.
+
+# HTML
+* **HTML5 Semantic Elements:** HTML5 Semantic Elements are used appropriately (header, section, footer, main...).
+* **Error pages:** Error 404 page and 5xx exist
+* **Noopener:** In case you are using external links with target="_blank", your link should have a rel="noopener" attribute to prevent tab nabbing. If you need to support older versions of Firefox, use rel="noopener noreferrer"
+* **W3C compliant:** All pages need to be tested with the W3C validator to identify possible issues in the HTML code.
+* **HTML Lint:** I use tools to help me analyze any issues I could have with my HTML code.
+* **link checker:** There are no broken links on my page, verify that you don't have any 404 error.
+* **Adblockers test:** Your website shows your content correctly with adblockers enabled
 
 # Images
 * **Optimization:** All images are optimized to be rendered in the browser. WebP format could be used for critical pages (like Homepage)
 * **Picture/Srcset:** You use picture/srcset to provide the most appropriate image for the current viewport of the user.
-* **Retina:** You provide layout images 2x or 3x, support retina display.
 * **Sprite:** Small images are in a sprite file (in the case of icons, they can be in an SVG sprite image).
 * **Width and Height:** Set width and height attributes on <img> if the final rendered image size is known (can be omitted for CSS sizing).
 * **Alternative text:** All <img> have an alternative text which describes the image visually.
-* **Lazy loading:** Images are lazyloaded (A noscript fallback is always provided).
 
 # SEO
-
 * **Google Analytics:** Google Analytics is installed and correctly configured.
 * **Headings logic:** Heading text helps to understand the content on the current page.
 * **sitemap.xml:** A sitemap.xml exists and was submitted to Google Search Console.
-* **Structured Data:** Pages using structured data are tested and are without errors.
-* **Sitemap HTML:** An HTML sitemap is provided and is accessible via a link in the footer of your website.
-* **robots.txt:** The robots.txt is not blocking web pages.
-* **Structured Data:** Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content on the current page.
 * **Sitemap HTML:** An HTML sitemap is provided and is accessible via a link in the footer of your website.
 
 # Accessibility
