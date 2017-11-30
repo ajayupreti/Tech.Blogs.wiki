@@ -13,6 +13,25 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **Leverage browser caching** by setting expiry dates for pages and page types that aren’t updated often. Browser caching instructs the browser to load previously downloaded pages from the local disk rather than through the network.
 * **Enable gzip compression** in your server configuration. Compression can reduce the transferred response time by 90% which improves the time to first render for your pages.
 
+# Head
+* Doctype: The Doctype is HTML5 and is at the top of all your HTML pages.
+* Charset: The charset declared (UTF-8) is declared correctly.
+* X-UA-Compatible: The X-UA-Compatible Meta tag is present.
+* Viewport: The viewport is declared correctly.
+* Title: A title is used on all pages
+* Description: A meta description is provided, it is unique and doesn't possess more than 150 characters.
+* Favicons: Each favicon has been created and displays correctly.
+* Apple Touch Icon: Apple touch favicon apple-mobile-web-app-capable are present
+* Windows Tiles: Windows tiles are present and linked.
+* Canonical: Use rel="canonical" to avoid duplicate content.
+* Language attribute: The <code>lang</code> attribute of your website is specified and related to the language of the current page.
+* Direction attribute: The direction of lecture is specified on the html tag (It can be used on another HTML tag).
+* Alternate language: The language tag of your website is specified and related to the language of the current page.
+* Conditional comments: Conditional comments are present for IE if needed.
+* RSS feed: If your project is a blog or has articles, an RSS link was provided.
+* Inline critical CSS: The inline critical CSS is correctly injected in the HEAD.
+* CSS order: All CSS files are loaded before any JavaScript files in the HEAD.
+
 # Images
 * **Optimization:** All images are optimized to be rendered in the browser. WebP format could be used for critical pages (like Homepage)
 * **Picture/Srcset:** You use picture/srcset to provide the most appropriate image for the current viewport of the user.
