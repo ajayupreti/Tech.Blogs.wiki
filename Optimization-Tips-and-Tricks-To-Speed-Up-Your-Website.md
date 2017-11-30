@@ -32,10 +32,32 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * Test your robots.txt with Google Robots Testing Tool
 
  **Structured Data:** High Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content on the current page.
- * Test your page with the Structured Data Testing Tool
+ *Test your page with the Structured Data Testing Tool
 
  **Sitemap HTML:** Medium An HTML sitemap is provided and is accessible via a link in the footer of your website.
  Sitemap guidelines - Google Support
- Pagination link tags: Medium Provide rel="prev" and rel="next" to indicate paginated content.
- Pagination (rel="prev/next") Testing Tool
- Pagination guidelines - Google Support
+
+
+# Accessibility
+ **Progressive enhancement:** Medium Major functionality like main navigation and search should work without JavaScript enabled.
+ * Enable / Disable JavaScript in Chrome Developer Tools
+
+### Headings
+
+ H1: High All pages have an H1 which is not the title of the website.
+ Headings: High Headings should be used properly and in the right order (H1 to H6).
+
+### Landmarks
+
+**Role banner:** High <header> has role="banner".
+** Role navigation:** High <nav> has role="navigation".
+**Role main:** High <main> has role="main".
+
+# More
+
+*  Strict usage of domain with or without www
+*  Correct language set in HTML tag
+*  Charset is set
+*  HTML is valid
+*  404-page is available
+*  A special print style sheet is in place
