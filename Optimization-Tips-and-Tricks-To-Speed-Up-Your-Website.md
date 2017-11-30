@@ -15,30 +15,30 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 
 
 
-SEO
+# SEO
 
- Google Analytics: High Google Analytics is installed and correctly configured.
-🛠 Google Analytics
-🛠 GA Checker (and others)
- Headings logic: Medium Heading text helps to understand the content in the current page.
-🛠 Tota11y, tab Headings
+**Google Analytics:** High Google Analytics is installed and correctly configured.
+* Google Analytics
+* GA Checker (and others)
+** Headings logic:** Medium Heading text helps to understand the content on the current page.
+ Tota11y, tab Headings
  sitemap.xml: High A sitemap.xml exists and was submitted to Google Search Console (previously Google Webmaster Tools).
-🛠 Sitemap generator
- robots.txt: High The robots.txt is not blocking webpages.
-📖 The robots.txt file
-🛠 Test your robots.txt with Google Robots Testing Tool
- Structured Data: High Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content in the current page.
-📖 Introduction to Structured Data - Search - Google Developers
-📖 RDFa - Linked Data in HTML
-📖 JSON-LD
-📖 Microdata
-🛠 Test your page with the Structured Data Testing Tool
-🛠 Complete list of vocabularies that can be used as structured data. Schema.org Full Hierarchy
+ Sitemap generator
+ robots.txt: High The robots.txt is not blocking web pages.
+ The robots.txt file
+ Test your robots.txt with Google Robots Testing Tool
+ Structured Data: High Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content on the current page.
+ Introduction to Structured Data - Search - Google Developers
+ RDFa - Linked Data in HTML
+ JSON-LD
+ Microdata
+ Test your page with the Structured Data Testing Tool
+ A complete list of vocabularies that can be used as structured data. Schema.org Full Hierarchy
  Sitemap HTML: Medium An HTML sitemap is provided and is accessible via a link in the footer of your website.
-📖 Sitemap guidelines - Google Support
+ Sitemap guidelines - Google Support
  Pagination link tags: Medium Provide rel="prev" and rel="next" to indicate paginated content.
-🛠 Pagination (rel="prev/next") Testing Tool
-📖 Pagination guidelines - Google Support
+ Pagination (rel="prev/next") Testing Tool
+ Pagination guidelines - Google Support
 <!-- Example: Pagination link tags for page 2 of a paginated list -->
 <link rel="prev" href="https://example.com/?page=1">
 <link rel="next" href="https://example.com/?page=3">
