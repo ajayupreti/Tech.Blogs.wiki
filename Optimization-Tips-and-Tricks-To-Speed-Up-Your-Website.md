@@ -13,30 +13,25 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **Leverage browser caching** by setting expiry dates for pages and page types that aren’t updated often. Browser caching instructs the browser to load previously downloaded pages from the local disk rather than through the network.
 * **Enable gzip compression** in your server configuration. Compression can reduce the transferred response time by 90% which improves the time to first render for your pages.
 
-
+# Images
+* **Optimization:** All images are optimized to be rendered in the browser. WebP format could be used for critical pages (like Homepage)
+* **Picture/Srcset:** You use picture/srcset to provide the most appropriate image for the current viewport of the user.
+* **Retina:** You provide layout images 2x or 3x, support retina display.
+* **Sprite:** Small images are in a sprite file (in the case of icons, they can be in an SVG sprite image).
+* **Width and Height:** Set width and height attributes on <img> if the final rendered image size is known (can be omitted for CSS sizing).
+* **Alternative text:** All <img> have an alternative text which describes the image visually.
+* **Lazy loading:** Images are lazyloaded (A noscript fallback is always provided).
 
 # SEO
 
-**Google Analytics:** High Google Analytics is installed and correctly configured.
-* Google Analytics
-* GA Checker
-
-**Headings logic:** Medium Heading text helps to understand the content on the current page.
-*Tota11y, tab Headings
-
-**sitemap.xml:** High A sitemap.xml exists and was submitted to Google Search Console (previously Google Webmaster Tools).
- Sitemap generator
-
- **robots.txt:** High The robots.txt is not blocking web pages.
-* The robots.txt file
-* Test your robots.txt with Google Robots Testing Tool
-
- **Structured Data:** High Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content on the current page.
- *Test your page with the Structured Data Testing Tool
-
- **Sitemap HTML:** Medium An HTML sitemap is provided and is accessible via a link in the footer of your website.
- Sitemap guidelines - Google Support
-
+* **Google Analytics:** Google Analytics is installed and correctly configured.
+* **Headings logic:** Heading text helps to understand the content on the current page.
+* **sitemap.xml:** A sitemap.xml exists and was submitted to Google Search Console.
+* **Structured Data:** Pages using structured data are tested and are without errors.
+* **Sitemap HTML:** An HTML sitemap is provided and is accessible via a link in the footer of your website.
+* **robots.txt:** The robots.txt is not blocking web pages.
+* **Structured Data:** Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content on the current page.
+* **Sitemap HTML:** An HTML sitemap is provided and is accessible via a link in the footer of your website.
 
 # Accessibility
  **Progressive enhancement:** Medium Major functionality like main navigation and search should work without JavaScript enabled.
@@ -52,6 +47,11 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 **Role banner:** High <header> has role="banner".
 ** Role navigation:** High <nav> has role="navigation".
 **Role main:** High <main> has role="main".
+
+# Server
+
+* Correct language set by the server
+*  Correct content types set by the server
 
 # More
 
