@@ -12,3 +12,33 @@ In this blog, I'm going to highlight ways in which you can improve the performan
 * **Avoid landing page redirects.** Redirects trigger an additional HTTP request which delays page rendering.
 * **Leverage browser caching** by setting expiry dates for pages and page types that aren’t updated often. Browser caching instructs the browser to load previously downloaded pages from the local disk rather than through the network.
 * **Enable gzip compression** in your server configuration. Compression can reduce the transferred response time by 90% which improves the time to first render for your pages.
+
+
+
+SEO
+
+ Google Analytics: High Google Analytics is installed and correctly configured.
+🛠 Google Analytics
+🛠 GA Checker (and others)
+ Headings logic: Medium Heading text helps to understand the content in the current page.
+🛠 Tota11y, tab Headings
+ sitemap.xml: High A sitemap.xml exists and was submitted to Google Search Console (previously Google Webmaster Tools).
+🛠 Sitemap generator
+ robots.txt: High The robots.txt is not blocking webpages.
+📖 The robots.txt file
+🛠 Test your robots.txt with Google Robots Testing Tool
+ Structured Data: High Pages using structured data are tested and are without errors. Structured data helps crawlers understand the content in the current page.
+📖 Introduction to Structured Data - Search - Google Developers
+📖 RDFa - Linked Data in HTML
+📖 JSON-LD
+📖 Microdata
+🛠 Test your page with the Structured Data Testing Tool
+🛠 Complete list of vocabularies that can be used as structured data. Schema.org Full Hierarchy
+ Sitemap HTML: Medium An HTML sitemap is provided and is accessible via a link in the footer of your website.
+📖 Sitemap guidelines - Google Support
+ Pagination link tags: Medium Provide rel="prev" and rel="next" to indicate paginated content.
+🛠 Pagination (rel="prev/next") Testing Tool
+📖 Pagination guidelines - Google Support
+<!-- Example: Pagination link tags for page 2 of a paginated list -->
+<link rel="prev" href="https://example.com/?page=1">
+<link rel="next" href="https://example.com/?page=3">
