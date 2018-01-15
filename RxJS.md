@@ -57,3 +57,109 @@ const app$ = input$
 
 app$.subscribe()
 ```
+
+
+# From Observable mergeMap to new Observable
+After you create these item, we give them add their own event listener to complete click on a todo item, make it into the finished state functions, and can only add new eventListener out after the creation of these item. So this process is the process of Observable <= = map => Observable <MouseEvent> => merge. There is an operator in RxJS that can do this map and merge in one step:
+
+import { Observable } from 'rxjs'
+import { createTodoItem } from './lib'
+
+const $input = <HTMLInputElement>document.querySelector('.todo-val')
+const $list = <HTMLUListElement>document.querySelector('.list-group')
+const $add = document.querySelector('.button-add')
+
+const enter$ = Observable.fromEvent<KeyboardEvent>($input, 'keydown')
+  .filter(r => r.keyCode === 13)
+
+const clickAdd$ = Observable.fromEvent<MouseEvent>($add, 'click')
+
+const input$ = enter$.merge(clickAdd$)
+
+const app$ = input$
+  .map(() => $input.value)
+  .filter(r => r !== '')
+  .map(createTodoItem)
+  .do((ele: HTMLLIElement) => {
+    $list.appendChild(ele)
+    $input.value = ''
+  })
+  // map and merge
+  .mergeMap($todoItem => {
+    return Observable.fromEvent<MouseEvent>($todoItem, 'click')
+      .filter(e => e.target === $todoItem)
+      .mapTo($todoItem)
+  })
+  .do(($todoItem: HTMLElement) => {
+    if ($todoItem.classList.contains('done')) {
+      $todoItem.classList.remove('done')
+    } else {
+      $todoItem.classList.add('done')
+    }
+  })
+  .do(r => console.log(r))
+
+app$.subscribe()
+
+Because there are other functional buttons on todoItem, such as removing todoItem, we use filter to filter out non-li tag click events in mergeMap. At the same time, the next do operator needs to consume the $ todoItem object, so we will mapTo the next operator after the filter.
+
+From a Observable map to a different Observable, share / publish it and then manipulate it
+To remove the current todoItem by clicking the remove button, we need to re-merge the new remove $ Observable from the Observer of item $:
+
+import { Observable } from 'rxjs'
+import { createTodoItem } from './lib'
+
+const $input = <HTMLInputElement>document.querySelector('.todo-val')
+const $list = <HTMLUListElement>document.querySelector('.list-group')
+const $add = document.querySelector('.button-add')
+
+const enter$ = Observable.fromEvent<KeyboardEvent>($input, 'keydown')
+  .filter(r => r.keyCode === 13)
+
+const clickAdd$ = Observable.fromEvent<MouseEvent>($add, 'click')
+
+const input$ = enter$.merge(clickAdd$)
+
+const item$ = input$
+  .map(() => $input.value)
+  .filter(r => r !== '')
+  .map(createTodoItem)
+  .do((ele: HTMLLIElement) => {
+    $list.appendChild(ele)
+    $input.value = ''
+  })
+
+const toggle$ = item$.mergeMap($todoItem => {
+  return Observable.fromEvent<MouseEvent>($todoItem, 'click')
+    .filter(e => e.target === $todoItem)
+    .mapTo($todoItem)
+})
+  .do(($todoItem: HTMLElement) => {
+    if ($todoItem.classList.contains('done')) {
+      $todoItem.classList.remove('done')
+    } else {
+      $todoItem.classList.add('done')
+    }
+  })
+
+const remove$ = item$.mergeMap($todoItem => {
+const $removeButton = $todoItem.querySelector('.button-remove')
+  return Observable.fromEvent($removeButton, 'click')
+    .mapTo($todoItem)
+})
+  .do(($todoItem: HTMLElement) => {
+    // 从 DOM 上移掉 todo item
+    const $parent = $todoItem.parentNode
+    $parent.removeChild($todoItem)
+  })
+
+const app$ = toggle$.merge(remove$)
+  .do(r => console.log(r))
+
+app$.subscribe()
+However, this code did not work as expected, and the remove button did not respond. 
+This is because: The 
+Observable defaults to lazy and unioncast, which means:
+
+It is executed only when subscribed
+It is executed multiple times when subscribed to by multiple subscribers, and contexts are independent when executed
