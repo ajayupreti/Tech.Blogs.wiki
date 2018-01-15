@@ -2,20 +2,12 @@ This article is the first in a series of articles to introduce RxJS. This series
 
 # Observable
 
-To respond to a user pressing Enter, we first get the user-entered event and turn it into an Observable. In RxJS, we can directly use the fromEvent operator to transform an eventListener directly into an Observable:
+Observable: represents the idea of an invokable collection of future values or events.
 
 ```
-// src/app.ts
-import { Observable } from 'rxjs'
-
-const $input = <HTMLInputElement>document.querySelector('.todo-val')
-
-const input$ = Observable.fromEvent<KeyboardEvent>($input, 'keydown')
-    .do(e => console.log(e))
-
-const app$ = input$
-
-app$.subscribe()
+var button = document.querySelector('button');
+Rx.Observable.fromEvent(button, 'click')
+  .subscribe(() => console.log('Clicked!'));
 ```
 
 # Use filter for data filtering
