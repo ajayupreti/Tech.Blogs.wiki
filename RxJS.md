@@ -60,8 +60,9 @@ app$.subscribe()
 
 
 # From Observable mergeMap to new Observable
-After you create these item, we give them add their own event listener to complete click on a todo item, make it into the finished state functions, and can only add new eventListener out after the creation of these item. So this process is the process of Observable <= = map => Observable <MouseEvent> => merge. There is an operator in RxJS that can do this map and merge in one step:
+After you create this item, we give them to add their own event listener to complete click on a to-do item, make it into the finished state functions, and can only add new eventListener out after the creation of these item. So this process is the process of Observable <= = map => Observable <MouseEvent> => merge. There is an operator in RxJS that can do this map and merge in one step:
 
+```
 import { Observable } from 'rxjs'
 import { createTodoItem } from './lib'
 
@@ -101,7 +102,7 @@ const app$ = input$
 
 app$.subscribe()
 
-Because there are other functional buttons on todoItem, such as removing todoItem, we use filter to filter out non-li tag click events in mergeMap. At the same time, the next do operator needs to consume the $ todoItem object, so we will mapTo the next operator after the filter.
+Because there are other functional buttons on todoItem, such as removing todoItem, we use the filter to filter out non-li tag click events in a merged map. At the same time, the next do operator needs to consume the $ todoItem object, so we will mapTo the next operator after the filter.
 
 From a Observable map to a different Observable, share / publish it and then manipulate it
 To remove the current todoItem by clicking the remove button, we need to re-merge the new remove $ Observable from the Observer of item $:
