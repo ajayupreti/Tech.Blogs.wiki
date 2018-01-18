@@ -30,7 +30,7 @@ app$.subscribe()
 
 # Use map for data transformation
 
-In order to accomplish turning the text in the input box into a to-do item at carriage return, we need to get the value in input and turn it into a todo-item node. This process is a typical map of the process.
+In order to accomplish turning the text in the input box into a to-do item, we need to get the value in input and turn it into a todo-item node. This process is a typical map of the process.
 
 ```
 import { Observable } from 'rxjs'
