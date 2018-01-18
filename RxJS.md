@@ -1,4 +1,4 @@
-This Blog is  to introduce RxJS.
+This Blog is  to introduce RxJS.**RxJS** The ReactiveX library for JavaScript. RxJS is a library for reactive programming using Observables, to make it easier to compose asynchronous or callback-based code. 
 
 # Observable
 
