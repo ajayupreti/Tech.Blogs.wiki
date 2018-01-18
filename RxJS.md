@@ -1,4 +1,4 @@
-This Blog is  to introduce RxJS.**RxJS** The ReactiveX library for JavaScript. RxJS is a library for reactive programming using Observables, to make it easier to compose asynchronous or callback-based code. 
+This Blog is to introduce **RxJS**. The ReactiveX library for JavaScript. RxJS is a library for reactive programming using Observables, to make it easier to compose asynchronous or callback-based code. 
 
 # Observable
 
@@ -12,7 +12,7 @@ Rx.Observable.fromEvent(button, 'click')
 
 # Use filter for data filtering
 
-But we do not care about the other values entered by the user, just need to get the value of the press Enter event and respond. At this point we only need to filter this Observable:
+We do not care about the other values entered by the user, just need to get the value of the press Enter event and respond. At this point we only need to filter this Observable:
 
 ```
 import { Observable } from 'rxjs'
@@ -30,9 +30,7 @@ app$.subscribe()
 
 # Use map for data transformation
 
-In order to accomplish turning the text in the input box into a to-do item at carriage return, we need to get the value in input and turn it into a todo-item node. This process is a typical map of the process: 
-can be compared to the Array Map: [... KeyboardEvent] => [... HTMLElement] 
-First enter the EnterEvent to KeyboardEvent map to string, filter out the null value
+In order to accomplish turning the text in the input box into a to-do item at carriage return, we need to get the value in input and turn it into a todo-item node. This process is a typical map of the process.
 
 ```
 import { Observable } from 'rxjs'
