@@ -1,4 +1,4 @@
-This article is the first in a series of articles to introduce RxJS. This series of articles start with a small example that walks deep into RxJS's use in a variety of scenarios. Correspondingly, there are also some explanations for the various RxJS operators (if you can not keep going, this article will use a Todo list as an example to show how RxJS combines various synchronous/asynchronous services in this The process, the initial contact with RxJS classmates may be fogged with various operators and combinations, but it does not matter, the purpose of this film is to let everyone understand how RxJS is used 
+This Blog is  to introduce RxJS.
 
 # Observable
 
