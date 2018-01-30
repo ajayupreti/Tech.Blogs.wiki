@@ -77,7 +77,7 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 
 # Combining RxJS Observables
 
-* ### The concat() operator
+### The concat() operator
 Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
 ```javascript
 // Emulate first HTTP request that takes 3 sec
@@ -90,7 +90,7 @@ Observable
 	.subscribe(res=>console.log(res));
 ```
 
-* ### The merge() operator
+### The merge() operator
 Combining observables of the same type. It emits data of multiple observables interleave
 
 ```javascript
@@ -104,7 +104,7 @@ Observable
 	.subscribe(res=>console.log(res));
 ```
 
-* ### The flatMap() operator
+### The flatMap() operator
 The flatMap() is used to “transform the items emitted by an observable into observables, then flatten the emissions from those into a single observable”.
 
 In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
