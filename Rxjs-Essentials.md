@@ -145,7 +145,6 @@ export class AppStateService{
 }
 ```
 
-
 ```
 /* app.search.component.ts */
 
