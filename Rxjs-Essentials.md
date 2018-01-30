@@ -85,3 +85,40 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 
 ![](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png)
 
+
+## Combining RxJS Observables
+### The concat() operator
+Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
+```
+// Emulate first HTTP request that takes 3 sec
+let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
+// Emulate second HTTP request that takes 1 sec
+let oneSecHTTPRequest = Observable.timer(1000).mapTo('Second response');
+// Subscription
+Observable
+	.concat(threeSecHTTPRequest, oneSecHTTPRequest)
+	.subscribe(res=>console.log(res));
+```
+
+### The merge() operator
+Combining observables of the same type. It emits data of multiple observables interleave
+
+```
+// Emulate first HTTP request that takes 3 sec
+let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
+// Emulate second HTTP request that takes 1 sec
+let oneSecHTTPRequest = Observable.timer(1000).mapTo('Second response');
+// Subscription
+Observable
+	.merge(threeSecHTTPRequest, oneSecHTTPRequest)
+	.subscribe(res=>console.log(res));
+```
+
+### The flatMap operator
+In some cases, you need to treat each item emitted by an observable as another observable. In other words, the outer observable emits the inner observables. Does it mean that we need to write nested subscribe() calls (one for the outer observable and another for the inner one)? No, we don’t. The flatMap() operator takes each item from the outer observable and auto-subscribes to it.
+
+The flatMap() is used to “transform the items emitted by an observable into observables, then flatten the emissions from those into a single observable”.
+
+In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
+
+flatMap operator
