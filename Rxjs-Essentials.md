@@ -79,7 +79,7 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 
 * ### The concat() operator
 Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
-```
+```javascript
 // Emulate first HTTP request that takes 3 sec
 let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
 // Emulate second HTTP request that takes 1 sec
@@ -93,7 +93,7 @@ Observable
 * ### The merge() operator
 Combining observables of the same type. It emits data of multiple observables interleave
 
-```
+```javascript
 // Emulate first HTTP request that takes 3 sec
 let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
 // Emulate second HTTP request that takes 1 sec
@@ -109,7 +109,7 @@ The flatMap() is used to “transform the items emitted by an observable into ob
 
 In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
 
-```
+```javascript
 getDrinks()
 	.flatMap(drinks=>drinks)
 	.subscribe(
@@ -130,7 +130,7 @@ A RxJS Subject is an object that contains the observable and observer(s). This m
 * Every subscriber gets the initial or the latest value emitted by the BehaviorSubject
 * Examples: login status, state
 
-```
+```javascript
 export class AppStateService{
 	public stateEvent:BehaviorSubject<string> = new BehaviorSubject('');
 
@@ -142,7 +142,7 @@ export class AppStateService{
 }
 ```
 
-```
+```javascript
 export class AppSearchComponent{
 	private searchInput:FormControl;
 
