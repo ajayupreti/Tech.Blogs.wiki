@@ -121,8 +121,6 @@ The flatMap() is used to “transform the items emitted by an observable into ob
 
 In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
 
-flatMap operator
-
 ## RxJS Subject
 
 A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
