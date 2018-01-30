@@ -27,13 +27,6 @@ The observer is a consumer of observable values. It is an object/function which 
 ### Subscriber
 The subscriber connects an observable and observer by invoking the method subscribe() and disconnects them by invoking unsubscribe().
 
-### Operator
-It is a function which can be applied to trim values or en-route value transformation
-
-### Subject
-Includes both an Observable and Observer(s)
-
-
 ## Creating Observables
 There are different ways of turning a data piece or data source into an Observable:
 
