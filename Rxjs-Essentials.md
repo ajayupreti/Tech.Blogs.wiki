@@ -73,11 +73,15 @@ Operators are methods on the Observable type, such as .map(...), .filter(...), .
 ### The map() operator
 The map() operator transforms one value to another. It takes a given value from the observable stream and applies the provided transforming function to it.
 
+![](https://yakovfain.files.wordpress.com/2017/08/ch5_map.png?w=760&h=265)
 
 ### The filter() operator
 The filter() operator takes a function predicate as an argument, which returns true if the emitted value meets the criteria, or false otherwise. Only the values that meet the criteria will make it to the observer.
 
+![](https://yakovfain.files.wordpress.com/2017/08/ch5_filter.png?w=760&h=269)
 
 ### The reduce() operator
 The operator reduce() that allows you aggregate values emitted by an observable.
+
+![](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png)
 
