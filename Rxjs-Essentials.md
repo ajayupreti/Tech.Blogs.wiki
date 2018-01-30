@@ -131,4 +131,59 @@ A RxJS Subject is an object that contains the observable and observer(s). This m
 * Represent a value that changes over time
 * Every subscriber gets the initial or the latest value emitted by the BehaviorSubject
 * Examples: login status, state
+```
+/* app.state.service.ts */
 
+export class AppStateService{
+	public stateEvent:BehaviorSubject<string> = new BehaviorSubject('');
+
+	constructor(){
+	}
+	set searchCriteria(value:string){
+		this.stateEvent.next(value);
+	}
+}
+```
+
+
+```
+/* app.search.component.ts */
+
+export class AppSearchComponent{
+	private searchInput:FormControl;
+
+	constructor(private stateService:AppStateService){
+		this.searchInput
+			.valueChanges
+			.debounceTime(300)
+			.do(value=>console.log(`The user entered ${value}`))
+			.subscribe(
+				(searchValue)=>{
+					this.stateService.searchCriteria = searchValue;
+				}
+			);
+	}
+}
+```
+
+```
+/* app.ebay.component.ts */
+
+export class AppEbayComponent implements OnDestroy{
+	private searchFor:string;
+	private subscription:Subscription;
+
+	constructor(private stateService:AppStateService){
+		this.subscription = this.stateService
+					.stateEvent
+					.subscribe(
+						(event)=>{
+							this.searchFor = event;
+						}
+					);
+	}
+	ngOnDestroy(){
+		this.subscription.unsubscribe();
+	}
+}
+```
