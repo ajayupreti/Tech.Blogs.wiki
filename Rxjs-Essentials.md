@@ -160,7 +160,7 @@ export class AppSearchComponent{
 }
 ```
 
-```
+```javascript
 export class AppEbayComponent implements OnDestroy{
 	private searchFor:string;
 	private subscription:Subscription;
