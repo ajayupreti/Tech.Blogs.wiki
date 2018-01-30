@@ -8,7 +8,7 @@ RxJS is a library for reactive programming using Observables to make it easier t
 RxJS is about pushing data to the subscribers over time.
 
 ## The main players of RxJS
-
+![](https://yakovfain.files.wordpress.com/2017/08/ch5_producer_observable_subscribers.png)
 ### Observable
 It is a data stream that pushes data over time. An observable gets data from some data source (a socket, an array, UI events) one element at a time. To be precise, an observable knows how to do three things:
 
@@ -31,3 +31,40 @@ It is a function which can be applied to trim values or en-route value transform
 
 ### Subject
 Includes both an Observable and Observer(s)
+
+
+## Creating Observables
+There are different ways of turning a data piece or data source into an Observable:
+
+**1. Observable.from([1,2,3,4,5])**
+
+converts an array or iterable into Observable. You can also use any an iterable data collection or a generator function as an argument of from()
+
+**2. Observable.create(myObserver)**
+
+returns an Observable that can invoke methods on Observer that you will create and supply as an argument
+
+**3. Observable.fromEvent(myInput, 'keyup')**
+
+converts an event into an Observable
+
+**4. Observable.fromPromise(myPromise)**
+
+converts a Promise into an Observable
+
+**5. Observable.of(1,2,3)**
+
+turns the sequence of numbers into an Observable
+
+**6. Observable.range(100)**
+
+returns a sequence of integers (0,1,2,3…) in the specified range
+
+**7. Observable.interval(100)**
+
+returns a sequence of integer (0,1,2,3…) every second
+
+## RxJS Operators
+
+![](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/operator.png)
+
