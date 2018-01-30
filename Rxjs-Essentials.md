@@ -127,3 +127,9 @@ flatMap operator
 
 A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
 
+## Multicasting with RxJS BehaviorSubject
+* Behavior Subject is a type of subject
+* Represent a value that changes over time
+* Every subscriber gets the initial or the latest value emitted by the BehaviorSubject
+* Examples: login status, state
+
