@@ -1,13 +1,8 @@
-# Introduction
-* Reactive programming combines methods and concepts of functional programming techniques to give new approach to asynchronous programming.
-
-* RxJs stands for Reactive Extensions for Javascript.
-
+# RxJS
 * RxJS is a library for reactive programming using Observables to make it easier to compose asynchronous or callback-based code.
-
 * RxJS is about pushing data to the subscribers over time.
 
-## The main players of RxJS
+# The main players of RxJS
 ![](https://yakovfain.files.wordpress.com/2017/08/ch5_producer_observable_subscribers.png)
 ### Observable
 It is a data stream that pushes data over time. An observable gets data from some data source (a socket, an array, UI events) one element at a time. 
@@ -27,7 +22,7 @@ The observer is a consumer of observable values. It is an object/function which 
 ### Subscriber
 The subscriber connects an observable and observer by invoking the method subscribe() and disconnects them by invoking unsubscribe().
 
-## Creating Observables
+# Creating Observables
 There are different ways of turning a data piece or data source into an Observable:
 
 **1. Observable.from([1,2,3,4,5])**
@@ -58,7 +53,7 @@ returns a sequence of integers (0,1,2,3…) in the specified range
 
 returns a sequence of integer (0,1,2,3…) every second
 
-## RxJS Operators
+# RxJS Operators
 
 ![](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/operator.png)
 
@@ -80,7 +75,7 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 ![](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png)
 
 
-## Combining RxJS Observables
+# Combining RxJS Observables
 
 * ### The concat() operator
 Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
@@ -110,8 +105,6 @@ Observable
 ```
 
 * ### The flatMap() operator
-In some cases, you need to treat each item emitted by an observable as another observable. In other words, the outer observable emits the inner observables. Does it mean that we need to write nested subscribe() calls (one for the outer observable and another for the inner one)? No, we don’t. The flatMap() operator takes each item from the outer observable and auto-subscribes to it.
-
 The flatMap() is used to “transform the items emitted by an observable into observables, then flatten the emissions from those into a single observable”.
 
 In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
@@ -127,7 +120,7 @@ getDrinks()
 ```
 
 
-## Subject
+# Subject
 
 A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
 
@@ -136,9 +129,8 @@ A RxJS Subject is an object that contains the observable and observer(s). This m
 * Represent a value that changes over time
 * Every subscriber gets the initial or the latest value emitted by the BehaviorSubject
 * Examples: login status, state
-```
-/* app.state.service.ts */
 
+```
 export class AppStateService{
 	public stateEvent:BehaviorSubject<string> = new BehaviorSubject('');
 
@@ -151,8 +143,6 @@ export class AppStateService{
 ```
 
 ```
-/* app.search.component.ts */
-
 export class AppSearchComponent{
 	private searchInput:FormControl;
 
@@ -171,8 +161,6 @@ export class AppSearchComponent{
 ```
 
 ```
-/* app.ebay.component.ts */
-
 export class AppEbayComponent implements OnDestroy{
 	private searchFor:string;
 	private subscription:Subscription;
