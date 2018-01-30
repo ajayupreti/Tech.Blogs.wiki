@@ -1,11 +1,11 @@
 # Introduction
-Reactive programming combines methods and concepts of functional programming techniques to give new approach to asynchronous programming.
+* Reactive programming combines methods and concepts of functional programming techniques to give new approach to asynchronous programming.
 
-RxJs stands for Reactive Extensions for Javascript.
+* RxJs stands for Reactive Extensions for Javascript.
 
-RxJS is a library for reactive programming using Observables to make it easier to compose asynchronous or callback-based code.
+* RxJS is a library for reactive programming using Observables to make it easier to compose asynchronous or callback-based code.
 
-RxJS is about pushing data to the subscribers over time.
+* RxJS is about pushing data to the subscribers over time.
 
 ## The main players of RxJS
 ![](https://yakovfain.files.wordpress.com/2017/08/ch5_producer_observable_subscribers.png)
@@ -122,3 +122,8 @@ The flatMap() is used to “transform the items emitted by an observable into ob
 In RxJS, flatMap() is an alias of mergeMap() so these two operators have the same functionality.
 
 flatMap operator
+
+## RxJS Subject
+
+A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
+
