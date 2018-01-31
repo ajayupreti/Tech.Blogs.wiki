@@ -78,7 +78,9 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 # Combining RxJS Observables
 
 ### The concat() operator
-Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
+* combine multiple Observables sequentially into one (no interleaving occurs).
+* It's useful for a sequential processing, e.g. HTTP requests.
+
 ```javascript
 // Emulate first HTTP request that takes 3 sec
 let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
@@ -91,7 +93,7 @@ Observable
 ```
 
 ### The merge() operator
-Combining observables of the same type. It emits data of multiple observables interleave
+* combine multiple Observables into one (interleaving can occur)
 
 ```javascript
 // Emulate first HTTP request that takes 3 sec
