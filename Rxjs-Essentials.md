@@ -75,6 +75,8 @@ The filter() operator takes a function predicate as an argument, which returns t
 * combine multiple Observables sequentially into one (no interleaving occurs).
 * It's useful for a sequential processing, e.g. HTTP requests.
 
+![](https://cdn-images-1.medium.com/max/1000/1*I_fiTaQJG0Lm8SOyttFxHQ.gif)
+
 ```javascript
 // Emulate first HTTP request that takes 3 sec
 let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
