@@ -3,7 +3,7 @@
 * RxJS is about pushing data to the subscribers over time.
 
 # The main players of RxJS
-![](https://yakovfain.files.wordpress.com/2017/08/ch5_producer_observable_subscribers.png)
+![](https://cdn-images-1.medium.com/max/1000/1*AxPXs_XCzhvBD5Y-OHrrZQ.gif)
 ### Observable
 It is a data stream that pushes data over time. An observable gets data from some data source (a socket, an array, UI events) one element at a time. 
 To be precise, an observable knows how to do three things:
@@ -88,6 +88,9 @@ Observable
 
 ### The merge() operator
 * combine multiple Observables into one (interleaving can occur)
+
+![](https://cdn-images-1.medium.com/max/1000/1*VAHTR8hAmOpum8IFrdzZlA.gif)
+
 
 ```javascript
 // Emulate first HTTP request that takes 3 sec
