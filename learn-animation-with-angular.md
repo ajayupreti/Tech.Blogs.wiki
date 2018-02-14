@@ -8,3 +8,29 @@ One of the changes from Angular 2 to 4 was the fact that they moved the animatio
 * This Module needs to be imported from @angular/platform-browser/animations'  => import { BrowserAnimationsModule } from '@angular/platform-browser/animations'  (in the AppModule!)
 * You then import trigger , state , style  etc from @angular/animations  instead of @angular/core 
 
+# Getting your component ready for animation
+
+First, we need to import some animation functions to the top of the intended component:
+
+```javascirpt
+import { trigger,state,style,transition,animate,keyframes } from '@angular/animations';
+```
+
+For animation to work, all of these functions with exception to keyframes is required. If your component template won't include multi-step animations, then you can omit keyframes.
+
+Next, we have to add the animations property to the @Component() decorator:
+
+~~~javascript
+@Component({
+  selector: 'app-root',
+  template: `
+  <p>I will animate</p>
+  `,
+  styles: [``],
+  animations: [
+
+   // Define animations here.
+
+  ]
+})
+~~~
