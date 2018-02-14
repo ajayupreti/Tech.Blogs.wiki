@@ -4,6 +4,7 @@ Angular offers the ability to create powerful animations and activate them based
 One of the changes from Angular 2 to 5 was the fact that they moved the animation functions from the angular core library, into their own animations library. 
 
 # Initial Setup
+Angular Animations are kept in their own module, so we need to import them into the module where they will be used.
 
 ~~~javascript
 import { NgModule } from '@angular/core';
