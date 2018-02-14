@@ -54,18 +54,12 @@ Next, we have to add the animations property to the @Component() decorator:
 ~~~javascript
 import { Component } from '@angular/core';
 
-import {
-  trigger,
-  state,
-  style,
-  animate,
-  transition
-} from '@angular/animations';
+import { trigger, state, style, transition, animate, keyframes } from '@angular/animations';
 
 @Component({
-  selector: 'pop-over',
-  templateUrl: './pop-over.component.html',
-  styleUrls: ['./pop-over.component.scss'],
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss'],
   animations: [
     trigger('popOverState', [
       state('show', style({
@@ -80,20 +74,16 @@ import {
   ]
 })
 export class PopOverComponent {
-
   show = false;
-
   constructor() { }
 
   get stateName() {
     return this.show ? 'show' : 'hide'
   }
 
-
   toggle() {
     this.show = !this.show;
   }
-
 }
 ~~~
 
