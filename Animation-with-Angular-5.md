@@ -48,3 +48,7 @@ In the keyframes example, you have a trigger called @divState. You can hook thos
         (@divState.done)="animationEnded($event)">
 </div>
 ~~~
+
+The callbacks receive an AnimationEvent that contains useful properties such as fromState, toState and totalTime.
+
+This, in a nutshell, is how animations work in Angular. 
