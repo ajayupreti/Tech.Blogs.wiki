@@ -3,7 +3,7 @@ Angular offers the ability to create powerful animations and activate them based
 
 One of the changes from Angular 2 to 5 was the fact that they moved the animation functions from the angular core library, into their own animations library. 
 
-# Specifically, the following adjustments are required:
+# Following adjustments are required:
 
 * You probably need to install the new animations package (running the command never hurts): `npm install --save @angular/animations `
 * Add the `BrowserAnimationsModule`  to your imports[]  array in `AppModule`
@@ -37,6 +37,31 @@ Next, we have to add the animations property to the @Component() decorator:
 
 Just to make things simple, we're using inline HTML and CSS here. 
 Next, let's define an actual animation.
+
+# Animation Triggers
+Remember when we imported a trigger function up top? The trigger animation function is the starting point of each unique Animation animation.
+
+The first argument accepts the name of the animation, and the second argument accepts all of the other animation functions that we imported.
+
+So, within the animations property of the component decorator, we add:
+~~~javascript
+animations: [
+    trigger('divState', [
+      state('normal', style({
+        background-color: 'red',
+        transform: 'translateX(0)'
+      })),
+      state('highlighted', style({
+        background-color: 'blue',
+        transform: 'translateX(100px)'
+      })),
+      transition('normal <=> highlighted', animate(300)),
+      // transition('highlighted => normal', animate(800))
+    ]),
+]
+~~~
+
+Notice the comma after the trigger function? That's there so that you can define multiple animations, each with unique animation names defined within the first argument.
 
 # Adding Animation callbacks
 
