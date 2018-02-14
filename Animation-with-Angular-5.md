@@ -38,12 +38,11 @@ Next, we have to add the animations property to the @Component() decorator:
 Just to make things simple, we're using inline HTML and CSS here. 
 Next, let's define an actual animation.
 
-# Animation Triggers
-Remember when we imported a trigger function up top? The trigger animation function is the starting point of each unique Animation animation.
+# Animation States and transitions
+* Remember when we imported a trigger function up top? The trigger animation function is the starting point of each unique Animation animation.
+* The first argument accepts the name of the animation, and the second argument accepts all of the other animation functions that we imported.
+* The state function allows you to define different states that you can call and transition between. The first argument accepts a unique name, and the second argument accepts the style function.
 
-The first argument accepts the name of the animation, and the second argument accepts all of the other animation functions that we imported.
-
-So, within the animations property of the component decorator, we add:
 ~~~javascript
 animations: [
     trigger('divState', [
@@ -56,7 +55,7 @@ animations: [
         transform: 'translateX(100px)'
       })),
       transition('normal <=> highlighted', animate(300)),
-      // transition('highlighted => normal', animate(800))
+      transition('highlighted => normal', animate(800))
     ]),
 ]
 ~~~
