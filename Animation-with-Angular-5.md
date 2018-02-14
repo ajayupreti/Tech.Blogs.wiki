@@ -87,8 +87,6 @@ export class PopOverComponent {
 }
 ~~~
 
-Notice the comma after the trigger function? That's there so that you can define multiple animations, each with unique animation names defined within the first argument.
-
 In the HTML, we can now apply this animation to a div and provide a button to toggle the state between show and hide.
 
 ~~~html
@@ -97,6 +95,9 @@ In the HTML, we can now apply this animation to a div and provide a button to to
 </div>
 <button (click)="toggle()">Toggle PopOver</button>
 ~~~
+
+Notice the comma after the trigger function,That's there so that you can define multiple animations, each with unique animation names defined within the first argument.
+
 
 # Multi-step animations with keyframes
 
