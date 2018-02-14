@@ -12,9 +12,9 @@ One of the changes from Angular 2 to 4 was the fact that they moved the animatio
 
 First, we need to import some animation functions to the top of the intended component:
 
-```javascirpt
+~~~javascirpt
 import { trigger,state,style,transition,animate,keyframes } from '@angular/animations';
-```
+~~~
 
 For animation to work, all of these functions with exception to keyframes is required. If your component template won't include multi-step animations, then you can omit keyframes.
 
