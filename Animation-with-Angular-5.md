@@ -34,3 +34,17 @@ Next, we have to add the animations property to the @Component() decorator:
   ]
 })
 ~~~
+
+# Adding Animation callbacks
+
+A callback is fired when an animation is started and also when it is done.
+
+In the keyframes example, you have a trigger called @flyInOut. You can hook those callbacks like this:
+
+~~~javascript
+<div style="width: 100px; height: 100px"
+        [@divState]="state"
+        (@divState.start)="animationStarted($event)"
+        (@divState.done)="animationEnded($event)">
+</div>
+```
