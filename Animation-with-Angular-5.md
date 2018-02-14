@@ -52,23 +52,61 @@ Next, we have to add the animations property to the @Component() decorator:
 ![](https://2.bp.blogspot.com/-ZxUDP4yKl2A/WYr5k8hgc8I/AAAAAAAAQc8/Le6M3ZxuKTca2o4tcvZHJHxRYqWzGYnVgCEwYBhgL/s1600/Angular%2B4%2BAnimations%2BExample.png)
 
 ~~~javascript
-animations: [
-    trigger('divState', [
-      state('normal', style({
-        background-color: 'red',
-        transform: 'translateX(0)'
+import { Component } from '@angular/core';
+
+import {
+  trigger,
+  state,
+  style,
+  animate,
+  transition
+} from '@angular/animations';
+
+@Component({
+  selector: 'pop-over',
+  templateUrl: './pop-over.component.html',
+  styleUrls: ['./pop-over.component.scss'],
+  animations: [
+    trigger('popOverState', [
+      state('show', style({
+        opacity: 1
       })),
-      state('highlighted', style({
-        background-color: 'blue',
-        transform: 'translateX(100px)'
+      state('hide',   style({
+        opacity: 0
       })),
-      transition('normal <=> highlighted', animate(300)),
-      transition('highlighted => normal', animate(800))
-    ]),
-]
+      transition('show => hide', animate('600ms ease-out')),
+      transition('hide => show', animate('1000ms ease-in'))
+    ])
+  ]
+})
+export class PopOverComponent {
+
+  show = false;
+
+  constructor() { }
+
+  get stateName() {
+    return this.show ? 'show' : 'hide'
+  }
+
+
+  toggle() {
+    this.show = !this.show;
+  }
+
+}
 ~~~
 
 Notice the comma after the trigger function? That's there so that you can define multiple animations, each with unique animation names defined within the first argument.
+
+In the HTML, we can now apply this animation to a div and provide a button to toggle the state between show and hide.
+
+~~~html
+<div [@popOverState]="stateName">
+        <p>Hello! I'm a helpful message.</p>
+</div>
+<button (click)="toggle()">Toggle PopOver</button>
+~~~
 
 # Multi-step animations with keyframes
 
@@ -76,17 +114,15 @@ What if you want to control the intermediate steps in an animation? That’s whe
 
 Every keyframe has an offset ranging from 0.0 to 1.0, which represents its position in time relative to the animation duration. If an animation runs for 1000ms, a keyframe offset of 0.25 is equivalent to 250ms.
 
-Let’s build on the last example with keyframes.
-
 ~~~javascript
-transition('* => move',
-  animate('2000ms', keyframes([
-    style({transform: 'translateX(0)    rotateY(0)',        offset: 0}),
-    style({transform: 'translateX(50%)  rotateY(90deg)',    offset: 0.33}),
-    style({transform: 'translateY(-75%) rotateY(180deg)',   offset: 0.66}),
-    style({transform: 'translateX(-100%)',                  offset: 1.0})
-  ])
-))
+transition('void => *', [
+        animate(1000, keyframes([
+          style({ transform: 'translateX(-100px)', opacity: 0, offset: 0}),
+          style({ transform: 'translateX(-50px)', opacity: 0.5, offset: 0.3 }),
+          style({ transform: 'translateX(-20px)', opacity: 1, offset: 0.8 }),
+          style({ transform: 'translateX(0px)', opacity: 1, offset: 1 })
+        ]))
+])
 ~~~
 
 # Adding Animation callbacks
@@ -111,4 +147,4 @@ In the template, we can fire the event handler when the animation sends of the s
 
 The callbacks receive an AnimationEvent that contains useful properties such as fromState, toState and totalTime.
 
-This, in a nutshell, is how animations work in Angular. 
+**This, in a nutshell, is how animations work in Angular.**
