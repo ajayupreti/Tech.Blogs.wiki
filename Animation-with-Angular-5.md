@@ -3,18 +3,27 @@ Angular offers the ability to create powerful animations and activate them based
 
 One of the changes from Angular 2 to 5 was the fact that they moved the animation functions from the angular core library, into their own animations library. 
 
-# Following adjustments are required:
+# Initial Setup
 
-* You probably need to install the new animations package (running the command never hurts): `npm install --save @angular/animations `
-* Add the `BrowserAnimationsModule`  to your imports[]  array in `AppModule`
-* This Module needs to be imported from` @angular/platform-browser/animations`  => `import { BrowserAnimationsModule } from '@angular/platform-browser/animations'`  (in the AppModule).
+~~~javascript
+import { NgModule } from '@angular/core';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+
+@NgModule({
+  imports: [
+    BrowserAnimationsModule
+  ],
+})
+~~~
 
 # Getting your component ready for animation
 
 First, we need to import some animation functions to the top of the intended component:
 
 
-`import { trigger,state,style,transition,animate,keyframes } from '@angular/animations'; `
+~~~javascript
+import { trigger,state,style,transition,animate,keyframes } from '@angular/animations';
+~~~
 
 Next, we have to add the animations property to the @Component() decorator:
 
@@ -69,13 +78,6 @@ Every keyframe has an offset ranging from 0.0 to 1.0, which represents its posit
 
 Let’s build on the last example with keyframes.
 
-
-
-# Adding Animation callbacks
-
-A callback is fired when an animation is started and also when it is done.
-
-In the keyframes example, you have a trigger called @divState. You can hook those callbacks like this:
 ~~~javascript
 transition('* => move',
   animate('2000ms', keyframes([
@@ -87,11 +89,23 @@ transition('* => move',
 ))
 ~~~
 
+# Adding Animation callbacks
+
+Sometimes you might want to trigger code when an animation is completed. In this example, we create an event handler to console log the animation start and done events.
+
 ~~~javascript
+logAnimation($event) {
+  console.log(`${this.position} animation ${$event.phaseName}`)
+}
+~~~
+
+In the template, we can fire the event handler when the animation sends of the start and done events.
+
+~~~html
 <div style="width: 100px; height: 100px"
         [@divState]="state"
-        (@divState.start)="animationStarted($event)"
-        (@divState.done)="animationEnded($event)">
+        (@divState.start)="logAnimation($event)"
+        (@divState.done)="logAnimation($event)">
 </div>
 ~~~
 
