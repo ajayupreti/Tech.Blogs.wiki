@@ -28,7 +28,7 @@ import { trigger,state,style,transition,animate,keyframes } from '@angular/anima
 
 Next, we have to add the animations property to the @Component() decorator:
 
-* Remember when we imported a trigger function up top, The trigger animation function is the starting point of each unique Animation animation.
+* The trigger animation function is the starting point of each unique Animation animation.
 * The first argument accepts the name of the animation, and the second argument accepts all of the other animation functions that we imported.
 
 ~~~javascript
