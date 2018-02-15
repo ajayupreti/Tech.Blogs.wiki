@@ -92,7 +92,7 @@ In the HTML, we can now apply this animation to a div and provide a button to to
 
 ~~~html
 <div [@popOverState]="stateName">
-        <p>Hello! I'm a helpful message.</p>
+        <p>Hello ! .</p>
 </div>
 <button (click)="toggle()">Toggle PopOver</button>
 ~~~
