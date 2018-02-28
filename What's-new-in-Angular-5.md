@@ -2,10 +2,13 @@ Angular 5 was announced to the world on November 1, 2017. The previous Angular v
 
 ## 1. Faster Compiler in Angular 5
 A lot of improvements have been made to the Angular compiler to make it faster. The Angular compiler now leverages TypeScript transforms. You can take advantage of it by running:
+
 ~~~javascript
 ng serve --aot
 ~~~
-##  1. Http Deprecated, HttpClient Here to Stay
+Angular.io was used as a case study and the compiler pipeline saved 95% of the build time when an incremental AOT build was performed on it.
+
+##  2. Http Deprecated, HttpClient Here to Stay
 Before version 4.3, the @angular/http module was used for making HTTP requests in Angular applications. The Angular team has now deprecated Http in version 5. The HttpClient API from @angular/common/http package that shipped in version 4.3 is now recommended for use in all apps. The HttpClient API features include:
 
 Typed, synchronous response body access, including support for JSON body types.
@@ -19,7 +22,7 @@ Post-request verification & flush based testing framework.
 import { HttpClientModule } from '@angular/common/http';
 ~~~
 
-##  2. Support for Multiple Export Alias in Angular 5
+##  3. Support for Multiple Export Alias in Angular 5
 In Angular 5, you can now give multiple names to your components and directives while exporting. Exporting a component with multiple names can help your users migrate without breaking changes.
 
 ~~~javascript
@@ -36,7 +39,7 @@ export class AppComponent {
 }
 ~~~
 
-## 3. Internationalized Number, Date, and Currency Pipes
+## 4. Internationalized Number, Date, and Currency Pipes
 Angular 5 ships with the new number, date, and currency pipes that increase standardization across browsers and eliminate the need for i18n polyfills. 
 
 ~~~javascript
@@ -53,7 +56,7 @@ import { NgModule } from '@angular/core';
   export class AppModule { }
 ~~~
 
-## 4. Improved Decorator Support in Angular 5
+## 5. Improved Decorator Support in Angular 5
 
 Angular 5 now supports expression lowering in decorators for lambdas, and the value of useValue, useFactory, and data in object literals. Furthermore, a lambda can be used instead of a named function like so:
 
