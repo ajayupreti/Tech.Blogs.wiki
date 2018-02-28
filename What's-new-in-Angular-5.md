@@ -44,7 +44,7 @@ Angular 5 ships with the new number, date, and currency pipes that increase stan
 
 ~~~javascript
 import { NgModule } from '@angular/core';
-  import { CommonModule, DeprecatedI18NPipesModule } from '@angular/common';
+import { CommonModule, DeprecatedI18NPipesModule } from '@angular/common';
 
   @NgModule({
     imports: [
