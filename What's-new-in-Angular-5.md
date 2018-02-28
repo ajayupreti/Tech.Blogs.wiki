@@ -83,12 +83,12 @@ In Angular 5, forms now have the ability to decide when the validity and value o
 
 **Example Usage**
 
-~~~javascript
+~~~html
 <input name="nickName" ngModel [ngModelOptions]="{updateOn: 'blur'}">
 ~~~
 
 **Another Example**
-~~~javascript
+~~~html
 <form [ngFormOptions]="{updateOn: 'submit'}">
 ~~~
 
@@ -102,5 +102,34 @@ ngOnInit() {
 }
 ~~~
 
+## 7. Animations in Angular 5
+In Angular 5, we have two new transition aliases, :increment and :decrement.
+
+~~~javascript
+
+animations: [
+  trigger('bannerAnimation', [
+   transition(":increment", group([
+     query(':enter', [
+       style({ left: '100%' }),
+       animate('0.5s ease-out', style('*'))
+     ]),
+     query(':leave', [
+       animate('0.5s ease-out', style({ left: '-100%' }))
+     ])
+   ])),
+   transition(":decrement", group([
+     query(':enter', [
+       style({ left: '-100%' }),
+       animate('0.5s ease-out', style('*'))
+     ]),
+     query(':leave', [
+       animate('0.5s ease-out', style({ left: '100%' }))
+     ])
+   ])),
+ ])
+]
+
+~~~
 ## Conclusion
 Angular 5 came loaded with new features and significant improvements.
