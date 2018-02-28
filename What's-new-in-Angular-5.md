@@ -1,4 +1,4 @@
-Angular 5 was announced to the world on November, 2017. The previous Angular version was 4.4.0. Let's go through the major changes in version 5.
+Angular - Google’s popular JavaScript framework - has released Angular 5, which arrived 1 November 2017. The previous Angular version was 4.4.0. Let's go through the major changes in version 5.
 
 **Following is a summarized list of differences from Angular 2 to 5.**
 
