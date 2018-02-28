@@ -104,8 +104,7 @@ ngOnInit() {
 
 ## 7. Animations in Angular 5
 In Angular 5, we have two new transition aliases, :increment and :decrement.
-
-[animation](https://media.giphy.com/media/l0EoAxdQyUPiQr408/giphy.gif)
+![animation](https://media.giphy.com/media/l0EoAxdQyUPiQr408/giphy.gif)
 
 ~~~javascript
 animations: [
