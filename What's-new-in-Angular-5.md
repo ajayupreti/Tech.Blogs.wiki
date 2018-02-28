@@ -101,3 +101,6 @@ ngOnInit() {
   });
 }
 ~~~
+
+## Conclusion
+Angular 5 came loaded with new features and significant improvements.
