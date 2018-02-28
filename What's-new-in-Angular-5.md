@@ -1,0 +1,32 @@
+Angular 5 was announced to the world on November 1, 2017. The previous Angular version was 4.4.0. This release focused on making Angular smaller and faster to use. Let's go through the major changes in version 5.
+
+# 1. Http Deprecated, HttpClient Here to Stay
+Before version 4.3, the @angular/http module was used for making HTTP requests in Angular applications. The Angular team has now deprecated Http in version 5. The HttpClient API from @angular/common/http package that shipped in version 4.3 is now recommended for use in all apps. The HttpClient API features include:
+
+Typed, synchronous response body access, including support for JSON body types.
+JSON is an assumed default and no longer needs to be explicitly parsed.
+Interceptors allow middleware logic to be inserted into the pipeline.
+Immutable request/response objects.
+Progress events for both request upload and response download.
+Post-request verification & flush based testing framework.
+
+~~~javscript
+import { HttpClientModule } from '@angular/common/http';
+~~~
+
+# 2. Support for Multiple Export Alias in Angular 5
+In Angular 5, you can now give multiple names to your components and directives while exporting. Exporting a component with multiple names can help your users migrate without breaking changes.
+
+~~~javscript
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css'],
+  exportAs:'dashboard, logBoard'
+})
+export class AppComponent {
+  title = 'app';
+}
+~~~
