@@ -78,3 +78,20 @@ Angular 5 now supports expression lowering in decorators for lambdas, and the va
   export class MyClass {}
 ~~~
 
+6. Forms Validation in Angular 5
+In Angular 5, forms now have the ability to decide when the validity and value of a field or form are updated via on blur or on submit, instead of every input event.
+
+**Example Usage**
+~~~javascript
+<input name="nickName" ngModel [ngModelOptions]="{updateOn: 'blur'}">
+Another Example
+
+<form [ngFormOptions]="{updateOn: 'submit'}">
+In the case of Reactive forms, you can add the option like so:
+
+ngOnInit() {
+  this.newUserForm = this.fb.group({
+    userName: ['Bob', { updateOn: 'blur', validators: [Validators.required] }]
+  });
+}
+~~~
