@@ -1,4 +1,4 @@
-Angular 5 was announced to the world on November 1, 2017. The previous Angular version was 4.4.0. This release focused on making Angular smaller and faster to use. Let's go through the major changes in version 5.
+Angular 5 was announced to the world on November 1, 2017. The previous Angular version was 4.4.0. Let's go through the major changes in version 5.
 
 ## 1. Faster Compiler in Angular 5
 A lot of improvements have been made to the Angular compiler to make it faster. The Angular compiler now leverages TypeScript transforms. You can take advantage of it by running:
@@ -154,4 +154,4 @@ In its canonical form, the ngFor attribute is just a marker, while the ngForOf a
 The Angular team built a [Upgrading tool](https://angular-update-guide.firebaseapp.com/) to make upgrading as easy as possible.
 
 ## Conclusion
-Angular 5 came loaded with new features and significant improvements.
+This release focused on making Angular smaller and faster to use. 
