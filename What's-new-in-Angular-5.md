@@ -127,7 +127,28 @@ animations: [
 
 ## Deprecations and Other Updates
 * `NgFor` has been removed as it was deprecated since v4. Use `NgForOf` instead. This does not impact the use of `*ngFor` in your templates.
-* `NgProbeToken` has been removed from `@angular/platform-browser` as it was deprecated since v4. Import it from `@angular/core` instead.
+
+When you use *ngFor, the Angular compiler de-sugars that syntax into its cannonical form which has both attributes on the element.
+
+So,
+~~~html
+  <div *ngFor="let item of items"></div>
+~~~
+de-sugars to:
+~~~html
+ <template [ngFor]="let item of items">
+     <div></div>
+ </template>
+~~~
+This first de-sugaring is due to the '*'. The next de-sugaring is because of the micro syntax: "let item of items". The Angular compiler de-sugars that to:
+~~~html
+ <template ngFor let-item="$implicit" [ngForOf]="items">
+   <div>...</div>
+ </template>
+~~~
+(where you can think of $implicit as an internal variable that the directive uses to refer to the current item in the iteration).
+
+In its canonical form, the ngFor attribute is just a marker, while the ngForOf attribute is actually an input to the directive that points to the the list of things you want to iterate over.
 
 ## Upgrading to Angular 5
 The Angular team built a [Upgrading tool](https://angular-update-guide.firebaseapp.com/) to make upgrading as easy as possible.
