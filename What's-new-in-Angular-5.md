@@ -131,5 +131,13 @@ animations: [
 ]
 
 ~~~
+
+## Deprecations and Other Updates
+* `NgFor` has been removed as it was deprecated since v4. Use `NgForOf` instead. This does not impact the use of `*ngFor` in your templates.
+* `NgProbeToken` has been removed from `@angular/platform-browser` as it was deprecated since v4. Import it from `@angular/core` instead.
+
+## Upgrading to Angular 5
+The Angular team built a [Upgrading tool](https://angular-update-guide.firebaseapp.com/) to make upgrading as easy as possible.
+
 ## Conclusion
 Angular 5 came loaded with new features and significant improvements.
