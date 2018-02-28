@@ -1,5 +1,9 @@
 Angular 5 was announced to the world on November 1, 2017. The previous Angular version was 4.4.0. Let's go through the major changes in version 5.
 
+**Following is a summarized list of differences from Angular 2 to 5.**
+
+![](https://i.stack.imgur.com/Q4gWz.jpg)
+
 ## 1. Compiler Improvement
 A lot of improvements have been made to the Angular compiler to enhance faster rebuilds for production and `AOT (Ahead of Time)` builds. The Angular compiler now leverages TypeScript transforms. You can take advantage of it by running:
 
@@ -9,14 +13,7 @@ ng serve --aot
 
 
 ##  2. Http Deprecated, HttpClient Here to Stay
-Before version 4.3, the @angular/http module was used for making HTTP requests in Angular applications. The Angular team has now deprecated Http in version 5. The HttpClient API from @angular/common/http package that shipped in version 4.3 is now recommended for use in all apps. The HttpClient API features include:
-
-Typed, synchronous response body access, including support for JSON body types.
-JSON is an assumed default and no longer needs to be explicitly parsed.
-Interceptors allow middleware logic to be inserted into the pipeline.
-Immutable request/response objects.
-Progress events for both request upload and response download.
-Post-request verification & flush based testing framework.
+Before version 4.3, the @angular/http module was used for making HTTP requests in Angular applications. The Angular team has now deprecated Http in version 5. The HttpClient API from @angular/common/http package that shipped in version 4.3 is now recommended for use in all apps.
 
 ~~~javascript
 import { HttpClientModule } from '@angular/common/http';
@@ -103,7 +100,7 @@ ngOnInit() {
 ~~~
 
 ## 7. Animations in Angular 5
-In Angular 5, we have two new transition aliases, :increment and :decrement.
+In Angular 5, we have two new transition aliases, `:increment` and `:decrement`.
 ![animation](https://media.giphy.com/media/l0EoAxdQyUPiQr408/giphy.gif)
 
 ~~~javascript
@@ -134,18 +131,23 @@ So,
 ~~~html
   <div *ngFor="let item of items"></div>
 ~~~
+
 de-sugars to:
+
 ~~~html
  <template [ngFor]="let item of items">
      <div></div>
  </template>
 ~~~
+
 This first de-sugaring is due to the '*'. The next de-sugaring is because of the micro syntax: "let item of items". The Angular compiler de-sugars that to:
+
 ~~~html
  <template ngFor let-item="$implicit" [ngForOf]="items">
    <div>...</div>
  </template>
 ~~~
+
 (where you can think of $implicit as an internal variable that the directive uses to refer to the current item in the iteration).
 
 In its canonical form, the ngFor attribute is just a marker, while the ngForOf attribute is actually an input to the directive that points to the the list of things you want to iterate over.
