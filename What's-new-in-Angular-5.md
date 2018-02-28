@@ -1,12 +1,12 @@
 Angular 5 was announced to the world on November 1, 2017. The previous Angular version was 4.4.0. Let's go through the major changes in version 5.
 
-## 1. Faster Compiler in Angular 5
-A lot of improvements have been made to the Angular compiler to make it faster. The Angular compiler now leverages TypeScript transforms. You can take advantage of it by running:
+## 1. Compiler Improvement
+A lot of improvements have been made to the Angular compiler to enhance faster rebuilds for production and `AOT (Ahead of Time)` builds. The Angular compiler now leverages TypeScript transforms. You can take advantage of it by running:
 
 ~~~javascript
 ng serve --aot
 ~~~
-Angular.io was used as a case study and the compiler pipeline saved 95% of the build time when an incremental AOT build was performed on it.
+
 
 ##  2. Http Deprecated, HttpClient Here to Stay
 Before version 4.3, the @angular/http module was used for making HTTP requests in Angular applications. The Angular team has now deprecated Http in version 5. The HttpClient API from @angular/common/http package that shipped in version 4.3 is now recommended for use in all apps. The HttpClient API features include:
