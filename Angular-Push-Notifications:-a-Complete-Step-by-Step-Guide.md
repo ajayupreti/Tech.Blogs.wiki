@@ -127,3 +127,17 @@ export class AppComponent {
     }
 }
 ~~~
+
+**Let's break down what is going on in this code sample:**
+
+* the user clicks on the Subscribe button and the subscribeToNotifications() method gets executed
+
+* using the swPush service, we are going to ask the user if he allows our server (identified by the VAPID public key) to send him Web Push messages
+
+* the requestSubscription() method returns a Promise which emits the push subscription object, in case the user allows notifications
+
+* The user is then going to see a browser popup asking him to allow or deny the request:
+
+* Push Notifications Popup
+
+* if the user accepts the request, the Promise returned by requestSubscription() is going to be evaluated successfully, and a push subscription object is going to be passed to .then()
