@@ -70,14 +70,22 @@ What is a VAPID key pair?
 VAPID stands for Voluntary Application Server Identification for Web Push protocol. A VAPID key pair is a cryptographic public/private key pair that is used in the following way:
 
 the public key is used as a unique server identifier for subscribing the user to notifications sent by that server
-the private key needs to be kept secret (unlike the public key) and its used by the application server to sign messages, before sending them to the Push Service for delivery
-Generating a VAPID key pair using node web-push
+the private key needs to be kept secret (unlike the public key) and its used by the application server to sign messages, before sending them to the Push Service for delivery.
+
+# Generating a VAPID key pair using node web-push
+
 Let's start by generating a VAPID key using the node webpush library. We will first install the webpush library globally, as a command line tool:
 
-`npm install web-push -g`
+~~~
+npm install web-push -g
+~~~
+
 We can then generate a VAPID key pair with the following command:
 
-`web-push generate-vapid-keys --json`
+~~~
+web-push generate-vapid-keys --json
+~~~
+
 Using this command, here is what a VAPID key pair looks like:
 
 
