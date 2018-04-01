@@ -151,8 +151,32 @@ Instead, the Promise is going to be rejected and the catch block in our code sam
 
 Here is what we need to do in order to have the popup displayed again:
 
-go to chrome://settings/content/notifications
-scroll down the Block list, containing all the websites that are blocked from emitting push notifications
-delete localhost from the Block list
-Click the Subscribe button again
-The popup should now appear again, and if we click on the Allow option, a Push Subscription object will be generated.
+* go to chrome://settings/content/notifications
+* scroll down the Block list, containing all the websites that are blocked from emitting push notifications
+* delete localhost from the Block list
+* Click the Subscribe button again
+* The popup should now appear again, and if we click on the Allow option, a Push Subscription object will be generated.
+
+The PushSubscription object
+Here is what the push subscription object looks like, as we receive it in the then() clause:
+
+~~~javascript
+{
+  "endpoint": "https://fcm.googleapis.com/fcm/send/cbx2QC6AGbY:APA91bEjTzUxaBU7j-YN7ReiXV-MD-bmk2pGsp9ZVq4Jj0yuBOhFRrUS9pjz5FMnIvUenVqNpALTh5Hng7HRQpcUNQMFblTLTF7aw-yu1dGqhBOJ-U3IBfnw3hz9hq-TJ4K5f9fHLvjY",
+  "expirationTime": null,
+  "keys": {
+    "p256dh": "BOXYnlKnMkzlMc6xlIjD8OmqVh-YqswZdut2M7zoAspl1UkFeQgSLYZ7eKqKcx6xMsGK7aAguQbcG9FMmlDrDIA=",
+    "auth": "if-YFywyb4g-bFB1hO9WMw=="
+  }
+}
+~~~
+
+view raw03.ts hosted with ❤ by GitHub
+Let's now break down the content of the subscription object, as that will help us to understand better how Push Notifications work in general:
+
+* endpoint: This contains a unique URL to a Firebase Cloud Messaging endpoint. This url is a public but unguessable endpoint to the Browser Push Service used by the application server to send push notifications to this subscription
+* expirationTime: some messages are time sensitive and don't need to be sent if a certain time interval has passed. This is useful in certain cases, for example, if a message might contain an authentication code that expires after 1 minute
+* p256dh: this is an encryption key that our server will use to encrypt the message, before sending it to the Push Service
+* auth: this is an authentication secret, which is one of the inputs of the message content encryption process
+All the information present in the subscription object is necessary to be able to send push notifications to this user.
+
