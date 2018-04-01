@@ -140,4 +140,19 @@ export class AppComponent {
 
 * Push Notifications Popup
 
+![](https://s3-us-west-1.amazonaws.com/angular-university/blog-images/angular-push-notifications/push-notifications-1.png)
+
 * if the user accepts the request, the Promise returned by requestSubscription() is going to be evaluated successfully, and a push subscription object is going to be passed to .then()
+
+# Showing again the Allow/Deny Notifications Popup
+While testing this on localhost, you might accidentally hit the wrong button in the popup. The next time that you click subscribe, the popup will not be displayed.
+
+Instead, the Promise is going to be rejected and the catch block in our code sample above is going to be triggered.
+
+Here is what we need to do in order to have the popup displayed again:
+
+go to chrome://settings/content/notifications
+scroll down the Block list, containing all the websites that are blocked from emitting push notifications
+delete localhost from the Block list
+Click the Subscribe button again
+The popup should now appear again, and if we click on the Allow option, a Push Subscription object will be generated.
