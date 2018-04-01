@@ -59,5 +59,26 @@ In order to be able to deliver a message to a given user and only to that user, 
 
 Let's then go through the whole lifecycle of a particular message, to understand in detail how everything works. We will start by uniquely identifying our server, and learn why that's important.
 
+# Why identify our server as a Push source?
+The first thing that we should do is to uniquely identify our server to the several Browser Push Services available.
+
+Each Push Service will analyze the behavioral patterns of the messages being sent in order to avoid disruptive experiences, so identifying our server and using the push messages correctly over time will increase our odds that the Push Service will deliver our messages in a timely manner.
+
+We will then start by uniquely identifying our Application server using a VAPID key pair.
+
+What is a VAPID key pair?
+VAPID stands for Voluntary Application Server Identification for Web Push protocol. A VAPID key pair is a cryptographic public/private key pair that is used in the following way:
+
+the public key is used as a unique server identifier for subscribing the user to notifications sent by that server
+the private key needs to be kept secret (unlike the public key) and its used by the application server to sign messages, before sending them to the Push Service for delivery
+Generating a VAPID key pair using node web-push
+Let's start by generating a VAPID key using the node webpush library. We will first install the webpush library globally, as a command line tool:
+
+`npm install web-push -g`
+We can then generate a VAPID key pair with the following command:
+
+`web-push generate-vapid-keys --json`
+Using this command, here is what a VAPID key pair looks like:
+
 
 
