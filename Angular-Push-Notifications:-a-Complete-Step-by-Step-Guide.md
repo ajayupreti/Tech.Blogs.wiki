@@ -95,3 +95,35 @@ Using this command, here is what a VAPID key pair looks like:
   "privateKey":"PkVHOUKgY29NM7myQXXoGbp_bH_9j-cxW5cO-fGcSsA"
 }
 ~~~
+
+# Subscribing to Push Notifications
+The first thing that we will need is the Angular Service Worker, and for that here is a guide for how to add it to an existing Angular application.
+
+Once we have the Angular Service Worker installed, we can now request the user permission for sending Push Notifications:
+
+~~~javascript
+@Component({
+    selector: 'app-root',
+    template: `
+        <button class="button button-primary" (click)="subscribeToNotifications()">
+          Subscribe
+        </button>
+`})
+export class AppComponent {
+
+    readonly VAPID_PUBLIC_KEY = "BLBx-hf2WrL2qEa0qKb-aCJbcxEvyn62GDTyyP9KTS5K7ZL0K7TfmOKSPqp8vQF0DaG8hpSBknz_x3qf5F4iEFo";
+
+    constructor(
+        private swPush: SwPush,
+        private newsletterService: NewsletterService) {}
+
+    subscribeToNotifications() {
+
+        this.swPush.requestSubscription({
+            serverPublicKey: this.VAPID_PUBLIC_KEY
+        })
+        .then(sub => this.newsletterService.addPushSubscriber(sub).subscribe())
+        .catch(err => console.error("Could not subscribe to notifications", err));
+    }
+}
+~~~
