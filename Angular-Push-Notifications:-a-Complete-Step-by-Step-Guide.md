@@ -15,19 +15,49 @@ Service Workers - Practical Guided Introduction (several examples)
 Angular App Shell - Boosting Application Startup Performance
 Angular Service Worker - Step-By-Step Guide for turning your Application into a PWA
 Angular Push Notifications - Step-by-Step Guide
-Table of Contents
+# Table of Contents
 In this post, we will cover the following topics:
 
-How do Push Notifications work?
-Browser Push Service Providers
-What is a VAPID key pair?
-generating a VAPID key pair using node webpush
-Subscribing to Push Notifications
-showing again the Allow/Deny Notifications popup
-Understanding the PushSubscription object and its properties
-How to use the Push Subscription?
-Sending Push Notifications from a Node backend
-Push Notifications In Action - Demo
-Source Code + Github Running Example (complete Angular PWA)
+* How do Push Notifications work?
+* Browser Push Service Providers
+* What is a VAPID key pair?
+* generating a VAPID key pair using node webpush
+* Subscribing to Push Notifications
+* showing again the Allow/Deny Notifications popup
+* Understanding the PushSubscription object and its properties
+* How to use the Push Subscription?
+* Sending Push Notifications from a Node backend
+* Push Notifications In Action - Demo
+* Source Code + Github Running Example (complete Angular PWA)
 So without further ado, let's get started learning how to handle Push Notifications with the Angular Service Worker.
+
+# Introduction to Push Notifications
+What we know as Web Push Notifications are actually based on two separate browser standards:
+
+Push API - this is an API that allows messages to be pushed from a server to a browser (even when the site isn't focused or the browser is closed)
+
+Notifications API: displays native system notifications to the user
+
+The Push API is what allows the message to be pushed from a server to the browser, and the Notifications API is what allows the message to be displayed, once it gets to the browser.
+
+But notice that we can't push notifications from our server directly to the user's browser. Instead, only certain servers that browser development companies (like Google, Mozilla, etc.) specifically choose will be able to push notifications to a given browser.
+
+These servers are known as a Browser Push Service. Note that for example, the Push Service used by Chrome is different than the one used by Firefox, and each Push Service is under control of the corresponding browser company.
+
+# Browser Push Service Providers
+As we sometimes see online, Push Notifications can be very disruptive to the user, and browser implementers want to ensure that browser users have a good online experience at all times.
+
+This means that browser providers want to be able to block out certain notifications from being displayed to the user, for example if the notifications are too frequent.
+
+The way that browsers like Chrome or Firefox ensure that Push messages don't cause user experience issues is to funnel all push messages over servers under their control.
+
+For example, in the case of the Chrome browser, all Push messages come to the browser via the Firebase Cloud Messaging service and NOT directly from our application server.
+
+Firebase Cloud Messaging acts in this case as the Chrome Browser Push Service. The Push Service that each browser uses cannot be changed, and is determined by the browser provider.
+
+In order to be able to deliver a message to a given user and only to that user, the Push Service identifies the user in an anonymous way, ensuring the user privacy. Also, the Push Service does not know the content of the messages, as they are encrypted.
+
+Let's then go through the whole lifecycle of a particular message, to understand in detail how everything works. We will start by uniquely identifying our server, and learn why that's important.
+
+
 
