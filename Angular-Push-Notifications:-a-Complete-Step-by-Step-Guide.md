@@ -89,4 +89,9 @@ web-push generate-vapid-keys --json
 Using this command, here is what a VAPID key pair looks like:
 
 
-
+~~~javascript
+{
+  "publicKey":"BLBx-hf2WrL2qEa0qKb-aCJbcxEvyn62GDTyyP9KTS5K7ZL0K7TfmOKSPqp8vQF0DaG8hpSBknz_x3qf5F4iEFo",
+  "privateKey":"PkVHOUKgY29NM7myQXXoGbp_bH_9j-cxW5cO-fGcSsA"
+}
+~~~
