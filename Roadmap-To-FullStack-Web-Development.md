@@ -59,6 +59,8 @@ Python 3 is the in-demand programming language used extensively by Google. Maste
 # Frontend Frameworks
 * **Frameworks — both for frontend and backend development** — makes developing common functionality easier and faster. However before starting to use a framework you should always try to gain a profound understanding of the underlying technology stack (e.g. JavaScript). This will help you to learn a framework and understand the concept.
 
+![](http://blog.ilovecoding.org/wp-content/uploads/2017/02/devroadmap2-1024x420.png)
+
 # **Angular**
 
 * In 2017 Angular has been one of the most popular frameworks for building single-page web applications. For Angular developers, it a very exciting year with two major framework updates (version 4 and version 5). Many new features have been added and Angular is gaining more and more attraction.
@@ -114,6 +116,8 @@ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and Mong
 ![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png)
 
 # Backend Frameworks
+
+![](http://blog.ilovecoding.org/wp-content/uploads/2017/02/full-stack-1024x431.jpg)
 
 # **Node.js**
 
