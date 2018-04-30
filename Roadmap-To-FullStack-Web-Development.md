@@ -1,6 +1,5 @@
-This Blog will give you an overview of technologies you may consider to learn for being a full stack developer in 2018 and beyond.
-
-Becoming a full stack web developer requires you to cover a lot of skills. For beginners, it’s often not easy to find the right learning path and to gain quick result. At first sight, it might be overwhelming to understand what you need to learn and how everything fits together at the end.
+This Blog will give you a highlight of technologies you can consider to learn for being a full stack developer.
+If you have not started yet — it’s the perfect time to start learning web development right now.
 
 ![](https://camo.githubusercontent.com/4511e3b4831b40f49c008418b5bb509d10efcbac/68747470733a2f2f692e696d6775722e636f6d2f4f5a554f5574492e706e67)
 
@@ -168,8 +167,5 @@ Git is by far the most widely used version control system for any kind of source
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP0iWX6jbd6_kS8p10NNugG_MBA6c5i6xmYPZRM_w9pnmBR-iw)
 
 # Conclusion
-Web development skills are in very high demand right now and — if you have not started yet — it’s the perfect time to start learning web development right know.
 
-Even if you’re already an experience web developer you should invest some time to keep up with latest technologies and frameworks.
-
-This article should give you a guidance for your learning path and at the same time is providing you with resources which helps you to get started quickly.
+You will certainly learn more as you follow along, and go into depth into the topics that interest you the most, but I think that now your path will be much more straightforward and less confusing.
