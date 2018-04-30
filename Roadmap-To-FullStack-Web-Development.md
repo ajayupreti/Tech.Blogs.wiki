@@ -4,7 +4,7 @@ Becoming a full stack web developer requires you to cover a lot of skills. For b
 
 ![](https://camo.githubusercontent.com/4511e3b4831b40f49c008418b5bb509d10efcbac/68747470733a2f2f692e696d6775722e636f6d2f4f5a554f5574492e706e67)
 
-##  HTML & CSS
+#  HTML & CSS
 
 The **Hypertext Markup Language (HTML)** is essential for defining and structuring the content of a website by using a simple markup syntax.
 
@@ -13,7 +13,7 @@ The **Hypertext Markup Language (HTML)** is essential for defining and structuri
 ![](https://www.codercv.com/files/c4ca4238a0b923820dcc509a6f75849b_1.jpg)
 
 # Programming Languages
-## JavaScript
+# **JavaScript**
 
 * JavaScript is the essential building block for adding dynamic features to your website. The JavaScript language is an implementation of the underlying ECMAScript specification. Learning JavaScript from the ground up is an essential milestone in starting your web development career. For many frameworks on the frontend (Angular, React, Vue.js) and on the backend side (Node.js) the knowledge of JavaScript is a prerequisite.
 * The basics of the JavaScript language are easy to learn. However, as the ECMAScript specification evolves, more and more advanced features are added to the language. E.g. in 2017 features like asynchronous functions, shared memory, and atomic operations have been added.
@@ -30,7 +30,7 @@ An advanced JavaScript course for everyone! Scope, closures, prototypes, ‘this
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOH6QT1w2OG6_6kVPnsaxSIsqcPIAuAAd7m9aXPojOc134YGiQ)
 
-# TypeScript
+# **TypeScript**
 
 * With the rise of Angular TypeScript has gained a lot of attraction too. If you’re planning to learn Angular you should definitely take a look at TypeScript first.
 * TypeScript is an addition to JavaScript and therefore is always used together with JavaScript to enable features like type checking.
@@ -40,7 +40,7 @@ An advanced JavaScript course for everyone! Scope, closures, prototypes, ‘this
 
 ![](https://camo.githubusercontent.com/364fcc20318b28180fbea3e335792e45caf3d4b2/687474703a2f2f7777772e747970657363726970746c616e672e6f72672f6173736574732f696d616765732f69636f6e732f616e64726f69642d6368726f6d652d313932783139322e706e67)
 
-## Python
+# **Python**
 
 * Python is one of the top programming languages requested by companies in 2017 / 2018. If you haven’t added Python to your programming skill set yet it’s now the perfect time to start learning.
 * With Python you’re able to cover a wide range of use cases. You can implement command line scripts, GUI application and web applications. Furthermore the Python programming language is currently fueling scientific computing.
@@ -59,7 +59,7 @@ Python 3 is the in-demand programming language used extensively by Google. Maste
 # Frontend Frameworks
 * **Frameworks — both for frontend and backend development** — makes developing common functionality easier and faster. However before starting to use a framework you should always try to gain a profound understanding of the underlying technology stack (e.g. JavaScript). This will help you to learn a framework and understand the concept.
 
-## Angular
+# **Angular**
 
 * Angular is a framework for building client applications in HTML and JavaScript / TypeScript. The framework combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges.
 * In 2017 Angular has been one of the most popular frameworks for building single-page web applications. For Angular developers it a very exciting year with two major framework updates (version 4 and version 5). Many new features have been added and Angular is gaining more and more attraction.
@@ -78,7 +78,7 @@ Python 3 is the in-demand programming language used extensively by Google. Maste
 
 ![](https://cdn-images-1.medium.com/max/250/1*nbJ41jD1-r2Oe6FsLjKaOg.png)
 
-## React
+# **React**
 
 * React is a JavaScript library for building user interfaces.The framework is fully component-based. You can build encapsulated components that manage their own state, then compose them to make complex UIs.Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep state out of the DOM.
 * React 16 has been released in September 2017. With the release of that version the React team decided to provide you with a complete rewrite of the core architecture in order to enable the support of asynchronous rendering in a future release. Once available in 2018 this will help to improve the speed and loading time of heavy web applications because the main thread will no longer be blocked.
@@ -98,7 +98,7 @@ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and Mong
 
 ![](https://winnonapartners.files.wordpress.com/2016/12/react-js-winnona-partners.png?w=300)
 
-## Vue.js
+# **Vue.js**
 
 * 2017 has been a great year for Vue with an explosion in growth.The learning curve is extremely steep and you can expect to quickly see great results.
 * From a total of 37k stars on Github Vue has evolved to 78k stars at the end of 2017. More and more companies are adding Vue.js to their stacks and the demand for Vue.js developers is growing constantly.
