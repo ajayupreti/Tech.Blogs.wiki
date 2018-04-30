@@ -113,4 +113,32 @@ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and Mong
 
  Learn and master VueJS by building 3 professional, real world web application using Vue
 
-![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png)
+![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png
+
+# Backend Frameworks
+There are many options you can choose from when selecting a backend framework for your web project. However, in the following, I’ll narrow it down to two options, one for the JS world (Node.js) and one for the Python world (Django).
+As the name suggests, backend frameworks are running on the backend (on the server) and are generating HTML, JSON (etc.) for your website in a dynamic way depending on the URL your user visits.
+If you’re only developing on the frontend side of a project it’s not needed to add a Backend framework to your skillset. However, to gain a profound understanding of how everything is fitting together you should at least consider understanding the very basics of a backend framework.
+
+# **Node.js**
+
+* Node.js enables you to execute JavaScript code at the backend and is extremely powerful especially if Node.js is used together with the Express middleware.
+* In order to start with Node.js, you should first make sure that you have a sound knowledge of the JavaScript programming language. This will ensure that you can understand the core concepts of Node quickly.
+
+###  Course Recommendations:
+[**The Complete Node.js Developer Course**](https://codingthesmartway.com/courses/nodejs/)
+
+ Learn Node.js by building real-world applications with Node, Express, MongoDB, Mocha, and more!
+
+[**Node.js, Express & MongoDB Dev to Deployment**](https://codingthesmartway.com/courses/nodejs-express-mongodb/)
+
+ Learn by example building & deploying real-world Node.js applications from absolute scratch
+
+# **Django**
+* Django is completely written in Python. If you like the elegance of the Python programming language you’ll like the Django. Django is a powerful framework and serves you for a wide range of use cases. However, if you have gained a profound understanding of Python, Django is easy to learn and you’ll discover the pragmatic approach very quickly.
+* If you would like to use Python and the backend side of your project you should not definitely take a look at Django and start learning it.
+
+### Course Recommendations:
+[**Python and Django Full Stack Web Developer Bootcamp**](https://codingthesmartway.com/courses/django-bootcamp)
+
+ Learn to build websites with HTML, CSS, Bootstrap, Javascript, jQuery, Python 3, and Django 1.11!
