@@ -1,6 +1,8 @@
+This Blog will give you an overview of technologies you may consider to learn for being a full stack developer in 2018 and beyond.
+
 Becoming a full stack web developer requires you to cover a lot of skills. For beginners, it’s often not easy to find the right learning path and to gain quick result. At first sight, it might be overwhelming to understand what you need to learn and how everything fits together at the end.
 
-This post will give you an overview of technologies you may consider to learn for being a full stack developer in 2018 and beyond.
+
 
 ##  HTML & CSS
 
@@ -44,7 +46,7 @@ TypeScript has an excellent tooling, especially if your work with code editors l
 Understanding TypeScript
  Don’t limit the Usage of TypeScript to Angular 2! Learn the Basics, its Features, Workflows and how to use it!
 
-![](https://pbs.twimg.com/profile_images/743155381661143040/bynNY5dJ_400x400.jpg)
+![](https://camo.githubusercontent.com/364fcc20318b28180fbea3e335792e45caf3d4b2/687474703a2f2f7777772e747970657363726970746c616e672e6f72672f6173736574732f696d616765732f69636f6e732f616e64726f69642d6368726f6d652d313932783139322e706e67)
 
 ## Python
 
@@ -59,4 +61,52 @@ Complete Python Masterclass
 The Python Bible™ | Everything You Need to Program in Python
  Build 11 Projects and go from Beginner to Pro in Python with the World’s Most Fun Project-Based Python Course!
 
-![](https://hsto.org/files/aa2/815/f22/aa2815f2207940fab9ac72e85219fe3c.png)
+![](https://i.warosu.org/data/g/img/0520/89/1451254828710.png)
+
+# Frontend Frameworks
+Frameworks — both for frontend and backend development — makes developing common functionality easier and faster. However before starting to use a framework you should always try to gain a profound understanding of the underlying technology stack (e.g. JavaScript). This will help you to learn a framework and understand the concept.
+
+Fist, let’s take a look at the most important frontend frameworks in web development:
+
+## Angular
+
+Angular is a framework for building client applications in HTML and JavaScript / TypeScript. The framework combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges.
+In 2017 Angular has been one of the most popular frameworks for building single-page web applications. For Angular developers it a very exciting year with two major framework updates (version 4 and version 5). Many new features have been added and Angular is gaining more and more traction.
+One of the key features added in 2017 to the Angular framework is ahead of time compilation. This means that views are compiled at build-time instead of render time. The result is a much faster web application. Furthermore this reduces the bundle size of your application significantly.
+If you’re looking for a new JS web development framework to learn in 2018 you should consider to take a deeper look at Angular. More and more companies start to make use of Angular and the Angular team will come up with many more features and releases in 2018.
+ Course Recommendations:
+Angular — The Complete Guide
+ Master Angular (Angular 2+, incl. Angular 5) and build awesome, reactive web apps with the successor of Angular.js
+Angular — Concepts, Code and Collective Wisdom 
+ Learn the core concepts, play with the code, become a competent Angular developer
+Angular & NodeJS — The MEAN Stack Guide
+ Learn how to connect your Angular 2/ Angular 5 Frontend with a NodeJS Backend by building a real Application
+
+![](https://cdn-images-1.medium.com/max/250/1*nbJ41jD1-r2Oe6FsLjKaOg.png)
+
+## React
+
+React is a JavaScript library for building user interfaces. React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable and easier to debug. The framework is fully component-based. You can build encapsulated components that manage their own state, then compose them to make complex UIs.Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep state out of the DOM.
+React 16 has been released in September 2017. With the release of that version the React team decided to provide you with a complete rewrite of the core architecture in order to enable the support of asynchronous rendering in a future release. Once available in 2018 this will help to improve the speed and loading time of heavy web applications because the main thread will no longer be blocked.
+React enables you to create really powerful single-page application. If you haven’t done so before you should definitely add React to your skillset. If you’re planning to develop more complex web application with React you should also consider to take a look at Redux. By using Redux you’ll be able to use central state management in your application which makes data handling across components much more easier.
+ Course Recommendations:
+Modern React With Redux
+ Master the fundamentals of React and Redux with this tutorial as you develop apps with React Router, Webpack, and ES6
+React 16+ — The Complete Guide (incl. Redux)
+ Dive in and learn React from scratch! Learn Reactjs, Redux, React Routing, Animations, Next.js basics and way more!
+Node with React: Fullstack Web Development
+ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and MongoDB.
+
+![](https://winnonapartners.files.wordpress.com/2016/12/react-js-winnona-partners.png?w=300)
+
+## Vue.js
+
+2017 has been a great year for Vue with an explosion in growth. Vue is extremely easy to learn and especially for smaller-sized projects a perfect choice. The learning curve is extremely steep and you can expect to quickly see great results.
+From a total of 37k stars on Github Vue has evolved to 78k stars at the end of 2017. More and more companies are adding Vue.js to their stacks and the demand for Vue.js developers is growing constantly.
+Course Recommendations:
+Vue.js 2 — The Complete Guide (incl. Vue Router & Vuex)
+ Vue JS is an awesome JavaScript Framework for building Frontend Applications! VueJS mixes the Best of Angular + React!
+The Ultimate Vue.js 2 Developer Course
+ Learn and master VueJS by building 3 professional, real world web application using Vue
+
+![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png)
