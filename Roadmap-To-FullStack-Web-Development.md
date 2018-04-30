@@ -18,7 +18,7 @@ The **Hypertext Markup Language (HTML)** is essential for defining and structuri
 * JavaScript is the essential building block for adding dynamic features to your website. The JavaScript language is an implementation of the underlying ECMAScript specification. Learning JavaScript from the ground up is an essential milestone in starting your web development career. For many frameworks on the frontend (Angular, React, Vue.js) and on the backend side (Node.js) the knowledge of JavaScript is a prerequisite.
 * The basics of the JavaScript language are easy to learn. However, as the ECMAScript specification evolves, more and more advanced features are added to the language. E.g. in 2017 features like asynchronous functions, shared memory, and atomic operations have been added.
 
-* Course Recommendations:
+### Course Recommendations:
 
 [**The Complete JavaScript Course: Build a Real-World Project**](https://codingthesmartway.com/courses/complete-javascript/)
 
@@ -32,27 +32,27 @@ An advanced JavaScript course for everyone! Scope, closures, prototypes, ‘this
 
 # TypeScript
 
-With the rise of Angular TypeScript has gained a lot of traction too. If you’re planning to learn Angular you should definitely take a look at TypeScript first.
-TypeScript is an addition to JavaScript and therefore is always used together with JavaScript to enable features like type checking.
-TypeScript has an excellent tooling, especially if your work with code editors like Visual Studio Code. Here you’ll find functionalities automatic importing of modules.
- Course Recommendations:
-Understanding TypeScript
- Don’t limit the Usage of TypeScript to Angular 2! Learn the Basics, its Features, Workflows and how to use it!
+* With the rise of Angular TypeScript has gained a lot of attraction too. If you’re planning to learn Angular you should definitely take a look at TypeScript first.
+* TypeScript is an addition to JavaScript and therefore is always used together with JavaScript to enable features like type checking.
+* TypeScript has an excellent tooling, especially if your work with code editors like Visual Studio Code. Here you’ll find functionalities automatic importing of modules.
+### Course Recommendations:
+[**Understanding TypeScript**](https://www.udemy.com/understanding-typescript/)
 
 ![](https://camo.githubusercontent.com/364fcc20318b28180fbea3e335792e45caf3d4b2/687474703a2f2f7777772e747970657363726970746c616e672e6f72672f6173736574732f696d616765732f69636f6e732f616e64726f69642d6368726f6d652d313932783139322e706e67)
 
 ## Python
 
-Python is one of the top programming languages requested by companies in 2017 / 2018. If you haven’t added Python to your programming skill set yet it’s now the perfect time to start learning.
-With Python you’re able to cover a wide range of use cases. You can implement command line scripts, GUI application and web applications. Furthermore the Python programming language is currently fueling scientific computing.
-If you’re learning Python for web development you should then take a look at Python web programming frameworks like Django or Flask.
-Course Recommendations:
-Complete Python Bootcamp: Go from zero to hero in Python
+* Python is one of the top programming languages requested by companies in 2017 / 2018. If you haven’t added Python to your programming skill set yet it’s now the perfect time to start learning.
+* With Python you’re able to cover a wide range of use cases. You can implement command line scripts, GUI application and web applications. Furthermore the Python programming language is currently fueling scientific computing.
+* If you’re learning Python for web development you should then take a look at Python web programming frameworks like Django or Flask.
+### Course Recommendations:
+[**Complete Python Bootcamp: Go from zero to hero in Python**](https://codingthesmartway.com/courses/python-bootcamp/)
  Learn Python like a Professional! Start from the basics and go all the way to creating your own applications and games!
 Complete Python Masterclass
- Python 3 is the in-demand programming language used extensively by Google. Master Python 3 and you’ll be in demand too!
-The Python Bible™ | Everything You Need to Program in Python
- Build 11 Projects and go from Beginner to Pro in Python with the World’s Most Fun Project-Based Python Course!
+
+Python 3 is the in-demand programming language used extensively by Google. Master Python 3 and you’ll be in demand too!
+
+[**The Python Bible™ | Everything You Need to Program in Python**](https://codingthesmartway.com/courses/python-bible)
 
 ![](https://i.warosu.org/data/g/img/0520/89/1451254828710.png)
 
@@ -61,43 +61,56 @@ The Python Bible™ | Everything You Need to Program in Python
 
 ## Angular
 
-Angular is a framework for building client applications in HTML and JavaScript / TypeScript. The framework combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges.
-In 2017 Angular has been one of the most popular frameworks for building single-page web applications. For Angular developers it a very exciting year with two major framework updates (version 4 and version 5). Many new features have been added and Angular is gaining more and more traction.
-One of the key features added in 2017 to the Angular framework is ahead of time compilation. This means that views are compiled at build-time instead of render time. The result is a much faster web application. Furthermore this reduces the bundle size of your application significantly.
-If you’re looking for a new JS web development framework to learn in 2018 you should consider to take a deeper look at Angular. More and more companies start to make use of Angular and the Angular team will come up with many more features and releases in 2018.
- Course Recommendations:
-Angular — The Complete Guide
+* Angular is a framework for building client applications in HTML and JavaScript / TypeScript. The framework combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges.
+* In 2017 Angular has been one of the most popular frameworks for building single-page web applications. For Angular developers it a very exciting year with two major framework updates (version 4 and version 5). Many new features have been added and Angular is gaining more and more attraction.
+* One of the key features added in 2017 to the Angular framework is ahead of time compilation. This means that views are compiled at build-time instead of render time. The result is a much faster web application. Furthermore this reduces the bundle size of your application significantly.
+* If you’re looking for a new JS web development framework to learn in 2018 you should consider to take a deeper look at Angular. More and more companies start to make use of Angular and the Angular team will come up with many more features and releases in 2018.
+
+### Course Recommendations:
+[**Angular — The Complete Guide**](https://codingthesmartway.com/courses/angular2-complete-guide/)
  Master Angular (Angular 2+, incl. Angular 5) and build awesome, reactive web apps with the successor of Angular.js
-Angular — Concepts, Code and Collective Wisdom 
+
+[**Angular — Concepts, Code and Collective Wisdom**](https://codingthesmartway.com/courses/angular-concepts-code-collective-wisdom) 
  Learn the core concepts, play with the code, become a competent Angular developer
-Angular & NodeJS — The MEAN Stack Guide
+
+[**Angular & NodeJS — The MEAN Stack Guide**](https://codingthesmartway.com/courses/angular4_nodejs_mean/)
  Learn how to connect your Angular 2/ Angular 5 Frontend with a NodeJS Backend by building a real Application
 
 ![](https://cdn-images-1.medium.com/max/250/1*nbJ41jD1-r2Oe6FsLjKaOg.png)
 
 ## React
 
-React is a JavaScript library for building user interfaces. React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable and easier to debug. The framework is fully component-based. You can build encapsulated components that manage their own state, then compose them to make complex UIs.Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep state out of the DOM.
-React 16 has been released in September 2017. With the release of that version the React team decided to provide you with a complete rewrite of the core architecture in order to enable the support of asynchronous rendering in a future release. Once available in 2018 this will help to improve the speed and loading time of heavy web applications because the main thread will no longer be blocked.
-React enables you to create really powerful single-page application. If you haven’t done so before you should definitely add React to your skillset. If you’re planning to develop more complex web application with React you should also consider to take a look at Redux. By using Redux you’ll be able to use central state management in your application which makes data handling across components much more easier.
- Course Recommendations:
-Modern React With Redux
+* React is a JavaScript library for building user interfaces.The framework is fully component-based. You can build encapsulated components that manage their own state, then compose them to make complex UIs.Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep state out of the DOM.
+* React 16 has been released in September 2017. With the release of that version the React team decided to provide you with a complete rewrite of the core architecture in order to enable the support of asynchronous rendering in a future release. Once available in 2018 this will help to improve the speed and loading time of heavy web applications because the main thread will no longer be blocked.
+* React enables you to create really powerful single-page application.. If you’re planning to develop more complex web application with React you should also consider to take a look at Redux. By using Redux you’ll be able to use central state management in your application which makes data handling across components much more easier.
+
+###  Course Recommendations:
+[**Modern React With Redux**](https://codingthesmartway.com/courses/modern-react-with-redux/)
+
  Master the fundamentals of React and Redux with this tutorial as you develop apps with React Router, Webpack, and ES6
-React 16+ — The Complete Guide (incl. Redux)
+
+[**React 16+ — The Complete Guide (incl. Redux)**](https://codingthesmartway.com/courses/react-complete-guide/)
+
  Dive in and learn React from scratch! Learn Reactjs, Redux, React Routing, Animations, Next.js basics and way more!
-Node with React: Fullstack Web Development
- Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and MongoDB.
+
+[**Node with React: Fullstack Web Development**](https://codingthesmartway.com/courses/node-react/)
+Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and MongoDB.
 
 ![](https://winnonapartners.files.wordpress.com/2016/12/react-js-winnona-partners.png?w=300)
 
 ## Vue.js
 
-2017 has been a great year for Vue with an explosion in growth. Vue is extremely easy to learn and especially for smaller-sized projects a perfect choice. The learning curve is extremely steep and you can expect to quickly see great results.
-From a total of 37k stars on Github Vue has evolved to 78k stars at the end of 2017. More and more companies are adding Vue.js to their stacks and the demand for Vue.js developers is growing constantly.
-Course Recommendations:
-Vue.js 2 — The Complete Guide (incl. Vue Router & Vuex)
+* 2017 has been a great year for Vue with an explosion in growth.The learning curve is extremely steep and you can expect to quickly see great results.
+* From a total of 37k stars on Github Vue has evolved to 78k stars at the end of 2017. More and more companies are adding Vue.js to their stacks and the demand for Vue.js developers is growing constantly.
+
+### Course Recommendations:
+
+[**Vue.js 2 — The Complete Guide (incl. Vue Router & Vuex)**](https://codingthesmartway.com/courses/vuejs2-complete-guide)
+
  Vue JS is an awesome JavaScript Framework for building Frontend Applications! VueJS mixes the Best of Angular + React!
-The Ultimate Vue.js 2 Developer Course
+
+[**The Ultimate Vue.js 2 Developer Course**](https://codingthesmartway.com/courses/vuejs2-essentials/)
+
  Learn and master VueJS by building 3 professional, real world web application using Vue
 
 ![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png)
