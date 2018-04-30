@@ -2,7 +2,7 @@ This Blog will give you an overview of technologies you may consider to learn fo
 
 Becoming a full stack web developer requires you to cover a lot of skills. For beginners, it’s often not easy to find the right learning path and to gain quick result. At first sight, it might be overwhelming to understand what you need to learn and how everything fits together at the end.
 
-
+![](https://camo.githubusercontent.com/4511e3b4831b40f49c008418b5bb509d10efcbac/68747470733a2f2f692e696d6775722e636f6d2f4f5a554f5574492e706e67)
 
 ##  HTML & CSS
 
@@ -12,28 +12,21 @@ The **Hypertext Markup Language (HTML)** is essential for defining and structuri
 
 ![](https://www.codercv.com/files/c4ca4238a0b923820dcc509a6f75849b_1.jpg)
 
-# Course Recommendations:
-
-##  The Web Developer Bootcamp
- The only course you need to learn web development — HTML, CSS, JS, Node, and More!
-##  The Complete Web Developer Course 2.0
- Learn Web Development by building 25 websites and mobile apps using HTML, CSS, Javascript, PHP, Python, MySQL & more!
-Build Responsive Real World Websites with CSS3 v2.0
- Learn CSS3 Flexbox, CSS3 Animations, Transitions, Transformations and Responsive Web Design. Make beautiful websites!
-Programming Languages
-
-
 # Programming Languages
 ## JavaScript
 
-JavaScript is the essential building block for adding dynamic features to your website. The JavaScript language is an implementation of the underlying ECMAScript specification. Learning JavaScript from the ground up is an essential milestone in starting your web development career. For many frameworks on the frontend (Angular, React, Vue.js) and on the backend side (Node.js) the knowledge of JavaScript is a prerequisite.
-The basics of the JavaScript language are easy to learn. However, as the ECMAScript specification evolves, more and more advanced features are added to the language. E.g. in 2017 features like asynchronous functions, shared memory, and atomic operations have been added.
-If you’re starting with JavaScript it might be overwhelming to read about all those advanced JS concept. Here you should focus on the basics first and then move on to the more advanced concepts afterwards.
- Course Recommendations:
-The Complete JavaScript Course: Build a Real-World Project
+* JavaScript is the essential building block for adding dynamic features to your website. The JavaScript language is an implementation of the underlying ECMAScript specification. Learning JavaScript from the ground up is an essential milestone in starting your web development career. For many frameworks on the frontend (Angular, React, Vue.js) and on the backend side (Node.js) the knowledge of JavaScript is a prerequisite.
+* The basics of the JavaScript language are easy to learn. However, as the ECMAScript specification evolves, more and more advanced features are added to the language. E.g. in 2017 features like asynchronous functions, shared memory, and atomic operations have been added.
+
+* Course Recommendations:
+
+[**The Complete JavaScript Course: Build a Real-World Project**](https://codingthesmartway.com/courses/complete-javascript/)
+
  Master JavaScript with the most complete JavaScript course on the market! Includes projects, challenges, final exam, ES6
-JavaScript: Understanding the Weird Parts
- An advanced JavaScript course for everyone! Scope, closures, prototypes, ‘this’, build your own framework, and more.
+
+[**JavaScript: Understanding the Weird Parts**](https://codingthesmartway.com/courses/understand-javascript/)
+
+An advanced JavaScript course for everyone! Scope, closures, prototypes, ‘this’, build your own framework, and more.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOH6QT1w2OG6_6kVPnsaxSIsqcPIAuAAd7m9aXPojOc134YGiQ)
 
@@ -64,9 +57,7 @@ The Python Bible™ | Everything You Need to Program in Python
 ![](https://i.warosu.org/data/g/img/0520/89/1451254828710.png)
 
 # Frontend Frameworks
-Frameworks — both for frontend and backend development — makes developing common functionality easier and faster. However before starting to use a framework you should always try to gain a profound understanding of the underlying technology stack (e.g. JavaScript). This will help you to learn a framework and understand the concept.
-
-Fist, let’s take a look at the most important frontend frameworks in web development:
+* **Frameworks — both for frontend and backend development** — makes developing common functionality easier and faster. However before starting to use a framework you should always try to gain a profound understanding of the underlying technology stack (e.g. JavaScript). This will help you to learn a framework and understand the concept.
 
 ## Angular
 
