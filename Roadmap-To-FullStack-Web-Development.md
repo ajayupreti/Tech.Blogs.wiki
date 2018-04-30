@@ -113,12 +113,9 @@ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and Mong
 
  Learn and master VueJS by building 3 professional, real world web application using Vue
 
-![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png
+![](http://www.tutorialsavvy.com/wp-content/uploads/2015/10/image_thumb23.png)
 
 # Backend Frameworks
-There are many options you can choose from when selecting a backend framework for your web project. However, in the following, I’ll narrow it down to two options, one for the JS world (Node.js) and one for the Python world (Django).
-As the name suggests, backend frameworks are running on the backend (on the server) and are generating HTML, JSON (etc.) for your website in a dynamic way depending on the URL your user visits.
-If you’re only developing on the frontend side of a project it’s not needed to add a Backend framework to your skillset. However, to gain a profound understanding of how everything is fitting together you should at least consider understanding the very basics of a backend framework.
 
 # **Node.js**
 
@@ -132,13 +129,38 @@ If you’re only developing on the frontend side of a project it’s not needed 
 
 [**Node.js, Express & MongoDB Dev to Deployment**](https://codingthesmartway.com/courses/nodejs-express-mongodb/)
 
- Learn by example building & deploying real-world Node.js applications from absolute scratch
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0c_fznMc8Sch_z6zFUSwDUN0A_VXG9piXrcVFBbtKuchDJ-e)
 
 # **Django**
-* Django is completely written in Python. If you like the elegance of the Python programming language you’ll like the Django. Django is a powerful framework and serves you for a wide range of use cases. However, if you have gained a profound understanding of Python, Django is easy to learn and you’ll discover the pragmatic approach very quickly.
+
+* Django is completely written in Python. Django is a powerful framework and serves you for a wide range of use cases. 
 * If you would like to use Python and the backend side of your project you should not definitely take a look at Django and start learning it.
 
 ### Course Recommendations:
 [**Python and Django Full Stack Web Developer Bootcamp**](https://codingthesmartway.com/courses/django-bootcamp)
 
- Learn to build websites with HTML, CSS, Bootstrap, Javascript, jQuery, Python 3, and Django 1.11!
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS92Et2HAcuvBGhDSfr4PDhSheU9Ns704vFeLSltF_kfTZhTP6k)
+
+
+# Tools
+
+# **Git**
+
+Git is by far the most widely used version control system for any kind of source code.
+
+### Course Recommendations:
+Git Complete — The Definitive Step-by-Step Guide To Git
+ Go from zero to hero with Git source control step-by-step with easy to understand examples. Become the next Git expert!
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDgembAAbL1NQ7cIlaY7Q0k29K--Yiywa6NN2MT7m2r-sCGrbV)
+
+# **Webpack**
+
+* Webpack is a module bundler for modern JavaScript applications. When Webpack processes your application, it recursively builds a dependency graph that includes every module your application needs, then packages all of those modules into a small number of bundles — often only one — to be loaded by the browser.
+* In 2017 Webpack 2 and Webpack 3 have been released and the module bundler has grown to become standard of module bundling in the JS world.
+
+###  Course Recommendations:
+
+[**Webpack 2 — The Complete Developer’s Guide**](https://codingthesmartway.com/courses/webpack)
+
+![](data:image/jpeg;base64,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)
