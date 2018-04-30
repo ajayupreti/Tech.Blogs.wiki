@@ -147,8 +147,8 @@ Build and deploy fullstack web apps with NodeJS, React, Redux, Express, and Mong
 Git is by far the most widely used version control system for any kind of source code.
 
 ### Course Recommendations:
-Git Complete — The Definitive Step-by-Step Guide To Git
- Go from zero to hero with Git source control step-by-step with easy to understand examples. Become the next Git expert!
+
+[**Git Complete — The Definitive Step-by-Step Guide To Git**](https://codingthesmartway.com/courses/git-complete)
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDgembAAbL1NQ7cIlaY7Q0k29K--Yiywa6NN2MT7m2r-sCGrbV)
 
