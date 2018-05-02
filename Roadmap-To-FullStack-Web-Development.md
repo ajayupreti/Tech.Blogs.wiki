@@ -1,5 +1,4 @@
-This Blog will give you a highlight of technologies you can consider to learn for being a full stack developer.
-If you have not started yet — it’s the perfect time to start learning web development right now.
+In this Blog, i will give you a highlight of technologies you can consider to learn for being a full stack developer.
 
 ![](https://camo.githubusercontent.com/4511e3b4831b40f49c008418b5bb509d10efcbac/68747470733a2f2f692e696d6775722e636f6d2f4f5a554f5574492e706e67)
 
