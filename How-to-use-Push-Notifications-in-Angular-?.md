@@ -15,23 +15,26 @@ Service Workers - Practical Guided Introduction (several examples)
 Angular App Shell - Boosting Application Startup Performance
 Angular Service Worker - Step-By-Step Guide for turning your Application into a PWA
 Angular Push Notifications - Step-by-Step Guide
+
 # Table of Contents
+
 In this post, we will cover the following topics:
 
-* How do Push Notifications work?
-* Browser Push Service Providers
-* What is a VAPID key pair?
-* generating a VAPID key pair using node webpush
-* Subscribing to Push Notifications
-* showing again the Allow/Deny Notifications popup
-* Understanding the PushSubscription object and its properties
-* How to use the Push Subscription?
-* Sending Push Notifications from a Node backend
-* Push Notifications In Action - Demo
-* Source Code + Github Running Example (complete Angular PWA)
-So without further ado, let's get started learning how to handle Push Notifications with the Angular Service Worker.
+- How do Push Notifications work?
+- Browser Push Service Providers
+- What is a VAPID key pair?
+- generating a VAPID key pair using node webpush
+- Subscribing to Push Notifications
+- showing again the Allow/Deny Notifications popup
+- Understanding the PushSubscription object and its properties
+- How to use the Push Subscription?
+- Sending Push Notifications from a Node backend
+- Push Notifications In Action - Demo
+- Source Code + Github Running Example (complete Angular PWA)
+  So without further ado, let's get started learning how to handle Push Notifications with the Angular Service Worker.
 
 # Introduction to Push Notifications
+
 What we know as Web Push Notifications are actually based on two separate browser standards:
 
 Push API - this is an API that allows messages to be pushed from a server to a browser (even when the site isn't focused or the browser is closed)
@@ -45,6 +48,7 @@ But notice that we can't push notifications from our server directly to the user
 These servers are known as a Browser Push Service. Note that for example, the Push Service used by Chrome is different than the one used by Firefox, and each Push Service is under control of the corresponding browser company.
 
 # Browser Push Service Providers
+
 As we sometimes see online, Push Notifications can be very disruptive to the user, and browser implementers want to ensure that browser users have a good online experience at all times.
 
 This means that browser providers want to be able to block out certain notifications from being displayed to the user, for example if the notifications are too frequent.
@@ -60,6 +64,7 @@ In order to be able to deliver a message to a given user and only to that user, 
 Let's then go through the whole lifecycle of a particular message, to understand in detail how everything works. We will start by uniquely identifying our server, and learn why that's important.
 
 # Why identify our server as a Push source?
+
 The first thing that we should do is to uniquely identify our server to the several Browser Push Services available.
 
 Each Push Service will analyze the behavioral patterns of the messages being sent in order to avoid disruptive experiences, so identifying our server and using the push messages correctly over time will increase our odds that the Push Service will deliver our messages in a timely manner.
@@ -76,32 +81,32 @@ the private key needs to be kept secret (unlike the public key) and its used by 
 
 Let's start by generating a VAPID key using the node webpush library. We will first install the webpush library globally, as a command line tool:
 
-~~~
+```
 npm install web-push -g
-~~~
+```
 
 We can then generate a VAPID key pair with the following command:
 
-~~~
+```
 web-push generate-vapid-keys --json
-~~~
+```
 
 Using this command, here is what a VAPID key pair looks like:
 
-
-~~~javascript
+```javascript
 {
   "publicKey":"BLBx-hf2WrL2qEa0qKb-aCJbcxEvyn62GDTyyP9KTS5K7ZL0K7TfmOKSPqp8vQF0DaG8hpSBknz_x3qf5F4iEFo",
   "privateKey":"PkVHOUKgY29NM7myQXXoGbp_bH_9j-cxW5cO-fGcSsA"
 }
-~~~
+```
 
 # Subscribing to Push Notifications
+
 The first thing that we will need is the Angular Service Worker, and for that here is a guide for how to add it to an existing Angular application.
 
 Once we have the Angular Service Worker installed, we can now request the user permission for sending Push Notifications:
 
-~~~javascript
+```javascript
 @Component({
     selector: 'app-root',
     template: `
@@ -126,41 +131,42 @@ export class AppComponent {
         .catch(err => console.error("Could not subscribe to notifications", err));
     }
 }
-~~~
+```
 
 **Let's break down what is going on in this code sample:**
 
-* the user clicks on the Subscribe button and the subscribeToNotifications() method gets executed
+- the user clicks on the Subscribe button and the subscribeToNotifications() method gets executed
 
-* using the swPush service, we are going to ask the user if he allows our server (identified by the VAPID public key) to send him Web Push messages
+- using the swPush service, we are going to ask the user if he allows our server (identified by the VAPID public key) to send him Web Push messages
 
-* the requestSubscription() method returns a Promise which emits the push subscription object, in case the user allows notifications
+- the requestSubscription() method returns a Promise which emits the push subscription object, in case the user allows notifications
 
-* The user is then going to see a browser popup asking him to allow or deny the request:
+- The user is then going to see a browser popup asking him to allow or deny the request:
 
-* Push Notifications Popup
+- Push Notifications Popup
 
 ![](https://s3-us-west-1.amazonaws.com/angular-university/blog-images/angular-push-notifications/push-notifications-1.png)
 
-* if the user accepts the request, the Promise returned by requestSubscription() is going to be evaluated successfully, and a push subscription object is going to be passed to .then()
+- if the user accepts the request, the Promise returned by requestSubscription() is going to be evaluated successfully, and a push subscription object is going to be passed to .then()
 
 # Showing again the Allow/Deny Notifications Popup
+
 While testing this on localhost, you might accidentally hit the wrong button in the popup. The next time that you click subscribe, the popup will not be displayed.
 
 Instead, the Promise is going to be rejected and the catch block in our code sample above is going to be triggered.
 
 Here is what we need to do in order to have the popup displayed again:
 
-* go to chrome://settings/content/notifications
-* scroll down the Block list, containing all the websites that are blocked from emitting push notifications
-* delete localhost from the Block list
-* Click the Subscribe button again
-* The popup should now appear again, and if we click on the Allow option, a Push Subscription object will be generated.
+- go to chrome://settings/content/notifications
+- scroll down the Block list, containing all the websites that are blocked from emitting push notifications
+- delete localhost from the Block list
+- Click the Subscribe button again
+- The popup should now appear again, and if we click on the Allow option, a Push Subscription object will be generated.
 
 The PushSubscription object
 Here is what the push subscription object looks like, as we receive it in the then() clause:
 
-~~~javascript
+```javascript
 {
   "endpoint": "https://fcm.googleapis.com/fcm/send/cbx2QC6AGbY:APA91bEjTzUxaBU7j-YN7ReiXV-MD-bmk2pGsp9ZVq4Jj0yuBOhFRrUS9pjz5FMnIvUenVqNpALTh5Hng7HRQpcUNQMFblTLTF7aw-yu1dGqhBOJ-U3IBfnw3hz9hq-TJ4K5f9fHLvjY",
   "expirationTime": null,
@@ -169,14 +175,13 @@ Here is what the push subscription object looks like, as we receive it in the th
     "auth": "if-YFywyb4g-bFB1hO9WMw=="
   }
 }
-~~~
+```
 
 view raw03.ts hosted with ❤ by GitHub
 Let's now break down the content of the subscription object, as that will help us to understand better how Push Notifications work in general:
 
-* endpoint: This contains a unique URL to a Firebase Cloud Messaging endpoint. This url is a public but unguessable endpoint to the Browser Push Service used by the application server to send push notifications to this subscription
-* expirationTime: some messages are time sensitive and don't need to be sent if a certain time interval has passed. This is useful in certain cases, for example, if a message might contain an authentication code that expires after 1 minute
-* p256dh: this is an encryption key that our server will use to encrypt the message, before sending it to the Push Service
-* auth: this is an authentication secret, which is one of the inputs of the message content encryption process
-All the information present in the subscription object is necessary to be able to send push notifications to this user.
-
+- endpoint: This contains a unique URL to a Firebase Cloud Messaging endpoint. This url is a public but unguessable endpoint to the Browser Push Service used by the application server to send push notifications to this subscription
+- expirationTime: some messages are time sensitive and don't need to be sent if a certain time interval has passed. This is useful in certain cases, for example, if a message might contain an authentication code that expires after 1 minute
+- p256dh: this is an encryption key that our server will use to encrypt the message, before sending it to the Push Service
+- auth: this is an authentication secret, which is one of the inputs of the message content encryption process
+  All the information present in the subscription object is necessary to be able to send push notifications to this user.
