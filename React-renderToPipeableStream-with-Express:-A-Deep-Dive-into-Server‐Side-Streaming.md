@@ -3,15 +3,15 @@
 Server-side rendering (SSR) has evolved significantly with React 18's introduction of streaming capabilities. The `renderToPipeableStream` API represents a major leap forward in how we deliver React applications to users, offering improved performance and user experience through progressive rendering.
 
 ## Table of Contents
-1. [[Understanding the Problem](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#understanding-the-problem)](#understanding-the-problem)
-2. [[What is renderToPipeableStream?](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#what-is-rendertopipeablestream)](#what-is-rendertopipeablestream)
-3. [[Setting Up the Express Server](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#setting-up-the-express-server)](#setting-up-the-express-server)
-4. [[The Complete Implementation](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#the-complete-implementation)](#the-complete-implementation)
-5. [[Behind the Scenes: How Streaming Works](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#behind-the-scenes-how-streaming-works)](#behind-the-scenes-how-streaming-works)
-6. [[Advanced Features](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#advanced-features)](#advanced-features)
-7. [[Performance Implications](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#performance-implications)](#performance-implications)
-8. [[Best Practices](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#best-practices)](#best-practices)
-9. [[Troubleshooting Common Issues](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#troubleshooting-common-issues)](#troubleshooting-common-issues)
+1. [[Understanding the Problem]](#understanding-the-problem)
+2. [[What is renderToPipeableStream?]](#what-is-rendertopipeablestream)
+3. [[Setting Up the Express Server]](#setting-up-the-express-server)
+4. [[The Complete Implementation]](#the-complete-implementation)
+5. [[Behind the Scenes: How Streaming Works]](#behind-the-scenes-how-streaming-works)
+6. [[Advanced Features]](#advanced-features)
+7. [[Performance Implications]](#performance-implications)
+8. [[Best Practices]](#best-practices)
+9. [[Troubleshooting Common Issues]](#troubleshooting-common-issues)
 
 ## Understanding the Problem
 
