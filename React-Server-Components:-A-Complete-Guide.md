@@ -12,8 +12,8 @@ React Server Components (RSCs) represent one of the most significant architectur
 7. [[The Rendering Process]](#the-rendering-process)
 8. [[Integration with Suspense]](#integration-with-suspense)
 9. [[Best Practices]](#best-practices)
-10. [[Limitations and Considerations](https://claude.ai/chat/8532b55a-0cc6-48bc-968a-c5664b8b34d1#limitations-and-considerations)](#limitations-and-considerations)
-11. [[Framework Implementations](#framework-implementations)
+10. [[Limitations and Considerations]](#limitations-and-considerations)
+11. [[Framework Implementations]](#framework-implementations)
 
 ## What Are React Server Components?
 
