@@ -1,5 +1,3 @@
-# 🧠 Tech.Blogs
-
 This repository is a curated collection of technical articles and summaries focused on frontend development — from legacy AngularJS tips to modern React patterns and JavaScript best practices.
 
 ## 📚 Included Blogs
